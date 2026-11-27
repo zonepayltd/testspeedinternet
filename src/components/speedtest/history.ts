@@ -40,7 +40,7 @@ export function saveHistory(list: HistoryEntry[]): void {
   try {
     window.localStorage.setItem(KEY, JSON.stringify(list.slice(0, MAX)));
   } catch {
-    /* storage full / blocked — history is a nicety */
+    /* storage full / blocked, history is a nicety */
   }
 }
 

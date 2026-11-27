@@ -2,7 +2,7 @@
 //
 // Firestore:
 //   users/{uid}            profile + scrypt password hash (see UserDoc)
-//   userEmails/{sha256}    { uid }  — unique-email index (created in the same transaction)
+//   userEmails/{sha256}    { uid }, unique-email index (created in the same transaction)
 //   emailTokens/{sha256}   one-time links: verify email, reset password, confirm review
 //
 // Session: signed cookie "tsi_user" = base64url(uid.exp.sv) + HMAC. `sv` (session

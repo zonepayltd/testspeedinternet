@@ -18,7 +18,7 @@ export const validators = {
   slot: (v: string) => (!v || /^\d{6,}$/.test(v) ? null : "Ad slot IDs are digits only."),
 };
 
-/** People often paste the whole <meta … content="xyz" /> tag — keep only the value. */
+/** People often paste the whole <meta … content="xyz" /> tag, keep only the value. */
 export function extractMetaContent(v: string): string {
   const m = v.match(/content\s*=\s*["']([^"']+)["']/i);
   return (m ? m[1] : v).trim();

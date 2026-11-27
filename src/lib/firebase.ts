@@ -1,4 +1,4 @@
-// Firebase client SDK — initialised once and shared across the app.
+// Firebase client SDK, initialised once and shared across the app.
 // All values come from NEXT_PUBLIC_* env vars (safe to expose; access is
 // controlled by Firebase Security Rules, not by hiding these keys).
 import { initializeApp, getApps, getApp, type FirebaseApp } from "firebase/app";

@@ -31,7 +31,7 @@ const toDataUrl = (b: Blob) =>
 /** Resize (max 1600px wide) and compress to WebP (< 700 KB) in the browser. Small GIFs keep their animation. */
 export async function compressImage(file: File): Promise<{ blob: Blob; width: number; height: number; type: string }> {
   if (!file.type.startsWith("image/")) throw new Error("Please choose an image file (JPG, PNG, WebP or GIF).");
-  if (file.type === "image/svg+xml") throw new Error("SVG isn't supported — export it as PNG or WebP.");
+  if (file.type === "image/svg+xml") throw new Error("SVG isn't supported, export it as PNG or WebP.");
   const img = await loadImage(file);
   const w0 = img.naturalWidth;
   const h0 = img.naturalHeight;
@@ -50,13 +50,13 @@ export async function compressImage(file: File): Promise<{ blob: Blob; width: nu
     ctx.drawImage(img, 0, 0, w, h);
     for (const q of [0.86, 0.76, 0.66, 0.56]) {
       let blob = await new Promise<Blob | null>((r) => canvas.toBlob(r, "image/webp", q));
-      // Browsers without a WebP encoder return PNG — fall back to JPEG.
+      // Browsers without a WebP encoder return PNG, fall back to JPEG.
       if (!blob || blob.type !== "image/webp") blob = await new Promise<Blob | null>((r) => canvas.toBlob(r, "image/jpeg", q));
       if (blob && blob.size <= TARGET) return { blob, width: w, height: h, type: blob.type };
     }
     maxW *= 0.75;
   }
-  throw new Error("Couldn't compress this image under 700 KB — try a smaller one.");
+  throw new Error("Couldn't compress this image under 700 KB, try a smaller one.");
 }
 
 /** Drop zone + URL field + library of uploaded images. */
@@ -99,7 +99,7 @@ export default function ImageUpload({ value, onChange }: { value: string; onChan
   const removeImg = async (img: Img) => {
     const ok = await confirm({
       title: "Delete this image?",
-      message: img.usedBy ? `It is used by ${img.usedBy} ad(s) — they will show a broken image.` : "It isn't used by any ad.",
+      message: img.usedBy ? `It is used by ${img.usedBy} ad(s): they will show a broken image.` : "It isn't used by any ad.",
     });
     if (!ok) return;
     try {

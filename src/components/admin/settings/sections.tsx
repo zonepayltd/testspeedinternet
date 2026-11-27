@@ -239,7 +239,7 @@ export function SearchTab({ config: c, set, dirty }: TabProps) {
         <Note tone={error ? "warn" : "info"}>
           <span>
             {error ? `Could not check the live site: ${error}` : `Checked ${checks?.fetchedFrom} just now.`}
-            {dirty && " You have unsaved changes — the check only sees saved settings."}
+            {dirty && " You have unsaved changes, the check only sees saved settings."}
             {" "}Changes can take up to a minute to appear on the public site.
           </span>
         </Note>
@@ -278,7 +278,7 @@ export function AdsTab({ config: c, set, dirty }: TabProps) {
           status={<SetPill on={Boolean(c.adsenseClient)} />}
           help={
             <>
-              <ExtLink href="https://www.google.com/adsense/">AdSense</ExtLink> → Account → Account information. You can also paste the whole AdSense code snippet, meta tag or ads.txt line here — the ID is picked out automatically.
+              <ExtLink href="https://www.google.com/adsense/">AdSense</ExtLink> → Account → Account information. You can also paste the whole AdSense code snippet, meta tag or ads.txt line here, the ID is picked out automatically.
             </>
           }
           value={c.adsenseClient}
@@ -386,7 +386,7 @@ function AdsenseVerify({ client, dirty, adsTxtOk }: { client: string; dirty: boo
   return (
     <Section
       title="AdSense site verification"
-      description="Nothing to paste into the code — the site adds Google's verification for you on every page."
+      description="Nothing to paste into the code, the site adds Google's verification for you on every page."
       actions={
         client ? (
           <Button size="sm" icon={RefreshCw} loading={checking} onClick={check}>
@@ -397,11 +397,11 @@ function AdsenseVerify({ client, dirty, adsTxtOk }: { client: string; dirty: boo
     >
       <div className="space-y-4 px-5 py-4 text-sm">
         {!client ? (
-          <p className="text-slate-500 dark:text-slate-400">Enter your Publisher ID above and save — the AdSense code, meta tag and ads.txt are then installed automatically.</p>
+          <p className="text-slate-500 dark:text-slate-400">Enter your Publisher ID above and save, the AdSense code, meta tag and ads.txt are then installed automatically.</p>
         ) : (
           <>
             <ul className="space-y-2.5">
-              <Row ok={state?.script} label="AdSense code snippet in <head>" detail="The script AdSense asks you to paste — already on every page." />
+              <Row ok={state?.script} label="AdSense code snippet in <head>" detail="The script AdSense asks you to paste, already on every page." />
               <Row ok={state?.meta} label="Meta tag" detail={`<meta name="google-adsense-account" content="${client}">`} />
               <Row ok={adsTxtOk} label="ads.txt" detail="Authorised seller line for your publisher ID." />
             </ul>
@@ -422,7 +422,7 @@ function AdsenseVerify({ client, dirty, adsTxtOk }: { client: string; dirty: boo
               <li>
                 Open <ExtLink href="https://www.google.com/adsense/new/u/0/sites">AdSense → Sites</ExtLink> and pick <span className="font-mono">testspeedinternet.com</span>.
               </li>
-              <li>Choose <strong>AdSense code snippet</strong> (or <strong>Meta tag</strong>) — both are already installed — tick “I&apos;ve placed the code” and click <strong>Verify</strong>.</li>
+              <li>Choose <strong>AdSense code snippet</strong> (or <strong>Meta tag</strong>): both are already installed, tick “I&apos;ve placed the code” and click <strong>Verify</strong>.</li>
               <li>Then click <strong>Request review</strong>. The ads.txt status in AdSense can take a few days to change from “Not found” to “Authorized”.</li>
             </ol>
           </>
@@ -439,7 +439,7 @@ export function CaptchaTab(_props: TabProps) {
     <div className="space-y-6">
       <Section
         title="Built-in slider captcha"
-        description="Visitors drag a puzzle piece into place to prove they are human. It runs on your own server — no Cloudflare, Google or other third-party service, and no tracking cookies."
+        description="Visitors drag a puzzle piece into place to prove they are human. It runs on your own server, no Cloudflare, Google or other third-party service, and no tracking cookies."
         actions={<Badge tone="green">Active</Badge>}
       >
         <ul className="space-y-2 text-sm text-slate-600 dark:text-slate-300">

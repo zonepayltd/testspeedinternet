@@ -1,5 +1,6 @@
 "use client";
 
+import InterstitialAd from "@/components/ads/InterstitialAd";
 import { usePathname } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -29,14 +30,18 @@ export default function SiteShell({ children, locale }: { children: React.ReactN
       <Header />
 
       <div className="relative flex flex-1 flex-col">
-        {/* Side ads — placed in the empty gutter near the top. They scroll away
-            with the page (NOT sticky) and only show on wide screens that have
-            real empty space, so they never cover the content. */}
-        <div className="absolute start-4 top-36 z-40 hidden w-[160px] 2xl:block">
-          <AdSlot placement="sidebarLeft" vertical label={false} />
+        {/* Side ads, in the empty gutters beside the content, only on large screens
+            (≥1536px) so they never cover it. They grow with the free space
+            (160px → 300px) and stay in view while scrolling (sticky). */}
+        <div className="pointer-events-none absolute bottom-0 start-4 top-36 z-40 hidden w-[min(300px,calc((100vw-72rem)/2-2rem))] 2xl:block">
+          <div className="pointer-events-auto sticky top-24">
+            <AdSlot placement="sidebarLeft" vertical label={false} />
+          </div>
         </div>
-        <div className="absolute end-4 top-36 z-40 hidden w-[160px] 2xl:block">
-          <AdSlot placement="sidebarRight" vertical label={false} />
+        <div className="pointer-events-none absolute bottom-0 end-4 top-36 z-40 hidden w-[min(300px,calc((100vw-72rem)/2-2rem))] 2xl:block">
+          <div className="pointer-events-auto sticky top-24">
+            <AdSlot placement="sidebarRight" vertical label={false} />
+          </div>
         </div>
 
         {/* Top banner */}
@@ -52,6 +57,7 @@ export default function SiteShell({ children, locale }: { children: React.ReactN
 
       <Footer />
       <ConsentBanner />
+      <InterstitialAd />
     </AdsProvider>
     </LocaleProvider>
   );

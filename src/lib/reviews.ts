@@ -4,7 +4,7 @@
 //   reviews/{id}       one review (see ReviewDoc). status: pending (email not confirmed yet)
 //                      | published | hidden (by admin). Only "published" is public.
 //   providers/{slug}   aggregate per provider: name, domain, count, sum, dist {1..5},
-//                      lastReviewAt — kept in sync by publish/unpublish in transactions.
+//                      lastReviewAt, kept in sync by publish/unpublish in transactions.
 //
 // Queries only use single-field filters (no composite indexes); sorting happens in memory.
 import "server-only";

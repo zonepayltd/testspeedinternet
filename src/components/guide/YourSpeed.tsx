@@ -1,6 +1,6 @@
 "use client";
 
-// "How does your connection compare?" — the visitor's last speed test (from this
+// "How does your connection compare?", the visitor's last speed test (from this
 // browser's local history) placed on the guide's speed tiers.
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";

@@ -5,7 +5,7 @@ import { body, err, isResponse, ok, requireUser } from "../_util";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-// PUT /api/account/password { currentPassword, newPassword } — signs out other devices.
+// PUT /api/account/password { currentPassword, newPassword }, signs out other devices.
 export async function PUT(req: Request) {
   const u = await requireUser();
   if (isResponse(u)) return u;

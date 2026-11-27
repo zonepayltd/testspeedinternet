@@ -58,7 +58,7 @@ export default function SecurityPanel() {
     setSaving(true);
     try {
       await api("/api/admin/account", { method: "PUT", json: { currentPassword: current, username, newPassword: next } });
-      toast("Login updated — saved in Firebase");
+      toast("Login updated, saved in Firebase");
       setCurrent("");
       setNext("");
       setConfirm("");
@@ -80,7 +80,7 @@ export default function SecurityPanel() {
         ) : (
           <ul className="space-y-3 text-sm">
             <li className="flex items-center justify-between gap-3">
-              <span className="text-slate-600 dark:text-slate-300">Firebase (main — change it below, works instantly)</span>
+              <span className="text-slate-600 dark:text-slate-300">Firebase (main, change it below, works instantly)</span>
               {acc.storedInFirebase ? <Badge tone="green">Saved · {acc.updatedAt ? timeAgo(acc.updatedAt) : "set"}</Badge> : acc.firebase ? <Badge tone="amber">Not set yet</Badge> : <Badge tone="rose">Firebase not connected</Badge>}
             </li>
             <li className="flex items-center justify-between gap-3">

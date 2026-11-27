@@ -6,13 +6,13 @@ const en = {
   meta: { login: "Sign in", signup: "Create your free account", forgot: "Forgot password", reset: "Choose a new password", verify: "Confirm your email", dashboard: "My dashboard", desc: "Your TestSpeedInternet account: saved speed tests, provider comparisons and reviews." },
   fields: {
     name: "Full name", namePh: "e.g. Sara Benali", email: "Email address", emailPh: "you@example.com", phone: "Phone number", phonePh: "Phone number",
-    country: "Country", countryAuto: "Detected automatically — change it if needed", password: "Password", passwordPh: "At least 8 characters", newPassword: "New password",
+    country: "Country", countryAuto: "Detected automatically, change it if needed", password: "Password", passwordPh: "At least 8 characters", newPassword: "New password",
     currentPassword: "Current password", show: "Show password", hide: "Hide password", searchCountry: "Search country or code", noCountries: "No countries found", selectCountry: "Select country",
     terms: "I agree to the [Terms of use](/terms) and the [Privacy policy](/privacy).", marketing: "Send me occasional tips and product news (you can unsubscribe anytime).", language: "Email language",
   },
   strength: { label: "Password strength", weak: "Weak", fair: "Fair", good: "Good", strong: "Strong" },
   errors: {
-    generic: "Something went wrong. Please try again.", network: "Network error — check your connection and try again.", name: "Please enter your full name.", email: "Please enter a valid email address.",
+    generic: "Something went wrong. Please try again.", network: "Network error, check your connection and try again.", name: "Please enter your full name.", email: "Please enter a valid email address.",
     phone: "Please enter a valid phone number.", country: "Please choose your country.", short: "Use at least 8 characters.", weak: "Use letters and at least one number.", terms: "Please accept the terms to continue.",
     captcha: "Please complete the human check.", captchaFailed: "The human check expired. Please do it again.", emailTaken: "An account with this email already exists. Try signing in.",
     badLogin: "Wrong email or password.", tooMany: "Too many attempts. Please wait a few minutes and try again.", disabled: "This account has been disabled. Contact support.",
@@ -23,7 +23,7 @@ const en = {
   login: { title: "Welcome back", subtitle: "Sign in to see your saved tests and compare providers.", submit: "Sign in", forgot: "Forgot password?", noAccount: "New to TestSpeedInternet?", create: "Create a free account" },
   signup: {
     title: "Create your free account", subtitle: "Save every speed test, compare providers and share reviews with other customers.", submit: "Create account", have: "Already have an account?", signIn: "Sign in",
-    benefits: ["Keep the history of all your speed tests", "Compare two tests or two internet providers side by side", "Rate your provider and read other customers' reviews", "Free forever — no ads in your dashboard"],
+    benefits: ["Keep the history of all your speed tests", "Compare two tests or two internet providers side by side", "Rate your provider and read other customers' reviews", "Free forever, no ads in your dashboard"],
     claim: "Your latest test result will be saved to your new account.", doneTitle: "Account created!", doneText: "We sent a confirmation link to {email}. Click it to confirm your email address.", mailFailed: "Your account works, but we couldn't send the confirmation email right now. You can resend it from your dashboard.", go: "Go to my dashboard",
   },
   forgot: { title: "Forgot your password?", subtitle: "Enter your email and we'll send you a link to choose a new password.", submit: "Send reset link", sentTitle: "Check your inbox", sent: "If an account exists for {email}, a reset link is on its way. It expires in 1 hour.", back: "Back to sign in" },
@@ -33,7 +33,7 @@ const en = {
     hello: "Hi {name} 👋", subtitle: "Your speed tests, comparisons and reviews in one place.", runTest: "Run a new test",
     tabs: { overview: "Overview", tests: "My tests", compare: "Compare", providers: "Providers", reviews: "My reviews", settings: "Settings" },
     verifyBanner: "Please confirm your email address ({email}). Reviews you write are published once your email is confirmed.", resend: "Resend email", resent: "Confirmation email sent.",
-    gateTitle: "Confirm your email to open your dashboard", gateText: "We sent a confirmation link to {email}. Click it to activate your account — then your saved tests, comparisons and reviews unlock.", gateRefresh: "I've confirmed my email", gateNotYet: "Not confirmed yet — open the link in the email first.", gateSpam: "Can't find it? Check your spam or promotions folder, or send a new link.", gateOther: "Use another account",
+    gateTitle: "Confirm your email to open your dashboard", gateText: "We sent a confirmation link to {email}. Click it to activate your account, then your saved tests, comparisons and reviews unlock.", gateRefresh: "I've confirmed my email", gateNotYet: "Not confirmed yet, open the link in the email first.", gateSpam: "Can't find it? Check your spam or promotions folder, or send a new link.", gateOther: "Use another account",
     stats: { tests: "Tests run", avgDown: "Avg. download", avgUp: "Avg. upload", avgPing: "Avg. ping", bestDown: "Best download" },
     chartTitle: "Your speed over time", chartEmpty: "Run a couple of tests to see your speed trend.", emptyTitle: "No tests yet", emptyText: "Run a speed test while signed in and it's saved here automatically.", loading: "Loading…",
     latest: "Latest tests", viewAll: "View all",
@@ -43,7 +43,7 @@ const en = {
     compareSel: "Compare selected", selectHint: "Select two tests to compare them.", unknown: "Unknown provider", modes: { full: "Full test", download: "Download", upload: "Upload", ping: "Ping" }, count: "{n} tests",
   },
   compare: {
-    title: "Compare two tests", subtitle: "Pick any two tests — for example your home and office connections, or two different providers.", a: "Test A", b: "Test B", choose: "Choose a test",
+    title: "Compare two tests", subtitle: "Pick any two tests, for example your home and office connections, or two different providers.", a: "Test A", b: "Test B", choose: "Choose a test",
     needTwo: "You need at least two saved tests to compare.", winner: "Better", tie: "Same", faster: "{p}% faster", lower: "{p}% lower", metric: "Metric", overall: "Overall winner", draw: "It's a draw",
     ratings: { excellent: "Excellent", good: "Good", fair: "Fair", slow: "Slow" },
   },
@@ -70,13 +70,13 @@ const fr: AccountMessages = {
   meta: { login: "Connexion", signup: "Créez votre compte gratuit", forgot: "Mot de passe oublié", reset: "Nouveau mot de passe", verify: "Confirmez votre e-mail", dashboard: "Mon tableau de bord", desc: "Votre compte TestSpeedInternet : tests enregistrés, comparaisons de fournisseurs et avis." },
   fields: {
     name: "Nom complet", namePh: "ex. Sara Benali", email: "Adresse e-mail", emailPh: "vous@exemple.com", phone: "Numéro de téléphone", phonePh: "Numéro de téléphone",
-    country: "Pays", countryAuto: "Détecté automatiquement — modifiez-le si besoin", password: "Mot de passe", passwordPh: "Au moins 8 caractères", newPassword: "Nouveau mot de passe",
+    country: "Pays", countryAuto: "Détecté automatiquement, modifiez-le si besoin", password: "Mot de passe", passwordPh: "Au moins 8 caractères", newPassword: "Nouveau mot de passe",
     currentPassword: "Mot de passe actuel", show: "Afficher le mot de passe", hide: "Masquer le mot de passe", searchCountry: "Rechercher un pays ou un indicatif", noCountries: "Aucun pays trouvé", selectCountry: "Choisir le pays",
     terms: "J'accepte les [Conditions d'utilisation](/terms) et la [Politique de confidentialité](/privacy).", marketing: "Recevoir de temps en temps des conseils et nouveautés (désinscription à tout moment).", language: "Langue des e-mails",
   },
   strength: { label: "Robustesse du mot de passe", weak: "Faible", fair: "Moyen", good: "Bon", strong: "Fort" },
   errors: {
-    generic: "Une erreur s'est produite. Veuillez réessayer.", network: "Erreur réseau — vérifiez votre connexion et réessayez.", name: "Veuillez saisir votre nom complet.", email: "Veuillez saisir une adresse e-mail valide.",
+    generic: "Une erreur s'est produite. Veuillez réessayer.", network: "Erreur réseau, vérifiez votre connexion et réessayez.", name: "Veuillez saisir votre nom complet.", email: "Veuillez saisir une adresse e-mail valide.",
     phone: "Veuillez saisir un numéro de téléphone valide.", country: "Veuillez choisir votre pays.", short: "Utilisez au moins 8 caractères.", weak: "Utilisez des lettres et au moins un chiffre.", terms: "Veuillez accepter les conditions pour continuer.",
     captcha: "Veuillez compléter la vérification.", captchaFailed: "La vérification a expiré. Recommencez-la.", emailTaken: "Un compte existe déjà avec cet e-mail. Essayez de vous connecter.",
     badLogin: "E-mail ou mot de passe incorrect.", tooMany: "Trop de tentatives. Patientez quelques minutes puis réessayez.", disabled: "Ce compte a été désactivé. Contactez le support.",
@@ -87,7 +87,7 @@ const fr: AccountMessages = {
   login: { title: "Bon retour", subtitle: "Connectez-vous pour retrouver vos tests et comparer les fournisseurs.", submit: "Se connecter", forgot: "Mot de passe oublié ?", noAccount: "Nouveau sur TestSpeedInternet ?", create: "Créer un compte gratuit" },
   signup: {
     title: "Créez votre compte gratuit", subtitle: "Enregistrez chaque test, comparez les fournisseurs et partagez vos avis avec d'autres clients.", submit: "Créer mon compte", have: "Vous avez déjà un compte ?", signIn: "Se connecter",
-    benefits: ["Gardez l'historique de tous vos tests de débit", "Comparez deux tests ou deux fournisseurs côte à côte", "Notez votre fournisseur et lisez les avis des clients", "Gratuit pour toujours — sans pub dans votre espace"],
+    benefits: ["Gardez l'historique de tous vos tests de débit", "Comparez deux tests ou deux fournisseurs côte à côte", "Notez votre fournisseur et lisez les avis des clients", "Gratuit pour toujours, sans pub dans votre espace"],
     claim: "Votre dernier résultat sera enregistré dans votre nouveau compte.", doneTitle: "Compte créé !", doneText: "Nous avons envoyé un lien de confirmation à {email}. Cliquez dessus pour confirmer votre adresse.", mailFailed: "Votre compte fonctionne, mais l'e-mail de confirmation n'a pas pu être envoyé. Vous pourrez le renvoyer depuis votre tableau de bord.", go: "Aller au tableau de bord",
   },
   forgot: { title: "Mot de passe oublié ?", subtitle: "Saisissez votre e-mail, nous vous enverrons un lien pour choisir un nouveau mot de passe.", submit: "Envoyer le lien", sentTitle: "Vérifiez votre boîte mail", sent: "Si un compte existe pour {email}, un lien de réinitialisation arrive. Il expire dans 1 heure.", back: "Retour à la connexion" },
@@ -107,7 +107,7 @@ const fr: AccountMessages = {
     compareSel: "Comparer la sélection", selectHint: "Sélectionnez deux tests pour les comparer.", unknown: "Fournisseur inconnu", modes: { full: "Test complet", download: "Descendant", upload: "Montant", ping: "Ping" }, count: "{n} tests",
   },
   compare: {
-    title: "Comparer deux tests", subtitle: "Choisissez deux tests — par exemple la maison et le bureau, ou deux fournisseurs différents.", a: "Test A", b: "Test B", choose: "Choisir un test",
+    title: "Comparer deux tests", subtitle: "Choisissez deux tests, par exemple la maison et le bureau, ou deux fournisseurs différents.", a: "Test A", b: "Test B", choose: "Choisir un test",
     needTwo: "Il vous faut au moins deux tests enregistrés pour comparer.", winner: "Meilleur", tie: "Égalité", faster: "{p} % plus rapide", lower: "{p} % plus bas", metric: "Mesure", overall: "Grand gagnant", draw: "Match nul",
     ratings: { excellent: "Excellent", good: "Bon", fair: "Correct", slow: "Lent" },
   },
@@ -132,7 +132,7 @@ const es: AccountMessages = {
   meta: { login: "Iniciar sesión", signup: "Crea tu cuenta gratis", forgot: "Contraseña olvidada", reset: "Nueva contraseña", verify: "Confirma tu correo", dashboard: "Mi panel", desc: "Tu cuenta de TestSpeedInternet: tests guardados, comparativas de proveedores y reseñas." },
   fields: {
     name: "Nombre completo", namePh: "p. ej. Sara Benali", email: "Correo electrónico", emailPh: "tu@ejemplo.com", phone: "Teléfono", phonePh: "Número de teléfono",
-    country: "País", countryAuto: "Detectado automáticamente — cámbialo si hace falta", password: "Contraseña", passwordPh: "Mínimo 8 caracteres", newPassword: "Nueva contraseña",
+    country: "País", countryAuto: "Detectado automáticamente, cámbialo si hace falta", password: "Contraseña", passwordPh: "Mínimo 8 caracteres", newPassword: "Nueva contraseña",
     currentPassword: "Contraseña actual", show: "Mostrar contraseña", hide: "Ocultar contraseña", searchCountry: "Buscar país o prefijo", noCountries: "No se encontraron países", selectCountry: "Elegir país",
     terms: "Acepto los [Términos de uso](/terms) y la [Política de privacidad](/privacy).", marketing: "Envíame consejos y novedades de vez en cuando (puedes darte de baja cuando quieras).", language: "Idioma de los correos",
   },
@@ -194,13 +194,13 @@ const ar: AccountMessages = {
   meta: { login: "تسجيل الدخول", signup: "أنشئ حسابك المجاني", forgot: "نسيت كلمة المرور", reset: "كلمة مرور جديدة", verify: "تأكيد البريد الإلكتروني", dashboard: "لوحة التحكم", desc: "حسابك في TestSpeedInternet: الاختبارات المحفوظة ومقارنة المزوّدين والتقييمات." },
   fields: {
     name: "الاسم الكامل", namePh: "مثال: سارة بنعلي", email: "البريد الإلكتروني", emailPh: "you@example.com", phone: "رقم الهاتف", phonePh: "رقم الهاتف",
-    country: "الدولة", countryAuto: "تم اكتشافها تلقائيًا — يمكنك تغييرها", password: "كلمة المرور", passwordPh: "8 أحرف على الأقل", newPassword: "كلمة المرور الجديدة",
+    country: "الدولة", countryAuto: "تم اكتشافها تلقائيًا, يمكنك تغييرها", password: "كلمة المرور", passwordPh: "8 أحرف على الأقل", newPassword: "كلمة المرور الجديدة",
     currentPassword: "كلمة المرور الحالية", show: "إظهار كلمة المرور", hide: "إخفاء كلمة المرور", searchCountry: "ابحث عن دولة أو رمز", noCountries: "لا توجد نتائج", selectCountry: "اختر الدولة",
     terms: "أوافق على [شروط الاستخدام](/terms) و[سياسة الخصوصية](/privacy).", marketing: "أرسلوا لي نصائح وأخبارًا من حين لآخر (يمكن إلغاء الاشتراك في أي وقت).", language: "لغة الرسائل",
   },
   strength: { label: "قوة كلمة المرور", weak: "ضعيفة", fair: "مقبولة", good: "جيدة", strong: "قوية" },
   errors: {
-    generic: "حدث خطأ ما. حاول مرة أخرى.", network: "خطأ في الشبكة — تحقق من اتصالك وحاول مجددًا.", name: "يرجى إدخال اسمك الكامل.", email: "يرجى إدخال بريد إلكتروني صالح.",
+    generic: "حدث خطأ ما. حاول مرة أخرى.", network: "خطأ في الشبكة, تحقق من اتصالك وحاول مجددًا.", name: "يرجى إدخال اسمك الكامل.", email: "يرجى إدخال بريد إلكتروني صالح.",
     phone: "يرجى إدخال رقم هاتف صالح.", country: "يرجى اختيار دولتك.", short: "استخدم 8 أحرف على الأقل.", weak: "استخدم أحرفًا ورقمًا واحدًا على الأقل.", terms: "يرجى قبول الشروط للمتابعة.",
     captcha: "يرجى إكمال التحقق البشري.", captchaFailed: "انتهت صلاحية التحقق. أعد المحاولة.", emailTaken: "يوجد حساب بهذا البريد بالفعل. جرّب تسجيل الدخول.",
     badLogin: "البريد الإلكتروني أو كلمة المرور غير صحيحة.", tooMany: "محاولات كثيرة. انتظر بضع دقائق ثم حاول مجددًا.", disabled: "تم تعطيل هذا الحساب. تواصل مع الدعم.",
@@ -211,7 +211,7 @@ const ar: AccountMessages = {
   login: { title: "مرحبًا بعودتك", subtitle: "سجّل الدخول لرؤية اختباراتك المحفوظة ومقارنة المزوّدين.", submit: "تسجيل الدخول", forgot: "نسيت كلمة المرور؟", noAccount: "جديد في TestSpeedInternet؟", create: "أنشئ حسابًا مجانيًا" },
   signup: {
     title: "أنشئ حسابك المجاني", subtitle: "احفظ كل اختبار، وقارن المزوّدين، وشارك تقييماتك مع العملاء الآخرين.", submit: "إنشاء الحساب", have: "لديك حساب بالفعل؟", signIn: "تسجيل الدخول",
-    benefits: ["احتفظ بسجل جميع اختبارات السرعة", "قارن اختبارين أو مزوّدَين جنبًا إلى جنب", "قيّم مزوّدك واقرأ آراء العملاء الآخرين", "مجاني دائمًا — بلا إعلانات في لوحتك"],
+    benefits: ["احتفظ بسجل جميع اختبارات السرعة", "قارن اختبارين أو مزوّدَين جنبًا إلى جنب", "قيّم مزوّدك واقرأ آراء العملاء الآخرين", "مجاني دائمًا, بلا إعلانات في لوحتك"],
     claim: "سيُحفظ آخر اختبار أجريته في حسابك الجديد.", doneTitle: "تم إنشاء الحساب!", doneText: "أرسلنا رابط تأكيد إلى {email}. اضغط عليه لتأكيد بريدك الإلكتروني.", mailFailed: "حسابك يعمل، لكن تعذّر إرسال رسالة التأكيد الآن. يمكنك إعادة إرسالها من لوحة التحكم.", go: "الذهاب إلى لوحة التحكم",
   },
   forgot: { title: "نسيت كلمة المرور؟", subtitle: "أدخل بريدك وسنرسل لك رابطًا لاختيار كلمة مرور جديدة.", submit: "إرسال الرابط", sentTitle: "تحقق من بريدك", sent: "إذا كان هناك حساب لـ {email} فسيصلك رابط إعادة التعيين. تنتهي صلاحيته خلال ساعة.", back: "العودة لتسجيل الدخول" },
@@ -231,7 +231,7 @@ const ar: AccountMessages = {
     compareSel: "مقارنة المحدد", selectHint: "اختر اختبارين لمقارنتهما.", unknown: "مزوّد غير معروف", modes: { full: "اختبار كامل", download: "تنزيل", upload: "رفع", ping: "بينغ" }, count: "{n} اختبار",
   },
   compare: {
-    title: "قارن بين اختبارين", subtitle: "اختر أي اختبارين — مثل اتصال المنزل والمكتب، أو مزوّدَين مختلفين.", a: "الاختبار أ", b: "الاختبار ب", choose: "اختر اختبارًا",
+    title: "قارن بين اختبارين", subtitle: "اختر أي اختبارين, مثل اتصال المنزل والمكتب، أو مزوّدَين مختلفين.", a: "الاختبار أ", b: "الاختبار ب", choose: "اختر اختبارًا",
     needTwo: "تحتاج إلى اختبارين محفوظين على الأقل للمقارنة.", winner: "الأفضل", tie: "متساوٍ", faster: "أسرع بنسبة {p}%", lower: "أقل بنسبة {p}%", metric: "المقياس", overall: "الفائز", draw: "تعادل",
     ratings: { excellent: "ممتاز", good: "جيد", fair: "مقبول", slow: "بطيء" },
   },
@@ -256,13 +256,13 @@ const ru: AccountMessages = {
   meta: { login: "Вход", signup: "Создайте бесплатный аккаунт", forgot: "Забыли пароль", reset: "Новый пароль", verify: "Подтверждение e-mail", dashboard: "Моя панель", desc: "Ваш аккаунт TestSpeedInternet: сохранённые тесты, сравнение провайдеров и отзывы." },
   fields: {
     name: "Полное имя", namePh: "например, Анна Петрова", email: "Электронная почта", emailPh: "you@example.com", phone: "Номер телефона", phonePh: "Номер телефона",
-    country: "Страна", countryAuto: "Определена автоматически — при необходимости измените", password: "Пароль", passwordPh: "Минимум 8 символов", newPassword: "Новый пароль",
+    country: "Страна", countryAuto: "Определена автоматически: при необходимости измените", password: "Пароль", passwordPh: "Минимум 8 символов", newPassword: "Новый пароль",
     currentPassword: "Текущий пароль", show: "Показать пароль", hide: "Скрыть пароль", searchCountry: "Поиск страны или кода", noCountries: "Страны не найдены", selectCountry: "Выберите страну",
     terms: "Я принимаю [Условия использования](/terms) и [Политику конфиденциальности](/privacy).", marketing: "Присылайте мне советы и новости (можно отписаться в любой момент).", language: "Язык писем",
   },
   strength: { label: "Надёжность пароля", weak: "Слабый", fair: "Средний", good: "Хороший", strong: "Надёжный" },
   errors: {
-    generic: "Что-то пошло не так. Попробуйте ещё раз.", network: "Ошибка сети — проверьте подключение и повторите.", name: "Введите полное имя.", email: "Введите корректный e-mail.",
+    generic: "Что-то пошло не так. Попробуйте ещё раз.", network: "Ошибка сети: проверьте подключение и повторите.", name: "Введите полное имя.", email: "Введите корректный e-mail.",
     phone: "Введите корректный номер телефона.", country: "Выберите страну.", short: "Минимум 8 символов.", weak: "Используйте буквы и хотя бы одну цифру.", terms: "Примите условия, чтобы продолжить.",
     captcha: "Пройдите проверку.", captchaFailed: "Проверка устарела. Пройдите её снова.", emailTaken: "Аккаунт с этим e-mail уже существует. Попробуйте войти.",
     badLogin: "Неверный e-mail или пароль.", tooMany: "Слишком много попыток. Подождите несколько минут.", disabled: "Аккаунт отключён. Обратитесь в поддержку.",
@@ -273,19 +273,19 @@ const ru: AccountMessages = {
   login: { title: "С возвращением", subtitle: "Войдите, чтобы видеть сохранённые тесты и сравнивать провайдеров.", submit: "Войти", forgot: "Забыли пароль?", noAccount: "Впервые на TestSpeedInternet?", create: "Создать бесплатный аккаунт" },
   signup: {
     title: "Создайте бесплатный аккаунт", subtitle: "Сохраняйте каждый тест, сравнивайте провайдеров и делитесь отзывами с другими клиентами.", submit: "Создать аккаунт", have: "Уже есть аккаунт?", signIn: "Войти",
-    benefits: ["История всех ваших тестов скорости", "Сравнение двух тестов или двух провайдеров", "Оценивайте провайдера и читайте отзывы клиентов", "Бесплатно навсегда — без рекламы в панели"],
+    benefits: ["История всех ваших тестов скорости", "Сравнение двух тестов или двух провайдеров", "Оценивайте провайдера и читайте отзывы клиентов", "Бесплатно навсегда: без рекламы в панели"],
     claim: "Ваш последний результат будет сохранён в новом аккаунте.", doneTitle: "Аккаунт создан!", doneText: "Мы отправили ссылку для подтверждения на {email}. Перейдите по ней, чтобы подтвердить адрес.", mailFailed: "Аккаунт работает, но письмо с подтверждением сейчас не отправилось. Его можно отправить повторно из панели.", go: "Перейти в панель",
   },
-  forgot: { title: "Забыли пароль?", subtitle: "Введите e-mail — мы пришлём ссылку для нового пароля.", submit: "Отправить ссылку", sentTitle: "Проверьте почту", sent: "Если аккаунт для {email} существует, ссылка уже в пути. Она действует 1 час.", back: "Назад ко входу" },
+  forgot: { title: "Забыли пароль?", subtitle: "Введите e-mail: мы пришлём ссылку для нового пароля.", submit: "Отправить ссылку", sentTitle: "Проверьте почту", sent: "Если аккаунт для {email} существует, ссылка уже в пути. Она действует 1 час.", back: "Назад ко входу" },
   reset: { title: "Задайте новый пароль", subtitle: "Выберите надёжный пароль, который вы больше нигде не используете.", submit: "Сохранить пароль", invalid: "Ссылка для сброса недействительна или устарела.", again: "Запросить новую ссылку" },
   verify: { okTitle: "E-mail подтверждён", okText: "Спасибо! Ваш адрес подтверждён, аккаунт полностью активен.", badTitle: "Ссылка устарела", badText: "Ссылка недействительна, уже использована или устарела. Войдите и запросите новую в панели.", dashboard: "Открыть панель", signIn: "Войти" },
   dash: {
     hello: "Привет, {name} 👋", subtitle: "Ваши тесты, сравнения и отзывы в одном месте.", runTest: "Новый тест",
     tabs: { overview: "Обзор", tests: "Мои тесты", compare: "Сравнить", providers: "Провайдеры", reviews: "Мои отзывы", settings: "Настройки" },
     verifyBanner: "Подтвердите e-mail ({email}). Отзывы публикуются после подтверждения адреса.", resend: "Отправить снова", resent: "Письмо отправлено.",
-    gateTitle: "Подтвердите e-mail, чтобы открыть личный кабинет", gateText: "Мы отправили ссылку для подтверждения на {email}. Перейдите по ней, чтобы активировать аккаунт — после этого откроются ваши тесты, сравнения и отзывы.", gateRefresh: "Я подтвердил e-mail", gateNotYet: "Ещё не подтверждено — сначала откройте ссылку из письма.", gateSpam: "Не нашли письмо? Проверьте папку «Спам» или отправьте новую ссылку.", gateOther: "Войти в другой аккаунт",
+    gateTitle: "Подтвердите e-mail, чтобы открыть личный кабинет", gateText: "Мы отправили ссылку для подтверждения на {email}. Перейдите по ней, чтобы активировать аккаунт, после этого откроются ваши тесты, сравнения и отзывы.", gateRefresh: "Я подтвердил e-mail", gateNotYet: "Ещё не подтверждено: сначала откройте ссылку из письма.", gateSpam: "Не нашли письмо? Проверьте папку «Спам» или отправьте новую ссылку.", gateOther: "Войти в другой аккаунт",
     stats: { tests: "Тестов", avgDown: "Ср. загрузка", avgUp: "Ср. отдача", avgPing: "Ср. пинг", bestDown: "Лучшая загрузка" },
-    chartTitle: "Ваша скорость во времени", chartEmpty: "Сделайте пару тестов, чтобы увидеть динамику.", emptyTitle: "Тестов пока нет", emptyText: "Запустите тест, войдя в аккаунт, — он сохранится здесь автоматически.", loading: "Загрузка…",
+    chartTitle: "Ваша скорость во времени", chartEmpty: "Сделайте пару тестов, чтобы увидеть динамику.", emptyTitle: "Тестов пока нет", emptyText: "Запустите тест, войдя в аккаунт, он сохранится здесь автоматически.", loading: "Загрузка…",
     latest: "Последние тесты", viewAll: "Все тесты",
   },
   tests: {
@@ -293,7 +293,7 @@ const ru: AccountMessages = {
     compareSel: "Сравнить выбранные", selectHint: "Выберите два теста для сравнения.", unknown: "Неизвестный провайдер", modes: { full: "Полный тест", download: "Загрузка", upload: "Отдача", ping: "Пинг" }, count: "Тестов: {n}",
   },
   compare: {
-    title: "Сравнение двух тестов", subtitle: "Выберите любые два теста — например, дом и офис или двух разных провайдеров.", a: "Тест A", b: "Тест B", choose: "Выберите тест",
+    title: "Сравнение двух тестов", subtitle: "Выберите любые два теста, например, дом и офис или двух разных провайдеров.", a: "Тест A", b: "Тест B", choose: "Выберите тест",
     needTwo: "Для сравнения нужно минимум два сохранённых теста.", winner: "Лучше", tie: "Равно", faster: "быстрее на {p}%", lower: "ниже на {p}%", metric: "Показатель", overall: "Победитель", draw: "Ничья",
     ratings: { excellent: "Отлично", good: "Хорошо", fair: "Средне", slow: "Медленно" },
   },
@@ -303,7 +303,7 @@ const ru: AccountMessages = {
     profile: "Профиль", profileText: "В отзывах имя показывается как имя + инициал фамилии.", save: "Сохранить", saved: "Сохранено.", email: "E-mail", verified: "Подтверждён", notVerified: "Не подтверждён",
     password: "Пароль", passwordText: "Смена пароля завершит сеансы на других устройствах.", change: "Сменить пароль", changed: "Пароль изменён.",
     data: "Ваши данные", dataText: "Скачайте копию профиля, тестов и отзывов (JSON).", export: "Экспорт данных",
-    danger: "Удаление аккаунта", dangerText: "Аккаунт и отзывы будут удалены навсегда, тесты — обезличены. Отменить нельзя.", delete: "Удалить аккаунт", deleteConfirm: "Введите пароль для подтверждения", deleted: "Ваш аккаунт удалён.", cancel: "Отмена",
+    danger: "Удаление аккаунта", dangerText: "Аккаунт и отзывы будут удалены навсегда, тесты, обезличены. Отменить нельзя.", delete: "Удалить аккаунт", deleteConfirm: "Введите пароль для подтверждения", deleted: "Ваш аккаунт удалён.", cancel: "Отмена",
     memberSince: "С нами с {date}",
   },
   prompt: {

@@ -11,7 +11,7 @@ const en = {
   close: "Close",
   checking: "Checking…",
   success: "Done! You're verified.",
-  fail: "Not quite — try again.",
+  fail: "Not quite, try again.",
   expired: "The puzzle expired. Here's a new one.",
   error: "Couldn't load the puzzle. Try again.",
   keyboard: "Use the arrow keys to move the piece and Enter to confirm.",

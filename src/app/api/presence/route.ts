@@ -47,7 +47,7 @@ export async function POST(request: Request) {
     if (geo?.region) data.region = geo.region;
     if (geo?.isp) data.isp = ispBrand(geo.isp).name;
     if (geo?.lat != null && geo?.lon != null) {
-      data.lat = Math.round(geo.lat * 100) / 100; // ~1 km — city level, not exact address
+      data.lat = Math.round(geo.lat * 100) / 100; // ~1 km, city level, not exact address
       data.lon = Math.round(geo.lon * 100) / 100;
     }
     await ref.set(data, { merge: true });

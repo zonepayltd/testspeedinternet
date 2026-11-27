@@ -6,7 +6,7 @@ import { body, err, isResponse, localeOf, ok, requireUser } from "../_util";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-// POST /api/account/resend — send the email confirmation link again.
+// POST /api/account/resend, send the email confirmation link again.
 export async function POST(req: Request) {
   const u = await requireUser();
   if (isResponse(u)) return u;

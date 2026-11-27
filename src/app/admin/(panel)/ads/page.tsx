@@ -196,7 +196,7 @@ export default function AdminAdsPage() {
       <PageHeader
         title="Ads"
         icon={Megaphone}
-        description="AdSense, image, card, text and script ads — where they show and how they perform."
+        description="AdSense, image, card, text and script ads, where they show and how they perform."
         actions={
           <>
             <Button icon={RefreshCw} onClick={load} aria-label="Refresh">

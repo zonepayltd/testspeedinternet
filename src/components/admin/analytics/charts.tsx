@@ -269,7 +269,7 @@ export function Heatmap({ data }: { data: number[][] }) {
                     key={h}
                     onMouseEnter={() => setHover({ d, h })}
                     onMouseLeave={() => setHover(null)}
-                    title={`${DAYS[d]} ${String(h).padStart(2, "0")}:00 — ${v} page views`}
+                    title={`${DAYS[d]} ${String(h).padStart(2, "0")}:00, ${v} page views`}
                     className={`h-5 rounded-[4px] ${v ? "" : "bg-slate-100 dark:bg-white/[0.04]"} ${hover && hover.d === d && hover.h === h ? "ring-2 ring-slate-900/40 dark:ring-white/50" : ""}`}
                     style={v ? { background: `rgba(37, 99, 235, ${0.12 + a * 0.88})` } : undefined}
                   />

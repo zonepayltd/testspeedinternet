@@ -3,7 +3,7 @@
 // Login succeeds if the username + password match EITHER:
 //   1. ADMIN_USERNAME / ADMIN_PASSWORD environment variables (Vercel), or
 //   2. the credentials saved in Firestore at admin/credentials
-//      (password stored only as a salted scrypt hash — never in plain text).
+//      (password stored only as a salted scrypt hash, never in plain text).
 // Changing the password in Admin → Settings → Security writes to Firestore, so it
 // takes effect immediately, with no redeploy.
 import "server-only";

@@ -11,6 +11,7 @@ const en = {
   railTitle: "Your brand here",
   railText: "Reach people who care about fast internet.",
   railPoints: ["Real, engaged visitors", "Banners, cards & native ads", "Clear monthly reports"],
+  interstitial: { label: "Advertisement", close: "Close ad", continue: "Continue to site" },
   product: {
     eyebrow: "Featured product spot",
     titleLead: "Add",
@@ -35,6 +36,7 @@ const fr: PromoAdMessages = {
   railTitle: "Votre marque ici",
   railText: "Touchez des internautes exigeants sur la vitesse.",
   railPoints: ["Visiteurs réels et engagés", "Bannières, cartes et natif", "Rapports mensuels clairs"],
+  interstitial: { label: "Publicité", close: "Fermer la publicité", continue: "Continuer vers le site" },
   product: {
     eyebrow: "Emplacement produit",
     titleLead: "Ajoutez",
@@ -58,6 +60,7 @@ const es: PromoAdMessages = {
   railTitle: "Tu marca aquí",
   railText: "Llega a personas que valoran un internet rápido.",
   railPoints: ["Visitantes reales y activos", "Banners, tarjetas y nativos", "Informes mensuales claros"],
+  interstitial: { label: "Publicidad", close: "Cerrar anuncio", continue: "Continuar al sitio" },
   product: {
     eyebrow: "Espacio para productos",
     titleLead: "Añade",
@@ -81,6 +84,7 @@ const ar: PromoAdMessages = {
   railTitle: "علامتك التجارية هنا",
   railText: "صِل إلى من يهتمون بإنترنت سريع.",
   railPoints: ["زوار حقيقيون ومتفاعلون", "بانرات وبطاقات وإعلانات أصلية", "تقارير شهرية واضحة"],
+  interstitial: { label: "إعلان", close: "إغلاق الإعلان", continue: "متابعة إلى الموقع" },
   product: {
     eyebrow: "مساحة لعرض المنتجات",
     titleLead: "أضف",
@@ -104,6 +108,7 @@ const ru: PromoAdMessages = {
   railTitle: "Ваш бренд здесь",
   railText: "Аудитория, которой важен быстрый интернет.",
   railPoints: ["Реальные, вовлечённые посетители", "Баннеры, карточки и нативная реклама", "Понятные ежемесячные отчёты"],
+  interstitial: { label: "Реклама", close: "Закрыть рекламу", continue: "Перейти на сайт" },
   product: {
     eyebrow: "Место для товара",
     titleLead: "Добавьте",

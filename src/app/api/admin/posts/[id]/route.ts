@@ -80,12 +80,12 @@ async function save(request: Request, ctx: Ctx, partial: boolean) {
   }
 }
 
-/** PUT /api/admin/posts/:id — full save from the editor. */
+/** PUT /api/admin/posts/:id, full save from the editor. */
 export function PUT(request: Request, ctx: Ctx) {
   return save(request, ctx, false);
 }
 
-/** PATCH /api/admin/posts/:id — partial update, e.g. { status: "published" }. */
+/** PATCH /api/admin/posts/:id, partial update, e.g. { status: "published" }. */
 export function PATCH(request: Request, ctx: Ctx) {
   return save(request, ctx, true);
 }

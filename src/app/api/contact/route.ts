@@ -15,7 +15,7 @@ export async function POST(request: Request) {
     return Response.json({ ok: false, error: "Invalid request." }, { status: 400 });
   }
 
-  // Honeypot — bots fill this; humans never see it.
+  // Honeypot, bots fill this; humans never see it.
   if (b.website) return Response.json({ ok: true });
 
   const name = String(b.name || "").trim();
@@ -29,7 +29,7 @@ export async function POST(request: Request) {
     return Response.json({ ok: false, error: "Please fill in all required fields." }, { status: 400 });
   }
 
-  // Captcha — if it fails, the message is NOT sent.
+  // Captcha, if it fails, the message is NOT sent.
   // Built-in slider captcha (src/lib/captcha.ts): the form sends a single-use pass token.
   const captchaOk = verifyPass(captchaToken, "contact");
   if (!captchaOk) {

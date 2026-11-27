@@ -1,4 +1,4 @@
-// Firebase Admin SDK — server-only. Powers all Firestore access (analytics,
+// Firebase Admin SDK, server-only. Powers all Firestore access (analytics,
 // blog, settings) through API routes. Never imported into client components.
 import "server-only";
 import { initializeApp, getApps, cert, type App } from "firebase-admin/app";

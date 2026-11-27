@@ -74,7 +74,7 @@ export default function EmailPanel() {
       const s = await api<Status>("/api/admin/mail", { method: "PUT", json: { ...form, port: Number(form.port) } });
       apply(s);
       setConn(s.verify || null);
-      if (s.verify?.ok) toast("Saved — connected to the mail server");
+      if (s.verify?.ok) toast("Saved, connected to the mail server");
       else toast("Saved, but the mail server rejected the login", "error");
     } catch (err) {
       setError(err instanceof Error ? err.message : "Save failed");

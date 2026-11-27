@@ -43,8 +43,8 @@ Les chiffres ci-dessous sont des valeurs typiques, basées sur les bandes passan
 | Appel vidéo HD en groupe | 3–6 Mb/s | 2–4 Mb/s | La vue galerie consomme plus en descendant |
 | Partage d'écran | 1–3 Mb/s | 1–3 Mb/s en plus | Augmente avec le mouvement et la résolution |
 | Bureau à distance / VDI (Citrix, RDP) | 2–10 Mb/s | 1–2 Mb/s | Très sensible à la latence |
-| Envoi de gros fichiers (1 Go) | — | Le plus élevé possible | Environ 14 min à 10 Mb/s, moins de 3 min à 50 Mb/s |
-| Vidéo HD en streaming pendant une pause | 5–8 Mb/s | — | La 4K demande environ 15 à 25 Mb/s |
+| Envoi de gros fichiers (1 Go) | - | Le plus élevé possible | Environ 14 min à 10 Mb/s, moins de 3 min à 50 Mb/s |
+| Vidéo HD en streaming pendant une pause | 5–8 Mb/s | - | La 4K demande environ 15 à 25 Mb/s |
 
 Le constat est clair : prises isolément, les applications de travail ne demandent pas grand-chose. Les ennuis commencent quand elles tournent en même temps que le streaming, les jeux, les sauvegardes cloud et les mises à jour de téléphone de tout le monde.
 

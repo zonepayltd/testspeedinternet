@@ -48,7 +48,7 @@ export async function GET() {
   }
 }
 
-/** PATCH /api/admin/messages  { ids: string[], read?: boolean, handled?: boolean } — bulk update. */
+/** PATCH /api/admin/messages  { ids: string[], read?: boolean, handled?: boolean }, bulk update. */
 export async function PATCH(request: Request) {
   if (!(await requireAdmin())) return unauthorized();
   if (!adminConfigured) return Response.json({ ok: false, error: "Firebase not configured" }, { status: 200 });

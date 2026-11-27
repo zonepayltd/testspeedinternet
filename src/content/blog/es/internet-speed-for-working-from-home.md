@@ -43,8 +43,8 @@ Las cifras siguientes son valores típicos basados en el ancho de banda que reco
 | Videollamada HD en grupo | 3–6 Mbps | 2–4 Mbps | La vista de galería consume más descarga |
 | Compartir pantalla | 1–3 Mbps | 1–3 Mbps extra | Aumenta con el movimiento y la resolución |
 | Escritorio remoto / VDI (Citrix, RDP) | 2–10 Mbps | 1–2 Mbps | Muy sensible a la latencia |
-| Subir archivos grandes (1 GB) | — | Cuanto más, mejor | Unos 14 min a 10 Mbps, menos de 3 min a 50 Mbps |
-| Ver vídeo en HD en un descanso | 5–8 Mbps | — | El 4K necesita unos 15–25 Mbps |
+| Subir archivos grandes (1 GB) | - | Cuanto más, mejor | Unos 14 min a 10 Mbps, menos de 3 min a 50 Mbps |
+| Ver vídeo en HD en un descanso | 5–8 Mbps | - | El 4K necesita unos 15–25 Mbps |
 
 El patrón está claro: las apps de trabajo por separado no necesitan mucho. El problema empieza cuando funcionan a la vez que el streaming, los juegos, las copias de seguridad en la nube y las actualizaciones de móviles de todos los demás.
 

@@ -9,7 +9,7 @@ import { splitLocale, pick } from "@/i18n/config";
 import { useLocale } from "@/i18n/client";
 import { commonMessages } from "@/i18n/messages/common";
 
-function sendEvent(adId: string, type: "impression" | "click") {
+export function sendEvent(adId: string, type: "impression" | "click") {
   let visitorId = "";
   try {
     visitorId = localStorage.getItem("tsi_vid") || "";
@@ -42,7 +42,7 @@ function useDevice(): "mobile" | "desktop" | null {
 }
 
 /**
- * <AdSlot placement="top" /> — shows the best matching active ad for this spot.
+ * <AdSlot placement="top" />, shows the best matching active ad for this spot.
  * Matching: placement, page scope (language prefix stripped), language, device,
  * schedule. Lowest priority number wins; ads with the same priority rotate.
  * The in-content slot on blog articles also serves "inArticle" ads (preferred).

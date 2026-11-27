@@ -1,6 +1,6 @@
 "use client";
 
-// "Delete all analytics" — clears page views, visitors, online sessions,
+// "Delete all analytics", clears page views, visitors, online sessions,
 // speed tests and ad statistics in one go (behind a type-DELETE confirm).
 // Messages, blog posts, ads themselves and settings are NOT touched.
 
@@ -40,11 +40,11 @@ export function useWipeAnalytics(onDone?: () => void) {
       }
       setBusy("Ad statistics");
       await api("/api/admin/data", { method: "POST", json: { action: "resetAdStats" } });
-      toast(`All analytics deleted — ${fmtNum(total)} records removed`);
+      toast(`All analytics deleted, ${fmtNum(total)} records removed`);
       window.dispatchEvent(new Event("admin:refresh-badges"));
       onDone?.();
     } catch (e) {
-      toast(e instanceof Error ? e.message : "Delete failed — some data may remain", "error");
+      toast(e instanceof Error ? e.message : "Delete failed, some data may remain", "error");
       onDone?.();
     } finally {
       setBusy(null);

@@ -100,7 +100,7 @@ export default function SettingsView({ initialTab = "general" }: { initialTab?: 
       await api("/api/admin/settings", { method: "PUT", json: body });
       setConfig(body);
       setSaved(body);
-      toast("Settings saved — live on the site within a minute");
+      toast("Settings saved, live on the site within a minute");
     } catch (e) {
       toast(e instanceof Error ? e.message : "Save failed", "error");
     } finally {

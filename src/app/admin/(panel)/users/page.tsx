@@ -116,7 +116,7 @@ export default function UsersPage() {
       <PageHeader
         title="Users"
         icon={UserRound}
-        description="Registered accounts — profile, tests, reviews and email status"
+        description="Registered accounts, profile, tests, reviews and email status"
         actions={
           <>
             <IconButton icon={RefreshCw} label="Refresh" variant="secondary" onClick={load} className={loading ? "[&_svg]:animate-spin" : ""} />
@@ -200,7 +200,7 @@ export default function UsersPage() {
                     <div className="flex min-w-0 items-center gap-3">
                       <Avatar name={u.name} email={u.email} />
                       <div className="min-w-0">
-                        <div className="truncate font-medium text-slate-900 dark:text-white">{u.name || "—"}</div>
+                        <div className="truncate font-medium text-slate-900 dark:text-white">{u.name || "-"}</div>
                         <div className="flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400">
                           <span className="truncate">{u.email}</span>
                           {u.emailVerified ? <BadgeCheck className="h-3.5 w-3.5 shrink-0 text-emerald-500" aria-label="Email verified" /> : <span className="shrink-0 rounded bg-amber-50 px-1 text-[10px] font-medium text-amber-700 dark:bg-amber-400/10 dark:text-amber-300">unverified</span>}

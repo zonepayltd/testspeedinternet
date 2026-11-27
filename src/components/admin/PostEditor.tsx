@@ -129,7 +129,7 @@ export default function PostEditor({ postId }: { postId?: string }) {
       setMeta((m) => ({ createdAt: m?.createdAt || Date.now(), updatedAt: Date.now() }));
       setSlugAuto(false);
       toast(status === "published" ? (form.status === "published" ? "Changes published" : "Post published") : "Draft saved");
-      if (d.slug && d.slug !== payload.slug) toast(`Slug was taken — saved as “${d.slug}”`, "info");
+      if (d.slug && d.slug !== payload.slug) toast(`Slug was taken, saved as “${d.slug}”`, "info");
       if (!postId) router.replace(`/admin/blog/${d.id}`);
     } catch (e) {
       setError(e instanceof Error ? e.message : "Save failed");
@@ -274,7 +274,7 @@ export default function PostEditor({ postId }: { postId?: string }) {
             <Field
               label="URL slug"
               htmlFor="pe-slug"
-              hint={slugAuto ? "Generated from the title — edit it to customise." : "Lowercase letters, numbers and dashes. Changing it breaks existing links."}
+              hint={slugAuto ? "Generated from the title, edit it to customise." : "Lowercase letters, numbers and dashes. Changing it breaks existing links."}
             >
               <div className="flex items-stretch overflow-hidden rounded-lg border border-slate-200 focus-within:border-brand-500 focus-within:ring-4 focus-within:ring-brand-500/10 dark:border-white/10">
                 <span className="hidden items-center border-e border-slate-200 bg-slate-50 px-3 text-xs text-slate-500 dark:border-white/10 dark:bg-white/[0.03] dark:text-slate-400 sm:flex">
@@ -372,7 +372,7 @@ export default function PostEditor({ postId }: { postId?: string }) {
                 </div>
                 <div className="rounded-lg bg-slate-50 px-3 py-2 dark:bg-white/[0.03]">
                   <dt className="text-slate-400 dark:text-slate-500">Updated</dt>
-                  <dd className="mt-0.5 font-medium tabular-nums text-slate-700 dark:text-slate-200">{meta ? fmtDateTime(meta.updatedAt) : "—"}</dd>
+                  <dd className="mt-0.5 font-medium tabular-nums text-slate-700 dark:text-slate-200">{meta ? fmtDateTime(meta.updatedAt) : "-"}</dd>
                 </div>
               </dl>
               <Button variant="primary" className="w-full" icon={published ? Send : Save} onClick={() => save()} loading={saving !== null} disabled={saving !== null}>

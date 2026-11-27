@@ -239,7 +239,7 @@ export default function IpSecurity({ variant = "full" }: { variant?: "full" | "c
               <div className="flex items-baseline justify-between">
                 <span className="text-xs font-medium text-slate-500 dark:text-slate-400">{t.riskScore}</span>
                 <span dir="ltr" className={`tabular text-lg font-bold ${level ? style.text : "text-slate-400"}`}>
-                  {loading ? "—" : risk ?? "—"}
+                  {loading ? "-" : risk ?? "-"}
                   <span className="text-xs font-medium text-slate-400">/100</span>
                 </span>
               </div>
@@ -432,7 +432,7 @@ function Gauge({ value, level, label }: { value: number | null; level: Level | n
       <div className="absolute inset-x-0 bottom-1 flex flex-col items-center">
         {value === null ? (
           level ? (
-            <span className="text-4xl font-extrabold text-slate-400">—</span>
+            <span className="text-4xl font-extrabold text-slate-400">-</span>
           ) : (
             <Skeleton className="mb-1 h-10 w-20" />
           )

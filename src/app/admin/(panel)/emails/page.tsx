@@ -2,26 +2,28 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { AtSign, BadgeCheck, CheckCircle2, Copy, Download, Inbox, Megaphone, RefreshCw, Send, Settings, XCircle } from "lucide-react";
+import { AtSign, BadgeCheck, CheckCircle2, Copy, Download, Inbox, MailPlus, Megaphone, RefreshCw, Send, Settings, Trash2, XCircle } from "lucide-react";
 import {
   Badge, Button, Card, EmptyState, Flag, IconButton, PageHeader, Pagination, SearchInput, Skeleton, StatCard, TBody, THead, Table,
-  api, fmtDateTime, fmtNum, timeAgo, useAdminUI,
+  api, fmtDateTime, fmtNum, timeAgo, useAdminUI, type Tone,
 } from "@/components/admin/ui";
 import { ErrorBox, downloadUrl } from "@/components/admin/analytics/charts";
 import { Avatar } from "@/components/admin/users/bits";
 
-type Source = "account" | "review" | "contact";
+type Source = "account" | "review" | "contact" | "newsletter";
 type Row = {
   email: string; name: string; sources: Source[]; verified: boolean; marketing: boolean; userId: string | null; countryCode: string;
   accounts: number; reviews: number; messages: number; firstSeen: number; lastSeen: number;
+  newsletter: "active" | "unsubscribed" | null; subscribedAt: number; locale: string;
 };
-type ListData = { emails: Row[]; total: number; page: number; pages: number; stats: { total: number; verified: number; marketing: number; account: number; review: number; contact: number } };
+type ListData = { emails: Row[]; total: number; page: number; pages: number; stats: { total: number; verified: number; marketing: number; account: number; review: number; contact: number; newsletter: number; newsletterAll: number; newsletterNew7d: number } };
 type Log = { id: string; to: string; subject: string; ok: boolean; error: string | null; ts: number };
 
-const SOURCE_META: Record<Source, { label: string; tone: "blue" | "violet" | "amber" }> = {
+const SOURCE_META: Record<Source, { label: string; tone: Tone }> = {
   account: { label: "Account", tone: "blue" },
   review: { label: "Review", tone: "violet" },
   contact: { label: "Contact", tone: "amber" },
+  newsletter: { label: "Newsletter", tone: "green" },
 };
 type Filter = "" | Source | "marketing" | "verified";
 const FILTERS: { id: Filter; label: string; key: keyof ListData["stats"] }[] = [
@@ -29,12 +31,13 @@ const FILTERS: { id: Filter; label: string; key: keyof ListData["stats"] }[] = [
   { id: "account", label: "Accounts", key: "account" },
   { id: "review", label: "Reviewers", key: "review" },
   { id: "contact", label: "Contact form", key: "contact" },
+  { id: "newsletter", label: "Newsletter subscribers", key: "newsletter" },
   { id: "verified", label: "Verified", key: "verified" },
   { id: "marketing", label: "News opt-in", key: "marketing" },
 ];
 
 export default function EmailsPage() {
-  const { toast } = useAdminUI();
+  const { toast, confirm } = useAdminUI();
   const [qInput, setQInput] = useState("");
   const [q, setQ] = useState("");
   const [filter, setFilter] = useState<Filter>("");
@@ -97,6 +100,17 @@ export default function EmailsPage() {
     }
   };
 
+  const removeSubscriber = async (email: string) => {
+    if (!(await confirm({ title: "Remove from newsletter?", message: `${email} will be deleted from the newsletter list. Their account, reviews and messages are kept.`, confirmLabel: "Remove", danger: true }))) return;
+    try {
+      await api("/api/admin/emails", { method: "DELETE", json: { email } });
+      toast("Removed from the newsletter");
+      load();
+    } catch (e) {
+      toast(e instanceof Error ? e.message : "Delete failed", "error");
+    }
+  };
+
   const s = data?.stats;
   const rows = data?.emails || [];
   const failed = (log || []).filter((l) => !l.ok).length;
@@ -106,7 +120,7 @@ export default function EmailsPage() {
       <PageHeader
         title="Emails"
         icon={AtSign}
-        description="Every email address the site has collected — accounts, reviewers and contact messages"
+        description="Every email address the site has collected, accounts, reviewers, contact messages and newsletter subscribers"
         actions={
           <>
             <IconButton icon={RefreshCw} label="Refresh" variant="secondary" onClick={() => { load(); loadLog(); }} className={loading ? "[&_svg]:animate-spin" : ""} />
@@ -118,9 +132,10 @@ export default function EmailsPage() {
 
       {error && <div className="mb-6"><ErrorBox message={error} onRetry={load} /></div>}
 
-      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-5">
         <StatCard label="Unique emails" icon={AtSign} tone="blue" loading={!data} value={fmtNum(s?.total)} hint="all sources" />
         <StatCard label="Verified" icon={BadgeCheck} tone="green" loading={!data} value={fmtNum(s?.verified)} hint={s?.total ? `${Math.round((s.verified / s.total) * 100)}% confirmed by email` : undefined} />
+        <StatCard label="Newsletter subscribers" icon={MailPlus} tone="green" loading={!data} value={fmtNum(s?.newsletter)} hint={s ? `+${fmtNum(s.newsletterNew7d)} this week · footer sign-up` : undefined} />
         <StatCard label="Product news opt-in" icon={Megaphone} tone="violet" loading={!data} value={fmtNum(s?.marketing)} hint="agreed to receive news" />
         <StatCard label="Emails sent" icon={Send} tone={failed ? "rose" : "cyan"} loading={log === null} value={fmtNum(log?.length)} hint={log ? (failed ? `${failed} failed (last 100)` : "last 100, all delivered to the server") : undefined} />
       </div>
@@ -160,6 +175,7 @@ export default function EmailsPage() {
                   <th>Country</th>
                   <th>First seen</th>
                   <th>Last activity</th>
+                  <th className="w-10"><span className="sr-only">Actions</span></th>
                 </tr>
               </THead>
               <TBody>
@@ -171,7 +187,7 @@ export default function EmailsPage() {
                         <div className="min-w-0">
                           <a href={`mailto:${r.email}`} className="block truncate font-medium text-slate-900 hover:text-brand-600 dark:text-white dark:hover:text-brand-300">{r.email}</a>
                           <div className="truncate text-xs text-slate-500 dark:text-slate-400">
-                            {r.name || "—"}
+                            {r.name || "-"}
                             {r.userId && <> · <Link href={`/admin/users?u=${encodeURIComponent(r.userId)}`} className="text-brand-600 hover:underline dark:text-brand-400">account</Link></>}
                           </div>
                         </div>
@@ -189,13 +205,16 @@ export default function EmailsPage() {
                     </td>
                     <td className="whitespace-nowrap">
                       <div className="flex flex-wrap gap-1">
-                        {r.verified ? <Badge tone="green">Verified</Badge> : <Badge tone="slate">Unverified</Badge>}
+                        {(r.sources.includes("account") || r.sources.includes("review")) && (r.verified ? <Badge tone="green">Verified</Badge> : <Badge tone="slate">Unverified</Badge>)}
                         {r.marketing && <Badge tone="violet">News</Badge>}
+                        {r.newsletter === "active" && <Badge tone="green">Subscribed</Badge>}
+                        {r.newsletter === "unsubscribed" && <Badge tone="slate">Unsubscribed</Badge>}
                       </div>
                     </td>
                     <td>{r.countryCode ? <Flag cc={r.countryCode} /> : "–"}</td>
                     <td className="whitespace-nowrap text-xs tabular-nums text-slate-500 dark:text-slate-400">{r.firstSeen ? new Date(r.firstSeen).toLocaleDateString("en-GB", { day: "2-digit", month: "short", year: "numeric" }) : "–"}</td>
                     <td className="whitespace-nowrap text-xs tabular-nums" title={r.lastSeen ? fmtDateTime(r.lastSeen) : undefined}>{r.lastSeen ? timeAgo(r.lastSeen) : "–"}</td>
+                    <td>{r.newsletter && <IconButton icon={Trash2} label="Remove from newsletter" variant="danger-ghost" onClick={() => removeSubscriber(r.email)} />}</td>
                   </tr>
                 ))}
               </TBody>

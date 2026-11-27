@@ -59,6 +59,7 @@ export default function AdPreview({ ad, placement }: { ad: CreativeAd; placement
   const [theme, setTheme] = useState<"light" | "dark">("light");
   const mobile = device === "mobile";
   const rail = placement === "sidebarLeft" || placement === "sidebarRight";
+  const interstitial = placement === "interstitial";
   const slot = (
     <div className={rail ? "" : "mx-auto w-full max-w-3xl"}>
       {(ad.type === "adsense" || ad.type === "html") && !rail && (
@@ -69,7 +70,28 @@ export default function AdPreview({ ad, placement }: { ad: CreativeAd; placement
   );
 
   let page: React.ReactNode;
-  if (rail) {
+  if (interstitial) {
+    page = (
+      <div className="relative">
+        <div className="space-y-6 px-5 py-6 opacity-60">
+          <Bar w="55%" h={18} />
+          <MockText lines={3} />
+          <MockSpeedTest />
+          <MockText lines={4} />
+        </div>
+        <div className="absolute inset-0 flex items-center justify-center bg-slate-950/70 p-6">
+          <div className="w-full max-w-md">
+            <div className="mb-2 flex items-center justify-between text-[10px] font-semibold uppercase tracking-wider text-white/70">
+              <span>Advertisement</span>
+              <span className="flex h-7 w-7 items-center justify-center rounded-full bg-white/15 text-sm text-white">✕</span>
+            </div>
+            <AdCreative ad={ad} compact preview />
+            <p className="mt-2 text-center text-xs font-semibold text-white/80">Continue to site →</p>
+          </div>
+        </div>
+      </div>
+    );
+  } else if (rail) {
     page = (
       <div className={`flex gap-5 px-4 py-6 ${placement === "sidebarRight" ? "flex-row-reverse" : ""}`}>
         <div className="w-[160px] shrink-0">{slot}</div>

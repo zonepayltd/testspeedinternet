@@ -37,7 +37,7 @@ export function middleware(req: NextRequest, event: NextFetchEvent) {
 
   const seg = pathname.split("/")[1];
 
-  // "/en/..." is the same as "/..." — redirect so there's one URL per page.
+  // "/en/..." is the same as "/...", redirect so there's one URL per page.
   if (seg === DEFAULT_LOCALE) {
     const url = req.nextUrl.clone();
     url.pathname = pathname.slice(3) || "/";

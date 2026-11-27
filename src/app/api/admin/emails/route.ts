@@ -1,17 +1,20 @@
 import { adminDb, adminConfigured } from "@/lib/firebaseAdmin";
 import { requireAdmin, unauthorized } from "@/lib/requireAdmin";
-import { csv, fail, iso, ms, ok } from "@/components/admin/analytics/server";
+import crypto from "node:crypto";
+import { csv, fail, iso, ms, ok, readJson } from "@/components/admin/analytics/server";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-// GET /api/admin/emails?source=account|review|contact&marketing=1&verified=1&q&page&limit [&format=csv|txt]
-//     → every unique email address collected by the site (accounts, reviews, contact form), merged.
+// GET /api/admin/emails?source=account|review|contact|newsletter&marketing=1&verified=1&q&page&limit [&format=csv|txt]
+//     → every unique email address collected by the site (accounts, reviews, contact form, newsletter), merged.
 // GET /api/admin/emails?log=1 → last 100 emails the site sent (mailLog)
-type Source = "account" | "review" | "contact";
+// DELETE /api/admin/emails  { email } → removes that address from the newsletter (subscribers/{sha256})
+type Source = "account" | "review" | "contact" | "newsletter";
 type Row = {
   email: string; name: string; sources: Source[]; verified: boolean; marketing: boolean; userId: string | null;
   countryCode: string; accounts: number; reviews: number; messages: number; firstSeen: number; lastSeen: number;
+  newsletter: "active" | "unsubscribed" | null; subscribedAt: number; locale: string;
 };
 
 export async function GET(request: Request) {
@@ -28,21 +31,22 @@ export async function GET(request: Request) {
       });
     }
 
-    const [users, reviews, messages] = await Promise.all([
+    const [users, reviews, messages, subs] = await Promise.all([
       db.collection("users").select("email", "name", "emailVerified", "marketing", "countryCode", "createdAt", "lastLoginAt").limit(20_000).get(),
       db.collection("reviews").select("email", "name", "emailVerified", "userId", "countryCode", "createdAt").limit(20_000).get(),
       db.collection("messages").select("email", "name", "ts").limit(20_000).get(),
+      db.collection("subscribers").select("email", "status", "locale", "countryCode", "createdAt", "updatedAt").limit(50_000).get(),
     ]);
 
     const map = new Map<string, Row>();
     const touch = (raw: unknown, src: Source, o: { name?: unknown; verified?: boolean; marketing?: boolean; userId?: string | null; cc?: unknown; t: number; t2?: number }) => {
       const email = String(raw || "").trim().toLowerCase();
       if (!email || !email.includes("@")) return;
-      const r = map.get(email) || { email, name: "", sources: [], verified: false, marketing: false, userId: null, countryCode: "", accounts: 0, reviews: 0, messages: 0, firstSeen: 0, lastSeen: 0 };
+      const r = map.get(email) || { email, name: "", sources: [], verified: false, marketing: false, userId: null, countryCode: "", accounts: 0, reviews: 0, messages: 0, firstSeen: 0, lastSeen: 0, newsletter: null, subscribedAt: 0, locale: "" };
       if (!r.sources.includes(src)) r.sources.push(src);
       if (src === "account") r.accounts++;
       else if (src === "review") r.reviews++;
-      else r.messages++;
+      else if (src === "contact") r.messages++;
       // Prefer the account name, then any name.
       const name = String(o.name || "").trim();
       if (name && (src === "account" || !r.name)) r.name = name;
@@ -61,6 +65,16 @@ export async function GET(request: Request) {
     users.docs.forEach((d) => touch(d.get("email"), "account", { name: d.get("name"), verified: !!d.get("emailVerified"), marketing: !!d.get("marketing"), userId: d.id, cc: d.get("countryCode"), t: ms(d.get("createdAt")), t2: ms(d.get("lastLoginAt")) }));
     reviews.docs.forEach((d) => touch(d.get("email"), "review", { name: d.get("name"), verified: !!d.get("emailVerified"), userId: d.get("userId") || null, cc: d.get("countryCode"), t: ms(d.get("createdAt")) }));
     messages.docs.forEach((d) => touch(d.get("email"), "contact", { name: d.get("name"), t: ms(d.get("ts")) }));
+    subs.docs.forEach((d) => {
+      const active = d.get("status") === "active";
+      touch(d.get("email"), "newsletter", { cc: d.get("countryCode"), t: ms(d.get("createdAt")), t2: ms(d.get("updatedAt")) });
+      const r = map.get(String(d.get("email") || "").trim().toLowerCase());
+      if (r) {
+        r.newsletter = active ? "active" : "unsubscribed";
+        r.subscribedAt = ms(d.get("createdAt"));
+        r.locale = String(d.get("locale") || "");
+      }
+    });
 
     const all = [...map.values()].sort((a, b) => b.lastSeen - a.lastSeen);
     const source = sp.get("source") || "";
@@ -77,8 +91,8 @@ export async function GET(request: Request) {
     if (fmt === "csv") {
       return csv(
         [
-          ["email", "name", "sources", "verified", "marketingOptIn", "country", "accounts", "reviews", "contactMessages", "firstSeen", "lastSeen"],
-          ...filtered.map((r) => [r.email, r.name, r.sources.join("|"), r.verified ? "yes" : "no", r.marketing ? "yes" : "no", r.countryCode, r.accounts, r.reviews, r.messages, iso(r.firstSeen), iso(r.lastSeen)]),
+          ["email", "name", "sources", "verified", "marketingOptIn", "newsletter", "newsletterLanguage", "subscribedAt", "country", "accounts", "reviews", "contactMessages", "firstSeen", "lastSeen"],
+          ...filtered.map((r) => [r.email, r.name, r.sources.join("|"), r.verified ? "yes" : "no", r.marketing ? "yes" : "no", r.newsletter || "", r.locale, iso(r.subscribedAt), r.countryCode, r.accounts, r.reviews, r.messages, iso(r.firstSeen), iso(r.lastSeen)]),
         ],
         `emails-${new Date().toISOString().slice(0, 10)}.csv`,
       );
@@ -99,8 +113,25 @@ export async function GET(request: Request) {
         account: all.filter((r) => r.sources.includes("account")).length,
         review: all.filter((r) => r.sources.includes("review")).length,
         contact: all.filter((r) => r.sources.includes("contact")).length,
+        newsletter: all.filter((r) => r.newsletter === "active").length,
+        newsletterAll: all.filter((r) => r.sources.includes("newsletter")).length,
+        newsletterNew7d: all.filter((r) => r.newsletter === "active" && r.subscribedAt > Date.now() - 7 * 86_400_000).length,
       },
     });
+  } catch (err) {
+    return fail(err);
+  }
+}
+
+export async function DELETE(request: Request) {
+  if (!(await requireAdmin())) return unauthorized();
+  if (!adminConfigured) return Response.json({ ok: false, error: "Firebase not configured" });
+  const b = await readJson<{ email?: unknown }>(request);
+  const email = String(b.email || "").trim().toLowerCase();
+  if (!email.includes("@")) return Response.json({ ok: false, error: "Provide an email" }, { status: 400 });
+  try {
+    await adminDb().collection("subscribers").doc(crypto.createHash("sha256").update(email).digest("hex")).delete();
+    return ok({ deleted: 1 });
   } catch (err) {
     return fail(err);
   }

@@ -40,8 +40,8 @@ Chaque grande plateforme publie ses propres recommandations. Le tableau ci-desso
 |---|---|---|---|
 | Netflix | ~3 Mb/s | ~5 Mb/s | ~15 Mb/s |
 | YouTube | ~1 Mb/s (480p) | ~2,5 Mb/s (720p), ~5 Mb/s (1080p) | ~20 Mb/s |
-| Disney+ | — | ~5 Mb/s | ~25 Mb/s |
-| Hulu | — | ~3 Mb/s (à la demande) | ~16 Mb/s |
+| Disney+ | - | ~5 Mb/s | ~25 Mb/s |
+| Hulu | - | ~3 Mb/s (à la demande) | ~16 Mb/s |
 
 Ces chiffres valent pour un seul flux. Ils supposent aussi un débit maintenu : de brèves baisses sous ces niveaux peuvent provoquer une dégradation de la qualité ou une mise en mémoire tampon.
 

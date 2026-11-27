@@ -5,7 +5,7 @@ import { requireAdmin, unauthorized } from "@/lib/requireAdmin";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-// Images uploaded for ads live in Firestore (`adImages`) as base64 — the browser
+// Images uploaded for ads live in Firestore (`adImages`) as base64, the browser
 // resizes/compresses them first, so each doc stays well under the 1 MiB limit.
 const TYPES = ["image/webp", "image/jpeg", "image/png", "image/gif"];
 const MAX_BYTES = 740 * 1024;

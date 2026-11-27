@@ -85,7 +85,7 @@ export default function AdStats({ ad, onReset, resetting, isScript }: { ad: Ad; 
             </ResponsiveContainer>
           </div>
         ) : (
-          <p className="py-8 text-center text-sm text-slate-400">No daily data yet — impressions appear here as visitors see the ad.</p>
+          <p className="py-8 text-center text-sm text-slate-400">No daily data yet, impressions appear here as visitors see the ad.</p>
         )}
       </div>
 

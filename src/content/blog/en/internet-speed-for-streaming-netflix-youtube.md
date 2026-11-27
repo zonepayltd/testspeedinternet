@@ -40,8 +40,8 @@ Each major platform publishes its own guidance. The table below reflects the com
 |---|---|---|---|
 | Netflix | ~3 Mbps | ~5 Mbps | ~15 Mbps |
 | YouTube | ~1 Mbps (480p) | ~2.5 Mbps (720p), ~5 Mbps (1080p) | ~20 Mbps |
-| Disney+ | — | ~5 Mbps | ~25 Mbps |
-| Hulu | — | ~3 Mbps (on-demand) | ~16 Mbps |
+| Disney+ | - | ~5 Mbps | ~25 Mbps |
+| Hulu | - | ~3 Mbps (on-demand) | ~16 Mbps |
 
 These are figures for a single stream. They also assume the speed is sustained; short dips below these levels can trigger quality drops or buffering.
 

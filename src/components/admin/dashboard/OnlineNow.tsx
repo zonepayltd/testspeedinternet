@@ -175,7 +175,7 @@ export default function OnlineNow() {
             <EmptyState
               icon={Radio}
               title={q ? "No visitors match this filter" : "Nobody is online right now"}
-              description={q ? "Try a different search." : "Open pages send a heartbeat every 30 seconds — new visitors appear here automatically."}
+              description={q ? "Try a different search." : "Open pages send a heartbeat every 30 seconds, new visitors appear here automatically."}
               action={q ? <Button onClick={() => setQ("")}>Clear filter</Button> : undefined}
             />
           ) : (
@@ -208,7 +208,7 @@ export default function OnlineNow() {
                           <Flag cc={u.countryCode} className="!h-[18px] !w-6 rounded-[3px] shadow-sm" />
                           <span>
                             <span className="block text-sm font-semibold text-slate-900 dark:text-white">{u.country || (u.countryCode ? countryName(u.countryCode) : "Locating…")}</span>
-                            <span className="block text-xs text-slate-500 dark:text-slate-400">{[u.city, u.region && u.region !== u.city ? u.region : ""].filter(Boolean).join(", ") || "—"}</span>
+                            <span className="block text-xs text-slate-500 dark:text-slate-400">{[u.city, u.region && u.region !== u.city ? u.region : ""].filter(Boolean).join(", ") || "-"}</span>
                           </span>
                         </span>
                       </td>
@@ -219,7 +219,7 @@ export default function OnlineNow() {
                             <span className="max-w-[140px] truncate">{u.isp}</span>
                           </span>
                         ) : (
-                          <span className="text-sm text-slate-400">—</span>
+                          <span className="text-sm text-slate-400">-</span>
                         )}
                       </td>
                       <td>

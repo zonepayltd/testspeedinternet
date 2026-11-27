@@ -37,7 +37,7 @@ export function formatTick(v: number, locale: Locale): string {
 }
 
 // ---------------------------------------------------------------------------
-// Gauge scale — the max adapts to the connection so the dial is meaningful
+// Gauge scale, the max adapts to the connection so the dial is meaningful
 // whether you have 1.5 Mbps or 900 Mbps. Each tier ÷ 5 gives clean ticks.
 // ---------------------------------------------------------------------------
 export const SCALE_TIERS = [2.5, 5, 10, 25, 50, 100, 250, 500, 1000, 2500, 5000];
@@ -108,7 +108,7 @@ export function countryName(cc: string | undefined, fallback: string | undefined
 }
 
 // ---------------------------------------------------------------------------
-// Verdict — what the connection is good for
+// Verdict, what the connection is good for
 // ---------------------------------------------------------------------------
 
 export type Results = {
@@ -147,7 +147,7 @@ export function rateConnection(r: Results): { rating: Rating; basis: "download" 
   return null;
 }
 
-/** For each activity: true (fine), false (may struggle) — omitted when there isn't enough data. */
+/** For each activity: true (fine), false (may struggle): omitted when there isn't enough data. */
 export function activityChecks(r: Results): { id: Activity; ok: boolean }[] {
   const { download: dl, upload: ul, ping, jitter } = r;
   const out: { id: Activity; ok: boolean }[] = [];

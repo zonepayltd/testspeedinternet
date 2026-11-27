@@ -157,7 +157,7 @@ export default function ReviewsPage() {
       <PageHeader
         title="Reviews"
         icon={MessageSquareText}
-        description="Internet-provider reviews left by visitors — moderate, publish, hide or delete"
+        description="Internet-provider reviews left by visitors, moderate, publish, hide or delete"
         actions={
           <>
             <IconButton icon={RefreshCw} label="Refresh" variant="secondary" onClick={load} className={loading ? "[&_svg]:animate-spin" : ""} />

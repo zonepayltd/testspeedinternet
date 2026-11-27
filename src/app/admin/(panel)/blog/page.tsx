@@ -164,7 +164,7 @@ export default function AdminBlogPage() {
           <ExternalLink className="h-4 w-4" aria-hidden="true" />
         </a>
       ) : (
-        <IconButton icon={ExternalLink} label="Drafts aren’t live — publish to view on the site" disabled />
+        <IconButton icon={ExternalLink} label="Drafts aren’t live, publish to view on the site" disabled />
       )}
       <Link
         href={`/admin/blog/${p.id}`}
@@ -285,7 +285,7 @@ export default function AdminBlogPage() {
           <EmptyState
             icon={FileText}
             title={posts.length ? "No posts match" : "No admin posts yet"}
-            description={posts.length ? "Try another search or status filter." : "Write your first article — it appears on the blog as soon as you publish it."}
+            description={posts.length ? "Try another search or status filter." : "Write your first article, it appears on the blog as soon as you publish it."}
             action={
               !posts.length && (
                 <Link href="/admin/blog/new" className="inline-flex h-9 items-center gap-1.5 rounded-lg bg-brand-600 px-3.5 text-sm font-medium text-white hover:bg-brand-700">
@@ -371,7 +371,7 @@ export default function AdminBlogPage() {
                           <Badge key={t}>{t}</Badge>
                         ))}
                         {p.tags.length > 3 && <span className="text-xs text-slate-400">+{p.tags.length - 3}</span>}
-                        {!p.tags.length && <span className="text-xs text-slate-400">—</span>}
+                        {!p.tags.length && <span className="text-xs text-slate-400">-</span>}
                       </div>
                     </td>
                     <td className="whitespace-nowrap text-xs text-slate-500 tabular-nums dark:text-slate-400" title={fmtDateTime(p.updatedAt)}>

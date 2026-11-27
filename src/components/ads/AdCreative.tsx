@@ -29,12 +29,15 @@ export default function AdCreative({
   ad,
   client = "",
   vertical = false,
+  compact = false,
   preview = false,
   onClick,
 }: {
   ad: CreativeAd;
   client?: string;
   vertical?: boolean;
+  /** Stacked layout for narrow boxes (e.g. the interstitial). */
+  compact?: boolean;
   preview?: boolean;
   onClick?: () => void;
 }) {
@@ -46,7 +49,7 @@ export default function AdCreative({
           style={{ minHeight: vertical ? 600 : 100 }}
         >
           <span className="font-semibold text-slate-700 dark:text-slate-200">Google AdSense</span>
-          <span>Slot {ad.adsenseSlot || "—"} · served by Google on the live site</span>
+          <span>Slot {ad.adsenseSlot || "-"} · served by Google on the live site</span>
         </div>
       );
     }
@@ -62,7 +65,7 @@ export default function AdCreative({
   }
 
   if (ad.type === "promo") {
-    return <PromoAd variant={ad.variant} title={ad.title} description={ad.description} buttonText={ad.buttonText} link={ad.link} vertical={vertical} preview={preview} onClick={onClick} />;
+    return <PromoAd variant={ad.variant} title={ad.title} description={ad.description} buttonText={ad.buttonText} link={ad.link} vertical={vertical} compact={compact} preview={preview} onClick={onClick} />;
   }
 
   if (ad.type === "html") {
@@ -85,7 +88,7 @@ export default function AdCreative({
 
   if (preview) return <div className="block cursor-pointer">{card}</div>;
   return (
-    <a href={withUtm(ad.link)} target="_blank" rel="sponsored noopener" onClick={onClick} className="block" style={vertical ? { maxWidth: 220 } : undefined}>
+    <a href={withUtm(ad.link)} target="_blank" rel="sponsored noopener" onClick={onClick} className="block" style={vertical ? { maxWidth: 300 } : undefined}>
       {card}
     </a>
   );

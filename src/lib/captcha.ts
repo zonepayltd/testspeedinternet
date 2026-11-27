@@ -1,4 +1,4 @@
-// Built-in "slide the puzzle piece" captcha — no third-party service.
+// Built-in "slide the puzzle piece" captcha, no third-party service.
 //
 // 1. createChallenge(): draws a random landscape (PNG, generated here), cuts a
 //    jigsaw-shaped piece out of it at a random spot, and returns both images +

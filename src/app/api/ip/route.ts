@@ -59,7 +59,7 @@ async function getJson(url: string): Promise<Record<string, unknown> | null> {
   }
 }
 
-// Provider 1 — geojs.io (HTTPS, no key, works server-side, has ISP/ASN).
+// Provider 1, geojs.io (HTTPS, no key, works server-side, has ISP/ASN).
 async function fromGeoJs(ip: string): Promise<Geo | null> {
   const d = await getJson(ip ? `https://get.geojs.io/v1/ip/geo/${ip}.json` : "https://get.geojs.io/v1/ip/geo.json");
   if (!d || !d.ip) return null;
@@ -79,7 +79,7 @@ async function fromGeoJs(ip: string): Promise<Geo | null> {
   };
 }
 
-// Provider 2 — ip-api.com (rich data; great from cloud hosts like Vercel).
+// Provider 2, ip-api.com (rich data; great from cloud hosts like Vercel).
 async function fromIpApi(ip: string): Promise<Geo | null> {
   const d = await getJson(
     `http://ip-api.com/json/${ip}?fields=status,country,countryCode,regionName,city,zip,lat,lon,timezone,isp,org,as,query`
@@ -101,7 +101,7 @@ async function fromIpApi(ip: string): Promise<Geo | null> {
   };
 }
 
-// Provider 3 — freeipapi.com (last-resort fallback).
+// Provider 3, freeipapi.com (last-resort fallback).
 async function fromFreeIpApi(ip: string): Promise<Geo | null> {
   const d = await getJson(ip ? `https://freeipapi.com/api/json/${ip}` : "https://freeipapi.com/api/json");
   if (!d || !d.ipAddress) return null;

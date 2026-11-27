@@ -47,7 +47,7 @@ export async function GET(request: Request) {
       request.headers.get("x-real-ip") ||
       "").trim();
 
-  // On localhost there is no public client IP in the headers — resolve ours.
+  // On localhost there is no public client IP in the headers, resolve ours.
   if (isPrivate(ip)) ip = await publicIp();
   if (!ip) {
     return Response.json({ ok: false }, { headers: { "Cache-Control": "no-store" } });

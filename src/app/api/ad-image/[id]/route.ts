@@ -5,7 +5,7 @@ export const dynamic = "force-dynamic";
 
 const TYPES = ["image/webp", "image/jpeg", "image/png", "image/gif"];
 
-// GET /api/ad-image/:id — serves an uploaded ad image. Images are immutable
+// GET /api/ad-image/:id, serves an uploaded ad image. Images are immutable
 // (a new upload gets a new id), so they can be cached for a year.
 export async function GET(req: Request, ctx: { params: Promise<{ id: string }> }) {
   const { id } = await ctx.params;

@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 
 // GET    /api/admin/users?q&status=verified|unverified|disabled&country&page&limit [&format=csv]
 //        → { users (page), total, pages, totalAll, stats, facets }
-//        Reads the newest users (capped) and filters in memory — no composite indexes.
+//        Reads the newest users (capped) and filters in memory, no composite indexes.
 // DELETE /api/admin/users  body { ids: string[] }  (cascade: tests unlinked, reviews deleted, profile removed)
 const CAP = 5_000;
 const WEEK = 7 * 86_400_000;
@@ -28,7 +28,7 @@ export async function GET(request: Request) {
     const db = adminDb();
     const [snap, testsSnap, reviewsSnap] = await Promise.all([
       db.collection("users").orderBy("createdAt", "desc").limit(CAP).get(),
-      // Only the userId field — cheap, used for per-user counts.
+      // Only the userId field, cheap, used for per-user counts.
       db.collection("tests").where("userId", "!=", null).select("userId").limit(50_000).get().catch(() => null),
       db.collection("reviews").select("userId").limit(20_000).get().catch(() => null),
     ]);

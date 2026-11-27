@@ -160,8 +160,8 @@ export default function AudienceStats({ t }: { t: AdvertiseMessages["stats"] }) 
                 <XAxis dataKey="label" tick={{ fill: AXIS, fontSize: 11 }} tickLine={false} axisLine={false} interval="preserveStartEnd" minTickGap={24} />
                 <YAxis tick={{ fill: AXIS, fontSize: 11 }} tickLine={false} axisLine={false} tickFormatter={(v: number) => compact.format(v)} width={44} />
                 <Tooltip contentStyle={tooltipStyle} formatter={(v: number, name: string) => [nf.format(v), name === "visitors" ? t.visitors : t.pageViews]} />
-                <Area type="monotone" dataKey="pageViews" stroke={VIOLET} strokeWidth={2} fill="url(#adv-p)" />
-                <Area type="monotone" dataKey="visitors" stroke={BLUE} strokeWidth={2.5} fill="url(#adv-v)" />
+                <Area type="monotone" dataKey="pageViews" stroke={VIOLET} strokeWidth={2} fill="url(#adv-p)"  isAnimationActive={false}/>
+                <Area type="monotone" dataKey="visitors" stroke={BLUE} strokeWidth={2.5} fill="url(#adv-v)"  isAnimationActive={false}/>
               </AreaChart>
             </ResponsiveContainer>
           </div>
@@ -182,7 +182,7 @@ export default function AudienceStats({ t }: { t: AdvertiseMessages["stats"] }) 
                 <XAxis dataKey="label" tick={{ fill: AXIS, fontSize: 11 }} tickLine={false} axisLine={false} />
                 <YAxis tick={{ fill: AXIS, fontSize: 11 }} tickLine={false} axisLine={false} tickFormatter={(v: number) => compact.format(v)} width={44} />
                 <Tooltip cursor={{ fill: "rgba(148,163,184,0.12)" }} contentStyle={tooltipStyle} formatter={(v: number) => [nf.format(v), t.visitors]} />
-                <Bar dataKey="visitors" fill="url(#adv-bar)" radius={[8, 8, 0, 0]} maxBarSize={56} />
+                <Bar dataKey="visitors" fill="url(#adv-bar)" radius={[8, 8, 0, 0]} maxBarSize={56}  isAnimationActive={false}/>
               </BarChart>
             </ResponsiveContainer>
           </div>

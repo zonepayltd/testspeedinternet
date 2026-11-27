@@ -17,7 +17,7 @@ import {
 export type NavItem = { href: string; label: string; icon: LucideIcon; badge?: "online" | "unread" | "reviews"; keywords?: string };
 export type NavGroup = { label: string; items: NavItem[] };
 
-/** Admin navigation — used by the sidebar, breadcrumb and the Cmd/Ctrl+K palette. */
+/** Admin navigation, used by the sidebar, breadcrumb and the Cmd/Ctrl+K palette. */
 export const NAV_GROUPS: NavGroup[] = [
   {
     label: "Overview",

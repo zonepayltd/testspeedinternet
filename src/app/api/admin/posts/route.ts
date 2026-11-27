@@ -112,7 +112,7 @@ export async function POST(request: Request) {
   }
 }
 
-/** PATCH /api/admin/posts { ids: string[], status: "draft"|"published" } — bulk publish / unpublish. */
+/** PATCH /api/admin/posts { ids: string[], status: "draft"|"published" }, bulk publish / unpublish. */
 export async function PATCH(request: Request) {
   if (!(await requireAdmin())) return unauthorized();
   if (!adminConfigured) return Response.json({ ok: false, error: "Firebase not configured" }, { status: 200 });
@@ -135,7 +135,7 @@ export async function PATCH(request: Request) {
   }
 }
 
-/** DELETE /api/admin/posts { ids: string[] } — bulk delete. */
+/** DELETE /api/admin/posts { ids: string[] }, bulk delete. */
 export async function DELETE(request: Request) {
   if (!(await requireAdmin())) return unauthorized();
   if (!adminConfigured) return Response.json({ ok: false, error: "Firebase not configured" }, { status: 200 });

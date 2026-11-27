@@ -43,8 +43,8 @@ The numbers below are typical figures based on what common apps publish as recom
 | Group HD video call | 3–6 Mbps | 2–4 Mbps | Gallery view uses more download |
 | Screen sharing | 1–3 Mbps | 1–3 Mbps extra | Rises with motion and resolution |
 | Remote desktop / VDI (Citrix, RDP) | 2–10 Mbps | 1–2 Mbps | Very sensitive to latency |
-| Uploading large files (1 GB) | — | Higher is better | About 14 min at 10 Mbps, under 3 min at 50 Mbps |
-| Streaming HD video on a break | 5–8 Mbps | — | 4K needs about 15–25 Mbps |
+| Uploading large files (1 GB) | - | Higher is better | About 14 min at 10 Mbps, under 3 min at 50 Mbps |
+| Streaming HD video on a break | 5–8 Mbps | - | 4K needs about 15–25 Mbps |
 
 The pattern is clear: individual work apps don't need much. The trouble starts when they run at the same time as everyone else's streaming, gaming, cloud backups, and phone updates.
 

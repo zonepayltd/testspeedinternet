@@ -88,7 +88,7 @@ export async function measurePing(opts: {
       const colo = res.headers.get("cf-meta-colo");
       if (colo) onColo?.(colo);
     } catch {
-      /* ignore — the samples below decide whether the network works */
+      /* ignore, the samples below decide whether the network works */
     } finally {
       l.dispose();
     }
@@ -121,8 +121,8 @@ export async function measurePing(opts: {
 
   const min = Math.min(...samples);
   // Jitter = average change between consecutive round trips (the usual
-  // definition, as in RFC 3550). Samples far above the median — a stray
-  // reconnect or browser hiccup — are dropped so one blip can't dominate.
+  // definition, as in RFC 3550). Samples far above the median, a stray
+  // reconnect or browser hiccup, are dropped so one blip can't dominate.
   const sorted = [...samples].sort((a, b) => a - b);
   const median = sorted[Math.floor(sorted.length / 2)];
   const clean = samples.filter((s) => s <= Math.max(median * 2.5, median + 50));
@@ -289,7 +289,7 @@ export async function measureThroughput(
     throwIfAborted(signal);
 
     if (kind === "upload") {
-      // Let in-flight uploads finish (their bytes count) — but never hang.
+      // Let in-flight uploads finish (their bytes count): but never hang.
       const grace = wait(2500).then(() => hard.ctrl.abort());
       await Promise.race([Promise.allSettled(loops), grace]);
     } else {

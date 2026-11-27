@@ -35,7 +35,7 @@ export default function FirebaseSetup({ compact = false }: { compact?: boolean }
           <a href="https://console.firebase.google.com/" target="_blank" rel="noopener noreferrer" className="font-semibold text-brand-600 underline-offset-2 hover:underline dark:text-brand-400">
             console.firebase.google.com
           </a>{" "}
-          → your project → ⚙️ <b>Project settings</b> → <b>Service accounts</b> → <b>Generate new private key</b>. A <code>.json</code> file downloads. Keep it private — never share or upload it.
+          → your project → ⚙️ <b>Project settings</b> → <b>Service accounts</b> → <b>Generate new private key</b>. A <code>.json</code> file downloads. Keep it private, never share or upload it.
         </>
       ),
     },

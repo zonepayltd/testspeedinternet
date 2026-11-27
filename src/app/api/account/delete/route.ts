@@ -6,7 +6,7 @@ import { body, err, isResponse, ok, requireUser } from "../_util";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-// POST /api/account/delete { password } — deletes the account + reviews, anonymises tests.
+// POST /api/account/delete { password }, deletes the account + reviews, anonymises tests.
 export async function POST(req: Request) {
   const u = await requireUser();
   if (isResponse(u)) return u;

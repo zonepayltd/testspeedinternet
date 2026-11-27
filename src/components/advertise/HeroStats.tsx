@@ -1,7 +1,7 @@
 "use client";
 
 // Headline numbers in the advertise hero (live from /api/public-stats).
-import { useMemo } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Activity, Eye, Globe2, Users } from "lucide-react";
 import { useLocale } from "@/i18n/client";
 import { LOCALE_META } from "@/i18n/config";
@@ -21,7 +21,12 @@ export default function HeroStats({ t }: { t: AdvertiseMessages["hero"] }) {
     { label: t.chips.countries, value: data?.last30.countries, icon: Globe2, tone: "green" },
     { label: t.chips.speedTests, value: data?.last30.speedTests, icon: Activity, tone: "amber" },
   ];
-  const time = data ? new Intl.DateTimeFormat(lang, { dateStyle: "medium", timeStyle: "short" }).format(data.generatedAt) : "";
+  // The visitor's local time is only known in the browser: fill it in after mount
+  // (the server can't know their time zone, which would cause a hydration mismatch).
+  const [time, setTime] = useState("");
+  useEffect(() => {
+    if (data) setTime(new Intl.DateTimeFormat(lang, { dateStyle: "medium", timeStyle: "short" }).format(data.generatedAt));
+  }, [data, lang]);
 
   return (
     <div className="w-full">

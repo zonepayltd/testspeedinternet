@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ArrowRight, ArrowUp, Gauge, Globe2, Lock, Mail, UserX, BadgeCheck } from "lucide-react";
 import AppDownloads from "@/components/AppDownloads";
+import NewsletterForm from "@/components/NewsletterForm";
 import SocialLinks from "@/components/SocialLinks";
 import Trustpilot from "@/components/Trustpilot";
 import ThemeToggle from "@/components/theme/ThemeToggle";
@@ -88,6 +89,11 @@ export default function Footer() {
         </div>
 
         <div className="container relative max-w-6xl">
+          {/* Newsletter sign-up */}
+          <div className="mb-14">
+            <NewsletterForm />
+          </div>
+
           <div className="grid grid-cols-2 gap-x-8 gap-y-12 sm:grid-cols-4 lg:grid-cols-12">
             {/* Brand */}
             <div className="col-span-2 sm:col-span-4 lg:col-span-4 lg:pe-8">

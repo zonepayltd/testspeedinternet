@@ -1,8 +1,8 @@
 "use client";
 
 // Built-in "Advertise with us" house ad. Two layouts:
-//   banner  — wide slots (top, in-content, after results, footer); stacks on phones
-//   rail    — 160px side rails (wide screens)
+//   banner, wide slots (top, in-content, after results, footer); stacks on phones
+//   rail, 160px side rails (wide screens)
 // Text is translated automatically; admins can override title / text / button / link.
 import Link from "next/link";
 import { ArrowRight, BarChart3, CheckCircle2, Megaphone, PackageOpen } from "lucide-react";
@@ -63,7 +63,8 @@ export default function PromoAd({ variant = "brand", title, description, buttonT
   const m = variant === "product" ? all.product : all;
   const th = THEMES[variant === "product" ? "product" : "brand"];
   const Icon = th.Icon;
-  const href = link?.trim() || lp(locale, "/advertise");
+  // Default: straight to the contact form with "Advertising" preselected.
+  const href = link?.trim() || `${lp(locale, "/contact")}?topic=advertising#contact-form`;
   const external = /^https?:\/\//i.test(href);
   const cta = buttonText?.trim() || m.cta;
 
@@ -85,7 +86,7 @@ export default function PromoAd({ variant = "brand", title, description, buttonT
 
   const body = vertical ? (
     // ── Side rail (160px) ──
-    <div className="relative flex min-h-[600px] w-[160px] flex-col p-4">
+    <div className="relative flex min-h-[600px] w-full flex-col p-4 [container-type:inline-size] min-[1700px]:p-5">
       {deco}
       <span className={`relative flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br shadow-lg ring-1 ring-inset ring-white/20 ${th.tile}`}>
         <Icon className="h-6 w-6" aria-hidden="true" />
@@ -94,11 +95,11 @@ export default function PromoAd({ variant = "brand", title, description, buttonT
         <Dot />
         {m.eyebrow}
       </p>
-      <p className="relative mt-3 text-xl font-extrabold leading-tight">{title?.trim() || m.railTitle}</p>
-      <p className="relative mt-2 text-xs leading-relaxed text-slate-300">{description?.trim() || m.railText}</p>
+      <p className="relative mt-3 text-[clamp(1.25rem,13cqw,2rem)] font-extrabold leading-tight">{title?.trim() || m.railTitle}</p>
+      <p className="relative mt-2 text-[clamp(0.75rem,7cqw,0.95rem)] leading-relaxed text-slate-300">{description?.trim() || m.railText}</p>
       <ul className="relative mt-5 space-y-2.5">
         {m.railPoints.map((pt) => (
-          <li key={pt} className="flex gap-1.5 text-[11px] leading-snug text-slate-200">
+          <li key={pt} className="flex gap-1.5 text-[clamp(0.69rem,6.5cqw,0.9rem)] leading-snug text-slate-200">
             <CheckCircle2 className="mt-px h-3.5 w-3.5 shrink-0 text-emerald-400" aria-hidden="true" />
             {pt}
           </li>
@@ -109,7 +110,7 @@ export default function PromoAd({ variant = "brand", title, description, buttonT
           <BarChart3 className="h-3.5 w-3.5" aria-hidden="true" />
           {m.chips[2]}
         </span>
-        <span className={`flex w-full items-center justify-center gap-1 rounded-xl bg-gradient-to-r px-2 py-2.5 text-center text-xs font-bold shadow-lg ring-1 ring-inset ring-white/20 ${th.btn}`}>
+        <span className={`flex w-full items-center justify-center gap-1 rounded-xl bg-gradient-to-r px-2 py-2.5 text-center text-[clamp(0.75rem,7cqw,0.95rem)] font-bold shadow-lg ring-1 ring-inset ring-white/20 ${th.btn}`}>
           {cta}
         </span>
       </div>
@@ -148,16 +149,16 @@ export default function PromoAd({ variant = "brand", title, description, buttonT
     </div>
   );
 
-  if (preview) return <div className={shell} style={vertical ? { width: 160 } : undefined}>{body}</div>;
+  if (preview) return <div className={shell}>{body}</div>;
   if (external) {
     return (
-      <a href={href} target="_blank" rel="noopener" onClick={onClick} className={shell} style={vertical ? { width: 160 } : undefined}>
+      <a href={href} target="_blank" rel="noopener" onClick={onClick} className={shell}>
         {body}
       </a>
     );
   }
   return (
-    <Link href={href} onClick={onClick} className={shell} style={vertical ? { width: 160 } : undefined}>
+    <Link href={href} onClick={onClick} className={shell}>
       {body}
     </Link>
   );

@@ -1,7 +1,7 @@
 "use client";
 
 // Download-time tool: pick (or type) a speed and see how long common files take,
-// with visual bars — no big table. Pre-filled with the visitor's last test result.
+// with visual bars, no big table. Pre-filled with the visitor's last test result.
 import { useEffect, useMemo, useState } from "react";
 import { Clapperboard, Film, Gamepad2, Images, Music } from "lucide-react";
 import { useLocale } from "@/i18n/client";

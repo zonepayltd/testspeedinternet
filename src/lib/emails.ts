@@ -36,10 +36,10 @@ ${o.note ? `<p style="margin:20px 0 0;font-size:13px;line-height:1.6;color:#6474
 <p style="margin:20px 0 0;font-size:13px;line-height:1.6;color:#64748b">${esc(c.ignore)}</p>
 <p style="margin:20px 0 4px;font-size:12px;color:#94a3b8">${esc(c.linkHelp)}</p>
 <p style="margin:0 0 24px;font-size:12px;word-break:break-all"><a href="${esc(o.link)}" style="color:#2563eb">${esc(o.link)}</a></p>
-<p style="margin:0 0 28px;font-size:14px;color:#334155">— ${esc(c.team)}</p></td></tr>
+<p style="margin:0 0 28px;font-size:14px;color:#334155">, ${esc(c.team)}</p></td></tr>
 <tr><td style="background:#f8fafc;padding:16px 28px;font-size:12px;line-height:1.5;color:#94a3b8;text-align:${align}">${esc(c.footer)}<br>${esc(COMPANY.legalName)} · <a href="mailto:${COMPANY.email}" style="color:#64748b">${COMPANY.email}</a></td></tr>
 </table></td></tr></table></body></html>`;
-  const text = `${c.hi(o.name)}\n\n${o.intro}\n\n${o.button}: ${o.link}\n${o.note ? `\n${o.note}\n` : ""}\n${c.ignore}\n\n— ${c.team}\n${SITE}`;
+  const text = `${c.hi(o.name)}\n\n${o.intro}\n\n${o.button}: ${o.link}\n${o.note ? `\n${o.note}\n` : ""}\n${c.ignore}\n\n, ${c.team}\n${SITE}`;
   return { html, text };
 }
 

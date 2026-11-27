@@ -21,7 +21,7 @@ export async function POST(request: Request) {
     return Response.json({ ok: false, error: `Too many attempts. Try again in ${wait} min.` }, { status: 429 });
   }
 
-  // 1) Captcha (always required) — built-in slider captcha, single-use pass token.
+  // 1) Captcha (always required): built-in slider captcha, single-use pass token.
   if (!verifyPass(captchaToken, "login")) {
     return Response.json({ ok: false, error: "Captcha verification failed." }, { status: 400 });
   }

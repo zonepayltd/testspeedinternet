@@ -6,7 +6,7 @@ import { DAY, deleteQuery, deleteRefs, fail, ok, readJson } from "@/components/a
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-// DELETE /api/admin/visits — delete page views.
+// DELETE /api/admin/visits, delete page views.
 //   body { olderThanDays: number } | { all: true } | { ids: string[] }
 export async function DELETE(request: Request) {
   if (!(await requireAdmin())) return unauthorized();

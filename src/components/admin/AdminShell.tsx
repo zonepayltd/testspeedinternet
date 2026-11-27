@@ -184,7 +184,7 @@ export default function AdminShell({ username, children }: { username: string; c
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 dark:bg-ink-950 dark:text-slate-100">
-      {/* Sidebar — fixed on desktop, drawer on mobile */}
+      {/* Sidebar, fixed on desktop, drawer on mobile */}
       <aside className="fixed inset-y-0 start-0 z-40 hidden w-64 border-e border-slate-200/80 bg-slate-50 dark:border-white/[0.06] dark:bg-ink-950 lg:block">{sidebar}</aside>
       <div className={`fixed inset-0 z-50 lg:hidden ${drawer ? "" : "pointer-events-none"}`} aria-hidden={!drawer}>
         <div className={`absolute inset-0 bg-slate-950/40 backdrop-blur-[2px] transition-opacity ${drawer ? "opacity-100" : "opacity-0"}`} onClick={() => setDrawer(false)} />

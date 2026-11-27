@@ -67,7 +67,7 @@ const en: LegalDoc = {
     {
       id: "contact",
       heading: "Contact",
-      body: ["Copyright matters: {company} — {email}."],
+      body: ["Copyright matters: {company}, {email}."],
     },
   ],
 };
@@ -138,7 +138,7 @@ const fr: LegalDoc = {
     {
       id: "contact",
       heading: "Contact",
-      body: ["Questions relatives au droit d'auteur : {company} — {email}."],
+      body: ["Questions relatives au droit d'auteur : {company}, {email}."],
     },
   ],
 };
@@ -209,7 +209,7 @@ const es: LegalDoc = {
     {
       id: "contact",
       heading: "Contacto",
-      body: ["Asuntos de derechos de autor: {company} — {email}."],
+      body: ["Asuntos de derechos de autor: {company}, {email}."],
     },
   ],
 };
@@ -280,7 +280,7 @@ const ar: LegalDoc = {
     {
       id: "contact",
       heading: "التواصل",
-      body: ["مسائل حقوق النشر: {company} — {email}."],
+      body: ["مسائل حقوق النشر: {company}, {email}."],
     },
   ],
 };
@@ -289,7 +289,7 @@ const ru: LegalDoc = {
   meta: {
     title: "Политика DMCA и авторских прав",
     description:
-      "Политика DMCA и авторских прав TestSpeedInternet (владелец и оператор — ZONEPAY LTD): как подать уведомление об удалении или встречное уведомление и что в нём указать.",
+      "Политика DMCA и авторских прав TestSpeedInternet (владелец и оператор, ZONEPAY LTD): как подать уведомление об удалении или встречное уведомление и что в нём указать.",
   },
   badge: "Правовая информация",
   title: "Политика DMCA и авторских прав",
@@ -351,7 +351,7 @@ const ru: LegalDoc = {
     {
       id: "contact",
       heading: "Контакты",
-      body: ["Вопросы авторского права: {company} — {email}."],
+      body: ["Вопросы авторского права: {company}, {email}."],
     },
   ],
 };

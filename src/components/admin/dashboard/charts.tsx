@@ -1,6 +1,6 @@
 "use client";
 
-// Recharts wrappers themed for the admin (light + dark, selected — not flipped).
+// Recharts wrappers themed for the admin (light + dark, selected, not flipped).
 
 import { useEffect, useState } from "react";
 import { Area, AreaChart, Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis, type TooltipProps } from "recharts";

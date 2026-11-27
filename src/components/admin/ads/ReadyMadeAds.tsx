@@ -1,23 +1,24 @@
 "use client";
 
 // "Ready-made ads" gallery on Admin → Ads: one-click, responsive house ads
-// ("Advertise with us" / "Add your product here"). They're added switched OFF —
+// ("Advertise with us" / "Add your product here"). They're added switched OFF
 // the admin turns each one on with its switch in the list.
 import { useEffect, useState } from "react";
-import { ChevronDown, LayoutPanelLeft, Plus, RectangleHorizontal, Sparkles } from "lucide-react";
+import { ChevronDown, LayoutPanelLeft, Maximize2, Plus, RectangleHorizontal, Sparkles } from "lucide-react";
 import { Button, Card, api, useAdminUI } from "@/components/admin/ui";
 import PromoAd from "@/components/ads/PromoAd";
 import type { Placement, PromoVariant } from "@/lib/adsModel";
 
 const TEMPLATES: { variant: PromoVariant; name: string; sub: string }[] = [
-  { variant: "brand", name: "Advertise with us", sub: "Invites companies to book an ad. Links to your Advertise page." },
-  { variant: "product", name: "Add your product here", sub: "Invites sellers to feature a product. Links to your Advertise page." },
+  { variant: "brand", name: "Advertise with us", sub: "Invites companies to book an ad. Opens your contact form with “Advertising” selected." },
+  { variant: "product", name: "Add your product here", sub: "Invites sellers to feature a product. Opens your contact form with “Advertising” selected." },
 ];
 
 const SPOTS: { key: string; label: string; icon: typeof RectangleHorizontal; placements: Placement[] }[] = [
   { key: "inContent", label: "In-content banner", icon: RectangleHorizontal, placements: ["inContent"] },
   { key: "afterResults", label: "After speed-test results", icon: RectangleHorizontal, placements: ["afterResults"] },
   { key: "rails", label: "Left + right side rails", icon: LayoutPanelLeft, placements: ["sidebarLeft", "sidebarRight"] },
+  { key: "interstitial", label: "Full-screen interstitial", icon: Maximize2, placements: ["interstitial"] },
 ];
 
 const PLACEMENT_NAME: Record<string, string> = {
@@ -25,6 +26,7 @@ const PLACEMENT_NAME: Record<string, string> = {
   afterResults: "After results",
   sidebarLeft: "Left rail",
   sidebarRight: "Right rail",
+  interstitial: "Interstitial",
 };
 
 const KEY = "tsi-admin-readymade-open";
@@ -69,7 +71,7 @@ export default function ReadyMadeAds({ onAdded }: { onAdded: () => void }) {
             device: "all",
             startAt: 0,
             endAt: 0,
-            enabled: false, // added OFF — switch it on in the list
+            enabled: false, // added OFF, switch it on in the list
             order: 100, // paid ads (lower number) always win
             title: "",
             description: "",
@@ -84,7 +86,7 @@ export default function ReadyMadeAds({ onAdded }: { onAdded: () => void }) {
           },
         });
       }
-      toast(`“${name}” added (switched off) — turn it on with its switch in the list below`);
+      toast(`“${name}” added (switched off): turn it on with its switch in the list below`);
       onAdded();
     } catch (e) {
       toast((e as Error).message, "error");
@@ -98,7 +100,7 @@ export default function ReadyMadeAds({ onAdded }: { onAdded: () => void }) {
       className="mt-6"
       title="Ready-made ads"
       icon={Sparkles}
-      description="Polished, responsive house ads in one click — translated into all 5 languages, light & dark. They're added switched off; turn them on in the list."
+      description="Polished, responsive house ads in one click, translated into all 5 languages, light & dark. They're added switched off; turn them on in the list."
       actions={
         <button type="button" onClick={toggle} className="inline-flex items-center gap-1 text-xs font-medium text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white" aria-expanded={open}>
           {open ? "Hide" : "Show"}
@@ -130,7 +132,9 @@ export default function ReadyMadeAds({ onAdded }: { onAdded: () => void }) {
                 <p className="mb-2 text-[10px] font-semibold uppercase tracking-wider text-slate-400">Side rail</p>
                 <div className="h-[230px] w-[100px] overflow-hidden">
                   <div className="origin-top-left scale-[0.625] rtl:origin-top-right">
-                    <PromoAd variant={tpl.variant} vertical preview />
+                    <div style={{ width: 160 }}>
+                      <PromoAd variant={tpl.variant} vertical preview />
+                    </div>
                   </div>
                 </div>
               </div>

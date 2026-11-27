@@ -1,4 +1,4 @@
-// Shared ad model — used by the admin (editor, list, API) and the public site
+// Shared ad model, used by the admin (editor, list, API) and the public site
 // (AdSlot / AdsContext). Safe to import from client components (type-only
 // firebase import).
 import type { Timestamp } from "firebase-admin/firestore";
@@ -6,7 +6,7 @@ import { LOCALES, type Locale } from "@/i18n/config";
 
 /** "custom" is the legacy stored type (image/text/card chosen by customFormat); mapAd converts it. */
 export type AdType = "adsense" | "image" | "card" | "text" | "html" | "promo";
-export type Placement = "top" | "inContent" | "afterResults" | "inArticle" | "sidebarLeft" | "sidebarRight" | "footer";
+export type Placement = "top" | "inContent" | "afterResults" | "inArticle" | "sidebarLeft" | "sidebarRight" | "footer" | "interstitial";
 export type Scope = "all" | "home" | "blog" | "tools" | "ip" | "path";
 export type Device = "all" | "desktop" | "mobile";
 export type AdStatus = "active" | "scheduled" | "expired" | "disabled";
@@ -90,17 +90,18 @@ export const AD_TYPES: { value: AdType; label: string; hint: string }[] = [
   { value: "card", label: "Card", hint: "Image, title, text and button" },
   { value: "text", label: "Text ad", hint: "Headline, text and button" },
   { value: "html", label: "HTML / Script", hint: "Any ad-network or affiliate code" },
-  { value: "promo", label: "Ready-made ad", hint: "“Advertise with us” or “Add your product here” — responsive, translated, links to the Advertise page" },
+  { value: "promo", label: "Ready-made ad", hint: "“Advertise with us” or “Add your product here”, responsive, translated, opens the contact form (Advertising)" },
 ];
 
 export const PLACEMENTS: { value: Placement; label: string; hint: string }[] = [
   { value: "top", label: "Top banner", hint: "Under the header on every page" },
-  { value: "inContent", label: "In-content", hint: "Between sections (home, blog, IP tools, speed guide — up to 3 per page)" },
+  { value: "inContent", label: "In-content", hint: "Between sections (home, blog, IP tools, speed guide, up to 3 per page)" },
   { value: "afterResults", label: "After speed test results", hint: "Below the speed test on the home page" },
   { value: "inArticle", label: "Blog in-article", hint: "Inside blog articles (uses the article's content slot)" },
-  { value: "sidebarLeft", label: "Left side rail", hint: "160×600 rail, big screens (≥1536px) only" },
-  { value: "sidebarRight", label: "Right side rail", hint: "160×600 rail, big screens (≥1536px) only" },
+  { value: "sidebarLeft", label: "Left side rail", hint: "160–300px wide rail (grows with the screen), big screens ≥1536px, stays in view while scrolling" },
+  { value: "sidebarRight", label: "Right side rail", hint: "160–300px wide rail (grows with the screen), big screens ≥1536px, stays in view while scrolling" },
   { value: "footer", label: "Footer banner", hint: "Above the footer on every page" },
+  { value: "interstitial", label: "Interstitial (full screen)", hint: "Full-screen ad from the 2nd page view, max once a day per visitor, easy to close" },
 ];
 
 export const SCOPES: { value: Scope; label: string }[] = [

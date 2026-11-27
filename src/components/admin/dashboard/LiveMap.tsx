@@ -44,7 +44,7 @@ export default function LiveMap({ users, countryName }: { users: OnlineUser[]; c
           const n = p.users.length;
           const first = p.users[0];
           const size = Math.min(22, 10 + (n - 1) * 3);
-          const label = `${first.city || "Unknown city"}, ${first.country || countryName(first.countryCode)} — ${n} online\n${p.users
+          const label = `${first.city || "Unknown city"}, ${first.country || countryName(first.countryCode)}, ${n} online\n${p.users
             .slice(0, 5)
             .map((u) => `• ${u.path}`)
             .join("\n")}`;

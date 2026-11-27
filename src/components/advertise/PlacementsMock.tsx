@@ -10,9 +10,10 @@ const TONE = {
   rails: "from-amber-400 to-orange-500",
   inArticle: "from-cyan-400 to-sky-500",
   footer: "from-rose-400 to-pink-500",
+  interstitial: "from-slate-700 to-slate-900",
 } as const;
 type Key = keyof typeof TONE;
-const ORDER: Key[] = ["top", "afterResults", "inContent", "rails", "inArticle", "footer"];
+const ORDER: Key[] = ["top", "afterResults", "inContent", "rails", "inArticle", "footer", "interstitial"];
 
 function Slot({ k, n, className = "", vertical = false }: { k: Key; n: number; className?: string; vertical?: boolean }) {
   return (
@@ -28,7 +29,7 @@ export default function PlacementsMock({ t }: { t: P }) {
   return (
     <div className="grid items-start gap-8 lg:grid-cols-[1.1fr_1fr] lg:gap-12">
       {/* Mock browser */}
-      <div aria-hidden="true" className="overflow-hidden rounded-3xl bg-white shadow-[0_24px_60px_-28px_rgba(15,23,42,0.35)] ring-1 ring-slate-900/[0.07] dark:bg-ink-900 dark:ring-white/10">
+      <div aria-hidden="true" className="relative overflow-hidden rounded-3xl bg-white shadow-[0_24px_60px_-28px_rgba(15,23,42,0.35)] ring-1 ring-slate-900/[0.07] dark:bg-ink-900 dark:ring-white/10">
         <div className="flex items-center gap-1.5 border-b border-slate-100 bg-slate-50 px-4 py-3 dark:border-white/[0.06] dark:bg-white/[0.03]">
           <span className="h-2.5 w-2.5 rounded-full bg-rose-400" />
           <span className="h-2.5 w-2.5 rounded-full bg-amber-400" />
@@ -61,6 +62,16 @@ export default function PlacementsMock({ t }: { t: P }) {
             <div className="h-6 rounded-lg bg-slate-800/90 dark:bg-white/10" />
           </div>
           <Slot k="rails" n={4} vertical className="hidden w-10 self-stretch sm:flex" />
+        </div>
+        {/* Interstitial: full-screen card over a dimmed page */}
+        <div className="absolute bottom-6 end-6 w-[44%] max-w-[220px] rounded-2xl bg-slate-900/90 p-2 shadow-2xl ring-1 ring-white/10 backdrop-blur-sm">
+          <div className="flex items-center justify-between px-1 pb-1.5">
+            <span className="h-1.5 w-10 rounded-full bg-white/30" />
+            <span className="flex h-4 w-4 items-center justify-center rounded-full bg-white/20 text-[9px] font-bold text-white">×</span>
+          </div>
+          <div className="flex h-24 items-center justify-center rounded-xl bg-gradient-to-br from-brand-500 via-indigo-500 to-violet-600">
+            <span className="flex h-6 w-6 items-center justify-center rounded-full bg-white/25 text-xs font-black text-white ring-1 ring-white/40">7</span>
+          </div>
         </div>
       </div>
 

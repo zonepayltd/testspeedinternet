@@ -377,7 +377,7 @@ export default function AdEditor({ adId }: { adId?: string }) {
                   </Field>
                   <p className="rounded-lg bg-slate-50 px-3 py-2 text-xs text-slate-500 dark:bg-white/[0.03] dark:text-slate-400">
                     Publisher ID (from Settings):{" "}
-                    {cfg?.adsenseClient ? <span className="font-mono text-slate-700 dark:text-slate-200">{cfg.adsenseClient}</span> : <span className="font-semibold text-amber-600 dark:text-amber-400">not set — AdSense ads won&apos;t show until you add it in Settings</span>}
+                    {cfg?.adsenseClient ? <span className="font-mono text-slate-700 dark:text-slate-200">{cfg.adsenseClient}</span> : <span className="font-semibold text-amber-600 dark:text-amber-400">not set, AdSense ads won&apos;t show until you add it in Settings</span>}
                   </p>
                 </>
               )}
@@ -419,7 +419,7 @@ export default function AdEditor({ adId }: { adId?: string }) {
                     <Sparkles className="mt-0.5 h-3.5 w-3.5 shrink-0" />
                     <span>
                       Ready-made &ldquo;Your brand here&rdquo; ad. It adapts to every slot (wide banner, phone, 160px side rail), follows the site language automatically and
-                      links to your <strong>Advertise</strong> page. Everything below is optional — leave it empty to use the translated defaults. Tip: give it a high priority number (e.g. 100) so paid ads always show first.
+                      opens your <strong>contact form</strong> with Advertising selected. Everything below is optional, leave it empty to use the translated defaults. Tip: give it a high priority number (e.g. 100) so paid ads always show first.
                     </span>
                   </div>
                   <div>
@@ -456,8 +456,8 @@ export default function AdEditor({ adId }: { adId?: string }) {
                   <Field label="Button label (optional)" hint="Default: “Advertise with us”" htmlFor="ad-btn">
                     <input id="ad-btn" className={inputCls} value={form.buttonText} onChange={(e) => set("buttonText", e.target.value)} placeholder="Advertise with us" maxLength={40} />
                   </Field>
-                  <Field label="Link (optional)" hint="Default: the Advertise page in the visitor’s language. Use /contact or a full https:// address." htmlFor="ad-link">
-                    <input id="ad-link" className={inputCls} value={form.link} onChange={(e) => set("link", e.target.value.trim())} placeholder="/advertise" />
+                  <Field label="Link (optional)" hint="Default: the contact form with “Advertising” selected, in the visitor’s language. You can use /advertise or a full https:// address." htmlFor="ad-link">
+                    <input id="ad-link" className={inputCls} value={form.link} onChange={(e) => set("link", e.target.value.trim())} placeholder="/contact?topic=advertising" />
                   </Field>
                 </>
               )}

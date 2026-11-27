@@ -6,7 +6,7 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 // GET            → { ok, config, env }
-// GET ?check=1   → { ok, checks } — fetches the live home page + /ads.txt and
+// GET ?check=1   → { ok, checks }, fetches the live home page + /ads.txt and
 //                  reports whether each configured tag is actually served.
 export async function GET(request: Request) {
   if (!(await requireAdmin())) return unauthorized();

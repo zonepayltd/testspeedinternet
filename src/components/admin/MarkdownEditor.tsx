@@ -93,7 +93,7 @@ export default function MarkdownEditor({
   const insertImage = () => {
     const url = window.prompt("Image URL (https://…)", "https://");
     if (!url) return;
-    const alt = window.prompt("Image description (alt text — good for SEO and accessibility)", "") || "";
+    const alt = window.prompt("Image description (alt text, good for SEO and accessibility)", "") || "";
     insertBlock(`![${alt}](${url})\n`);
   };
 

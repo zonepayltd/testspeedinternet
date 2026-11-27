@@ -104,7 +104,7 @@ export default function AnalyticsPage() {
 
       {wipe.dialog}
       {error && <div className="mb-6"><ErrorBox message={error} onRetry={load} /></div>}
-      {d?.capped && <p className="mb-4 rounded-xl bg-amber-50 px-4 py-2 text-xs text-amber-700 dark:bg-amber-400/10 dark:text-amber-300">Showing the most recent 25,000 page views in this range — pick a shorter range for exact totals.</p>}
+      {d?.capped && <p className="mb-4 rounded-xl bg-amber-50 px-4 py-2 text-xs text-amber-700 dark:bg-amber-400/10 dark:text-amber-300">Showing the most recent 25,000 page views in this range, pick a shorter range for exact totals.</p>}
 
       <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
         <StatCard label="Visitors" icon={Users} tone="blue" loading={!d} value={fmtNum(t?.visitors)} delta={d ? pctChange(d.totals.visitors, d.prev.visitors) : null} hint="vs previous period" />

@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 /* ==========================================================================
-   Design system — TestSpeedInternet
+   Design system, TestSpeedInternet
    Light is the default; `html.dark` switches to the dark palette.
    Use these classes for shared building blocks so every page looks the same.
    ========================================================================== */
@@ -335,4 +335,22 @@
   40% { transform: translateX(7px); }
   60% { transform: translateX(-5px); }
   80% { transform: translateX(3px); }
+}
+
+/* Charts (recharts) draw only once the page is interactive. Fade them in softly
+   instead of popping in, so pages with charts don't look like they "refresh". */
+@media (prefers-reduced-motion: no-preference) {
+  .recharts-wrapper {
+    animation: chart-in 0.45s ease-out both;
+  }
+}
+@keyframes chart-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }

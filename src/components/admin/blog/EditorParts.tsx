@@ -101,7 +101,7 @@ export function SeoPreview({ title, description, url }: { title: string; descrip
         </div>
       </div>
       <p className="mt-2 line-clamp-2 text-lg leading-snug text-[#1a0dab] dark:text-[#8ab4f8]">{clip(title || "Your article title", 65)}</p>
-      <p className="mt-1 line-clamp-2 text-[13px] leading-relaxed text-slate-600 dark:text-slate-400">{clip(description || "Add an excerpt or meta description — it’s shown under the title in search results.", 160)}</p>
+      <p className="mt-1 line-clamp-2 text-[13px] leading-relaxed text-slate-600 dark:text-slate-400">{clip(description || "Add an excerpt or meta description, it’s shown under the title in search results.", 160)}</p>
     </div>
   );
 }

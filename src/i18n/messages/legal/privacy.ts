@@ -33,6 +33,7 @@ const en: LegalDoc = {
       body: [
         "Creating an account is optional. If you sign up we store your full name, email address, phone number, country and a securely hashed password (never the password itself), together with the speed tests you run while signed in, so you can see your history and compare results. We send you an email to confirm your address and, if you ask, to reset your password.",
         "If you write a review of your internet provider, we publish your rating, comment, first name, country and, when the review follows a test, the speeds measured. Your email address is never shown publicly; we use it only to confirm the review. You can edit your profile, export your data or delete your account (and your reviews) at any time from your dashboard, or by contacting {email}.",
+        "If you subscribe to our newsletter, we store your email address, language and approximate country to send you new articles about twice a month. Every email includes an unsubscribe link, and you can also ask us to remove you at {email}.",
       ],
     },
     {
@@ -139,6 +140,7 @@ const fr: LegalDoc = {
       body: [
         "La création d'un compte est facultative. Si vous vous inscrivez, nous conservons votre nom complet, votre adresse e-mail, votre numéro de téléphone, votre pays et un mot de passe chiffré de manière sécurisée (jamais le mot de passe lui-même), ainsi que les tests effectués en étant connecté, afin que vous puissiez consulter votre historique et comparer vos résultats. Nous vous envoyons un e-mail pour confirmer votre adresse et, à votre demande, pour réinitialiser votre mot de passe.",
         "Si vous publiez un avis sur votre fournisseur d'accès, nous affichons votre note, votre commentaire, votre prénom, votre pays et, lorsque l'avis suit un test, les débits mesurés. Votre adresse e-mail n'est jamais affichée ; elle sert uniquement à confirmer l'avis. Vous pouvez modifier votre profil, exporter vos données ou supprimer votre compte (et vos avis) à tout moment depuis votre tableau de bord, ou en écrivant à {email}.",
+        "Si vous vous abonnez à notre newsletter, nous conservons votre adresse e-mail, votre langue et votre pays approximatif pour vous envoyer nos nouveaux articles environ deux fois par mois. Chaque e-mail contient un lien de désinscription, et vous pouvez aussi nous demander de vous retirer en écrivant à {email}.",
       ],
     },
     {
@@ -245,6 +247,7 @@ const es: LegalDoc = {
       body: [
         "Crear una cuenta es opcional. Si te registras, guardamos tu nombre completo, correo electrónico, número de teléfono, país y una contraseña cifrada de forma segura (nunca la contraseña en sí), junto con los tests que realices con la sesión iniciada, para que puedas ver tu historial y comparar resultados. Te enviamos un correo para confirmar tu dirección y, si lo pides, para restablecer tu contraseña.",
         "Si escribes una reseña de tu proveedor de internet, publicamos tu valoración, comentario, nombre, país y, cuando la reseña sigue a un test, las velocidades medidas. Tu correo nunca se muestra públicamente; solo lo usamos para confirmar la reseña. Puedes editar tu perfil, exportar tus datos o eliminar tu cuenta (y tus reseñas) en cualquier momento desde tu panel o escribiendo a {email}.",
+        "Si te suscribes a nuestro boletín, guardamos tu correo, tu idioma y tu país aproximado para enviarte nuevos artículos unas dos veces al mes. Cada correo incluye un enlace para darte de baja, y también puedes pedirnos que te eliminemos escribiendo a {email}.",
       ],
     },
     {
@@ -351,6 +354,7 @@ const ar: LegalDoc = {
       body: [
         "إنشاء حساب أمر اختياري. عند التسجيل نحتفظ باسمك الكامل وبريدك الإلكتروني ورقم هاتفك ودولتك وكلمة مرور مشفّرة بشكل آمن (وليس كلمة المرور نفسها)، إضافة إلى الاختبارات التي تجريها أثناء تسجيل الدخول، لتتمكن من رؤية سجلّك ومقارنة النتائج. نرسل إليك رسالة لتأكيد بريدك، وعند طلبك لإعادة تعيين كلمة المرور.",
         "عند كتابة تقييم لمزوّد الإنترنت، ننشر تقييمك وتعليقك واسمك الأول ودولتك، والسرعات المقاسة إذا جاء التقييم بعد اختبار. لا يظهر بريدك الإلكتروني للعامة أبدًا، ونستخدمه فقط لتأكيد التقييم. يمكنك تعديل ملفك أو تصدير بياناتك أو حذف حسابك (وتقييماتك) في أي وقت من لوحة التحكم، أو بمراسلتنا على {email}.",
+        "عند الاشتراك في نشرتنا البريدية نحتفظ ببريدك الإلكتروني ولغتك ودولتك التقريبية لنرسل إليك المقالات الجديدة نحو مرتين في الشهر. تتضمن كل رسالة رابطًا لإلغاء الاشتراك، ويمكنك أيضًا طلب حذفك بمراسلتنا على {email}.",
       ],
     },
     {
@@ -429,7 +433,7 @@ const ru: LegalDoc = {
   meta: {
     title: "Политика конфиденциальности",
     description:
-      "Как TestSpeedInternet (оператор — ZONEPAY LTD) обрабатывает ваши данные при тесте скорости интернета и использовании IP-инструментов, включая cookie и Google AdSense.",
+      "Как TestSpeedInternet (оператор: ZONEPAY LTD) обрабатывает ваши данные при тесте скорости интернета и использовании IP-инструментов, включая cookie и Google AdSense.",
   },
   badge: "Правовая информация",
   title: "Политика конфиденциальности",
@@ -440,7 +444,7 @@ const ru: LegalDoc = {
       id: "who-we-are",
       heading: "Кто мы",
       body: [
-        "{brand} («мы») — бесплатный сервис для проверки скорости интернета и получения информации об IP-адресах, оператором которого является {company}. Связаться с нами можно по адресу {email}.",
+        "{brand} («мы»): бесплатный сервис для проверки скорости интернета и получения информации об IP-адресах, оператором которого является {company}. Связаться с нами можно по адресу {email}.",
       ],
     },
     {
@@ -456,7 +460,8 @@ const ru: LegalDoc = {
       heading: "Аккаунты и отзывы",
       body: [
         "Создавать аккаунт не обязательно. При регистрации мы храним ваше полное имя, e-mail, номер телефона, страну и надёжно захешированный пароль (никогда не сам пароль), а также тесты, выполненные после входа, чтобы вы могли видеть историю и сравнивать результаты. Мы отправляем письмо для подтверждения адреса и, по вашему запросу, для сброса пароля.",
-        "Если вы оставляете отзыв о провайдере, мы публикуем вашу оценку, комментарий, имя, страну и — если отзыв оставлен после теста — измеренные скорости. Ваш e-mail никогда не показывается публично; он нужен только для подтверждения отзыва. Вы можете изменить профиль, выгрузить данные или удалить аккаунт (вместе с отзывами) в любое время в личном кабинете или написав на {email}.",
+        "Если вы оставляете отзыв о провайдере, мы публикуем вашу оценку, комментарий, имя, страну и, если отзыв оставлен после теста, измеренные скорости. Ваш e-mail никогда не показывается публично; он нужен только для подтверждения отзыва. Вы можете изменить профиль, выгрузить данные или удалить аккаунт (вместе с отзывами) в любое время в личном кабинете или написав на {email}.",
+        "Если вы подписываетесь на рассылку, мы храним ваш e-mail, язык и примерную страну, чтобы присылать новые статьи примерно дважды в месяц. В каждом письме есть ссылка для отписки; также вы можете попросить удалить вас, написав на {email}.",
       ],
     },
     {

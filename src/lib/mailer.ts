@@ -76,7 +76,7 @@ export async function verifyMailConfig(cfg?: MailConfig): Promise<MailResult> {
 export async function sendMail(msg: { to: string; subject: string; html: string; text: string; replyTo?: string }): Promise<MailResult> {
   const cfg = await getMailConfig();
   if (!cfg.user || !cfg.pass) {
-    console.warn("[mail] not configured — would send:", msg.subject, "→", msg.to);
+    console.warn("[mail] not configured, would send:", msg.subject, "→", msg.to);
     return { ok: false, error: "Email is not configured." };
   }
   try {

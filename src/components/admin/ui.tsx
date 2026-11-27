@@ -1,6 +1,6 @@
 "use client";
 
-// Admin design kit — use these building blocks on every admin page so the
+// Admin design kit, use these building blocks on every admin page so the
 // dashboard looks consistent. All components support light + dark mode.
 
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";

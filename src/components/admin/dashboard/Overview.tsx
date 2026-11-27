@@ -186,7 +186,7 @@ export default function Overview() {
 
       {s?.truncated && (
         <div className="mb-4 rounded-xl border border-amber-200 bg-amber-50 px-4 py-2.5 text-xs font-medium text-amber-800 dark:border-amber-400/20 dark:bg-amber-400/10 dark:text-amber-200">
-          Large period — figures are based on the most recent 20,000 page views.
+          Large period, figures are based on the most recent 20,000 page views.
         </div>
       )}
 
@@ -288,7 +288,7 @@ export default function Overview() {
         <Card
           title={
             <span className="flex items-center gap-2">
-              <LiveDot /> Live — {online ? online.count : "…"} online
+              <LiveDot /> Live, {online ? online.count : "…"} online
             </span>
           }
           description="Refreshes every 15 seconds"
@@ -488,7 +488,7 @@ export default function Overview() {
                         <span className="ms-auto shrink-0 text-xs tabular-nums text-slate-400">{timeAgo(m.ts)}</span>
                       </div>
                       <p className="truncate text-xs text-slate-500 dark:text-slate-400">
-                        {m.subject && <span className="font-medium text-slate-600 dark:text-slate-300">{m.subject} — </span>}
+                        {m.subject && <span className="font-medium text-slate-600 dark:text-slate-300">{m.subject}, </span>}
                         {m.message}
                       </p>
                     </div>

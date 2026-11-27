@@ -22,18 +22,23 @@ import {
   LineChart,
   Mail,
   CheckCircle2,
+  Calculator,
 } from "lucide-react";
 import FaqList from "@/components/marketing/FaqList";
+import { StatsProvider } from "@/components/advertise/useStats";
+import { getPublicStats } from "@/lib/publicStats";
 import JsonLd, { faqJsonLd } from "@/components/marketing/JsonLd";
 import HeroMap from "@/components/guide/HeroMap";
 import IconBubble, { type BubbleTone } from "@/components/guide/IconBubble";
 import HeroStats from "@/components/advertise/HeroStats";
 import AudienceStats from "@/components/advertise/AudienceStats";
 import PlacementsMock from "@/components/advertise/PlacementsMock";
+import AudienceInsights from "@/components/advertise/AudienceInsights";
+import CampaignEstimator from "@/components/advertise/CampaignEstimator";
 import { GCARD, Glow, HOVER, SectionTitle } from "@/components/advertise/ui";
 import { LOCALE_META, lp, pick } from "@/i18n/config";
 import { localeFromParams, pageMetadata } from "@/i18n/server";
-import { advertiseMessages } from "@/i18n/messages/advertise";
+import { advertiseMessages, estimatorMessages, insightsMessages } from "@/i18n/messages/advertise";
 import { COMPANY } from "@/lib/company";
 
 const PATH = "/advertise";
@@ -54,12 +59,16 @@ const WHY_TONES: BubbleTone[] = ["blue", "green", "violet", "amber", "cyan", "ro
 export default async function AdvertisePage({ params }: Props) {
   const locale = await localeFromParams(params);
   const t = pick(advertiseMessages, locale);
+  const ins = pick(insightsMessages, locale);
+  const est = pick(estimatorMessages, locale);
   const inLanguage = LOCALE_META[locale].htmlLang;
   const url = `${COMPANY.siteUrl}${lp(locale, PATH)}`;
   const contactHref = `${lp(locale, "/contact")}?topic=advertising#contact-form`;
+  // Load the (hourly cached) stats here so charts render with the page, no loading flash.
+  const initialStats = await getPublicStats().catch(() => null);
 
   return (
-    <>
+    <StatsProvider initial={initialStats}>
       <JsonLd data={faqJsonLd(t.faq.items, inLanguage)} />
       <JsonLd
         data={{
@@ -106,12 +115,23 @@ export default async function AdvertisePage({ params }: Props) {
           <SectionTitle eyebrow={t.stats.eyebrow} icon={BarChart3} title={t.stats.title} intro={t.stats.intro} />
           <div className="mt-10 md:mt-12">
             <AudienceStats t={t.stats} />
+            <AudienceInsights t={ins} />
+          </div>
+        </div>
+      </section>
+
+      {/* Campaign estimator */}
+      <section id="estimator" className="scroll-mt-24 py-16 md:py-24">
+        <div className="container max-w-6xl">
+          <SectionTitle eyebrow={est.eyebrow} icon={Calculator} title={est.title3} intro={est.intro3} />
+          <div className="mt-10 md:mt-12">
+            <CampaignEstimator t={est} />
           </div>
         </div>
       </section>
 
       {/* Placements */}
-      <section id="placements" className="scroll-mt-24 py-16 md:py-24">
+      <section id="placements" className="scroll-mt-24 border-y border-slate-200/70 bg-slate-50/70 py-16 dark:border-white/[0.06] dark:bg-ink-900/40 md:py-24">
         <div className="container max-w-6xl">
           <SectionTitle eyebrow={t.placements.eyebrow} icon={LayoutTemplate} title={t.placements.title} intro={t.placements.intro} />
           <div className="mt-12">
@@ -121,7 +141,7 @@ export default async function AdvertisePage({ params }: Props) {
       </section>
 
       {/* Formats & targeting */}
-      <section className="border-y border-slate-200/70 bg-slate-50/70 py-16 dark:border-white/[0.06] dark:bg-ink-900/40 md:py-24">
+      <section className="py-16 md:py-24">
         <div className="container max-w-6xl">
           <SectionTitle eyebrow={t.formats.eyebrow} icon={Sparkles} title={t.formats.title} intro={t.formats.intro} />
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
@@ -214,6 +234,6 @@ export default async function AdvertisePage({ params }: Props) {
           </div>
         </div>
       </section>
-    </>
+    </StatsProvider>
   );
 }

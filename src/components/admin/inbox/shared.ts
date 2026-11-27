@@ -68,7 +68,7 @@ export function replyHref(m: Message): string {
     .split("\n")
     .map((l) => `> ${l}`)
     .join("\n");
-  const body = `Hi ${m.name.split(" ")[0] || "there"},\n\n\n\n—\nOn ${fullDate(m.ts)}, ${m.name || m.email} wrote:\n${quoted}`;
+  const body = `Hi ${m.name.split(" ")[0] || "there"},\n\n\n\n, \nOn ${fullDate(m.ts)}, ${m.name || m.email} wrote:\n${quoted}`;
   return `mailto:${m.email.replace(/[?&#\s]/g, "")}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
 

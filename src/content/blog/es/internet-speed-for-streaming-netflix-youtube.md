@@ -40,8 +40,8 @@ Cada gran plataforma publica sus propias recomendaciones. La tabla siguiente rec
 |---|---|---|---|
 | Netflix | ~3 Mbps | ~5 Mbps | ~15 Mbps |
 | YouTube | ~1 Mbps (480p) | ~2.5 Mbps (720p), ~5 Mbps (1080p) | ~20 Mbps |
-| Disney+ | — | ~5 Mbps | ~25 Mbps |
-| Hulu | — | ~3 Mbps (bajo demanda) | ~16 Mbps |
+| Disney+ | - | ~5 Mbps | ~25 Mbps |
+| Hulu | - | ~3 Mbps (bajo demanda) | ~16 Mbps |
 
 Son cifras para una sola emisión. Además, dan por hecho que la velocidad se mantiene; las caídas breves por debajo de estos niveles pueden provocar bajadas de calidad o buffering.
 

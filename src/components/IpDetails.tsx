@@ -263,7 +263,7 @@ export default function IpDetails() {
               <span className="flex min-w-0 items-center gap-2">
                 <ProviderLogo brand={brand} />
                 <span className="min-w-0">
-                  <span className="block truncate">{info?.isp ? brand.name : "—"}</span>
+                  <span className="block truncate">{info?.isp ? brand.name : "-"}</span>
                   {info?.isp && brand.name !== info.isp && (
                     <span className="block truncate text-xs font-normal text-slate-400 dark:text-slate-500">{info.isp}</span>
                   )}
@@ -271,7 +271,7 @@ export default function IpDetails() {
               </span>
             </Row>
             <Row icon={Network} label={t.labels.asn} loading={loading} ltr>
-              {info?.as || "—"}
+              {info?.as || "-"}
             </Row>
             {showOrg && (
               <Row icon={Building2} label={t.labels.org} loading={loading}>
@@ -281,7 +281,7 @@ export default function IpDetails() {
             <Row icon={Globe} label={t.labels.country} loading={loading}>
               <span className="flex min-w-0 items-center gap-2">
                 <Flag cc={info?.countryCode} />
-                <span className="truncate">{info?.country || "—"}</span>
+                <span className="truncate">{info?.country || "-"}</span>
                 {info?.countryCode && (
                   <span className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[11px] font-medium text-slate-500 dark:bg-white/[0.06] dark:text-slate-400">
                     {info.countryCode.toUpperCase()}
@@ -290,16 +290,16 @@ export default function IpDetails() {
               </span>
             </Row>
             <Row icon={MapPin} label={t.labels.city} loading={loading}>
-              {cityRegion || "—"}
+              {cityRegion || "-"}
             </Row>
             <Row icon={Clock} label={t.labels.timezone} loading={loading} ltr>
-              {info?.timezone || "—"}
+              {info?.timezone || "-"}
             </Row>
             <Row icon={Timer} label={t.labels.localTime} loading={loading || (!!info?.timezone && !now)}>
-              {localTime || "—"}
+              {localTime || "-"}
             </Row>
             <Row icon={Crosshair} label={t.labels.coords} loading={loading} ltr>
-              {hasCoords ? `${lat.toFixed(4)}, ${lon.toFixed(4)}` : "—"}
+              {hasCoords ? `${lat.toFixed(4)}, ${lon.toFixed(4)}` : "-"}
             </Row>
             {info?.zip ? (
               <Row icon={Mailbox} label={t.labels.postal} loading={loading} ltr>
@@ -307,7 +307,7 @@ export default function IpDetails() {
               </Row>
             ) : null}
             <Row icon={Hash} label={t.labels.version} loading={loading}>
-              {ok ? (isV6 ? t.versionV6 : t.versionV4) : "—"}
+              {ok ? (isV6 ? t.versionV6 : t.versionV4) : "-"}
             </Row>
           </dl>
         </div>
