@@ -29,6 +29,7 @@ export const STATIC_PAGES: { path: string; priority: number; freq: Freq }[] = [
   { path: "/about", priority: 0.5, freq: "yearly" },
   { path: "/editorial-policy", priority: 0.4, freq: "yearly" },
   { path: "/contact", priority: 0.4, freq: "yearly" },
+  { path: "/advertise", priority: 0.5, freq: "weekly" },
   { path: "/privacy", priority: 0.3, freq: "yearly" },
   { path: "/cookies", priority: 0.3, freq: "yearly" },
   { path: "/terms", priority: 0.3, freq: "yearly" },

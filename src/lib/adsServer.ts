@@ -4,7 +4,7 @@ import { Timestamp, type Firestore } from "firebase-admin/firestore";
 import { LOCALES } from "@/i18n/config";
 import { PLACEMENTS, SCOPES, validateAd, type Ad, type AdType } from "@/lib/adsModel";
 
-const TYPES: AdType[] = ["adsense", "image", "card", "text", "html"];
+const TYPES: AdType[] = ["adsense", "image", "card", "text", "html", "promo"];
 const str = (v: unknown, max = 2000) => String(v ?? "").trim().slice(0, max);
 const int = (v: unknown, min: number, max: number) => {
   const n = Math.round(Number(v));
@@ -42,6 +42,7 @@ export function cleanAd(b: Record<string, unknown>): { data?: Record<string, unk
     buttonText: str(b.buttonText, 40),
     link: str(b.link),
     html: String(b.html ?? "").slice(0, 50_000),
+    variant: b.variant === "product" ? "product" : "brand",
     width: int(b.width, 0, 2000),
     height: int(b.height, 0, 2000),
   };

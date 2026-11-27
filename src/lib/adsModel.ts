@@ -5,13 +5,15 @@ import type { Timestamp } from "firebase-admin/firestore";
 import { LOCALES, type Locale } from "@/i18n/config";
 
 /** "custom" is the legacy stored type (image/text/card chosen by customFormat); mapAd converts it. */
-export type AdType = "adsense" | "image" | "card" | "text" | "html";
+export type AdType = "adsense" | "image" | "card" | "text" | "html" | "promo";
 export type Placement = "top" | "inContent" | "afterResults" | "inArticle" | "sidebarLeft" | "sidebarRight" | "footer";
 export type Scope = "all" | "home" | "blog" | "tools" | "ip" | "path";
 export type Device = "all" | "desktop" | "mobile";
 export type AdStatus = "active" | "scheduled" | "expired" | "disabled";
 /** Legacy, kept so old imports keep compiling. */
 export type CustomFormat = "image" | "text" | "card";
+/** Design of the built-in "promo" ad. */
+export type PromoVariant = "brand" | "product";
 
 export type Ad = {
   id: string;
@@ -40,6 +42,8 @@ export type Ad = {
   buttonText: string;
   link: string;
   html: string;
+  /** promo ads only: "brand" = Advertise with us, "product" = Add your product here */
+  variant: PromoVariant;
   /** px, 0 = responsive (full width / auto height) */
   width: number;
   height: number;
@@ -75,6 +79,7 @@ export type PublicAd = Pick<
   | "buttonText"
   | "link"
   | "html"
+  | "variant"
   | "width"
   | "height"
 >;
@@ -85,15 +90,16 @@ export const AD_TYPES: { value: AdType; label: string; hint: string }[] = [
   { value: "card", label: "Card", hint: "Image, title, text and button" },
   { value: "text", label: "Text ad", hint: "Headline, text and button" },
   { value: "html", label: "HTML / Script", hint: "Any ad-network or affiliate code" },
+  { value: "promo", label: "Ready-made ad", hint: "“Advertise with us” or “Add your product here” — responsive, translated, links to the Advertise page" },
 ];
 
 export const PLACEMENTS: { value: Placement; label: string; hint: string }[] = [
   { value: "top", label: "Top banner", hint: "Under the header on every page" },
-  { value: "inContent", label: "In-content", hint: "Between sections (home, blog, IP tools)" },
+  { value: "inContent", label: "In-content", hint: "Between sections (home, blog, IP tools, speed guide — up to 3 per page)" },
   { value: "afterResults", label: "After speed test results", hint: "Below the speed test on the home page" },
   { value: "inArticle", label: "Blog in-article", hint: "Inside blog articles (uses the article's content slot)" },
-  { value: "sidebarLeft", label: "Left side rail", hint: "160px rail, wide screens (≥1280px) only" },
-  { value: "sidebarRight", label: "Right side rail", hint: "160px rail, wide screens (≥1280px) only" },
+  { value: "sidebarLeft", label: "Left side rail", hint: "160×600 rail, big screens (≥1536px) only" },
+  { value: "sidebarRight", label: "Right side rail", hint: "160×600 rail, big screens (≥1536px) only" },
   { value: "footer", label: "Footer banner", hint: "Above the footer on every page" },
 ];
 
@@ -119,7 +125,7 @@ const ms = (t?: Timestamp | number | null) =>
 const num = (v: unknown, d = 0) => (typeof v === "number" && Number.isFinite(v) ? v : d);
 const numMap = (v: unknown): Record<string, number> => (v && typeof v === "object" ? (v as Record<string, number>) : {});
 
-const TYPES: AdType[] = ["adsense", "image", "card", "text", "html"];
+const TYPES: AdType[] = ["adsense", "image", "card", "text", "html", "promo"];
 const PLACEMENT_VALUES: string[] = PLACEMENTS.map((p) => p.value);
 const SCOPE_VALUES: string[] = SCOPES.map((s) => s.value);
 
@@ -149,6 +155,7 @@ export function mapAd(id: string, x: FirebaseFirestore.DocumentData): Ad {
     buttonText: x.buttonText || "",
     link: x.link || "",
     html: x.html || "",
+    variant: x.variant === "product" ? "product" : "brand",
     width: num(x.width),
     height: num(x.height),
     createdAt: ms(x.createdAt),
@@ -163,8 +170,8 @@ export function mapAd(id: string, x: FirebaseFirestore.DocumentData): Ad {
 }
 
 export function toPublicAd(a: Ad): PublicAd {
-  const { id, type, placement, scope, pathPrefix, locales, device, startAt, endAt, order, adsenseSlot, image, alt, title, description, buttonText, link, html, width, height } = a;
-  return { id, type, placement, scope, pathPrefix, locales, device, startAt, endAt, order, adsenseSlot, image, alt, title, description, buttonText, link, html, width, height };
+  const { id, type, placement, scope, pathPrefix, locales, device, startAt, endAt, order, adsenseSlot, image, alt, title, description, buttonText, link, html, variant, width, height } = a;
+  return { id, type, placement, scope, pathPrefix, locales, device, startAt, endAt, order, adsenseSlot, image, alt, title, description, buttonText, link, html, variant, width, height };
 }
 
 export function adStatus(a: Pick<Ad, "enabled" | "startAt" | "endAt">, now = Date.now()): AdStatus {
@@ -190,6 +197,8 @@ export function adIsRenderable(a: Pick<PublicAd, "type" | "adsenseSlot" | "image
       return Boolean(a.title && a.link);
     case "html":
       return Boolean(a.html.trim());
+    case "promo":
+      return true;
     default:
       return false;
   }
@@ -242,6 +251,9 @@ export function validateAd(a: Partial<Ad>): string | null {
       break;
     case "text":
       if (!String(a.title || "").trim()) return "Text ads need a headline.";
+      break;
+    case "promo":
+      if (a.link && !/^https?:\/\//i.test(String(a.link)) && !String(a.link).startsWith("/")) return "Link must start with https:// or /";
       break;
     case "html":
       if (!String(a.html || "").trim()) return "Paste the ad code.";

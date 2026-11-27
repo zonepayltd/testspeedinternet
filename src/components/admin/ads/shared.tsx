@@ -1,6 +1,6 @@
 "use client";
 
-import { Code, ImageIcon, LayoutTemplate, Megaphone, Type, type LucideIcon } from "lucide-react";
+import { Code, ImageIcon, LayoutTemplate, Megaphone, Sparkles, Type, type LucideIcon } from "lucide-react";
 import { Badge, type Tone } from "@/components/admin/ui";
 import type { AdStatus, AdType } from "@/lib/adsModel";
 
@@ -10,6 +10,7 @@ export const TYPE_META: Record<AdType, { label: string; icon: LucideIcon; tone: 
   card: { label: "Card", icon: LayoutTemplate, tone: "violet" },
   text: { label: "Text", icon: Type, tone: "cyan" },
   html: { label: "HTML / Script", icon: Code, tone: "rose" },
+  promo: { label: "Ready-made", icon: Sparkles, tone: "green" },
 };
 
 export const STATUS_META: Record<AdStatus, { label: string; tone: Tone; dot: string }> = {

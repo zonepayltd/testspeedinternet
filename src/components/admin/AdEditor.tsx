@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
-import { AlertTriangle, ArrowLeft, Copy, Eye, Megaphone, RefreshCw, Save, ShieldCheck, Trash2 } from "lucide-react";
+import { AlertTriangle, ArrowLeft, Copy, Eye, Megaphone, RefreshCw, Save, ShieldCheck, Sparkles, Trash2 } from "lucide-react";
 import { Button, Card, Select, Skeleton, Toggle, Segmented, inputCls, api, useAdminUI, fmtDateTime } from "@/components/admin/ui";
 import {
   AD_TYPES,
@@ -44,6 +44,7 @@ type Form = {
   buttonText: string;
   link: string;
   html: string;
+  variant: "brand" | "product";
   width: string;
   height: string;
 };
@@ -68,6 +69,7 @@ const EMPTY: Form = {
   buttonText: "",
   link: "",
   html: "",
+  variant: "brand",
   width: "0",
   height: "0",
 };
@@ -104,6 +106,7 @@ const fromAd = (a: Ad): Form => ({
   buttonText: a.buttonText,
   link: a.link,
   html: a.html,
+  variant: a.variant === "product" ? "product" : "brand",
   width: String(a.width || 0),
   height: String(a.height || 0),
 });
@@ -168,7 +171,7 @@ export default function AdEditor({ adId }: { adId?: string }) {
   const previewAd = useMemo(
     () => ({ ...payload, html: previewHtml }),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [form.type, form.adsenseSlot, form.image, form.alt, form.title, form.description, form.buttonText, form.link, previewHtml, form.width, form.height],
+    [form.type, form.variant, form.adsenseSlot, form.image, form.alt, form.title, form.description, form.buttonText, form.link, previewHtml, form.width, form.height],
   );
 
   const save = async () => {
@@ -408,6 +411,55 @@ export default function AdEditor({ adId }: { adId?: string }) {
                 <Field label="Link URL" hint="Opens in a new tab with rel=sponsored; UTM tags are added automatically." htmlFor="ad-link">
                   <input id="ad-link" type="url" className={`${inputCls} ${fieldErr(!/^https?:\/\//i.test(form.link) && !form.link.startsWith("/"))}`} value={form.link} onChange={(e) => set("link", e.target.value.trim())} placeholder="https://advertiser.com/offer" />
                 </Field>
+              )}
+
+              {form.type === "promo" && (
+                <>
+                  <div className="flex items-start gap-2 rounded-lg bg-emerald-50 px-3 py-2.5 text-xs leading-relaxed text-emerald-800 dark:bg-emerald-400/10 dark:text-emerald-200">
+                    <Sparkles className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+                    <span>
+                      Ready-made &ldquo;Your brand here&rdquo; ad. It adapts to every slot (wide banner, phone, 160px side rail), follows the site language automatically and
+                      links to your <strong>Advertise</strong> page. Everything below is optional — leave it empty to use the translated defaults. Tip: give it a high priority number (e.g. 100) so paid ads always show first.
+                    </span>
+                  </div>
+                  <div>
+                    <span className="mb-2 block text-sm font-medium text-slate-700 dark:text-slate-200">Design</span>
+                    <div className="grid gap-2 sm:grid-cols-2">
+                      {([
+                        ["brand", "Advertise with us", "Blue · “Promote your brand here”"],
+                        ["product", "Add your product here", "Green · for product placements"],
+                      ] as const).map(([v, label, sub]) => {
+                        const on = form.variant === v;
+                        return (
+                          <button
+                            key={v}
+                            type="button"
+                            onClick={() => setForm((f) => ({ ...f, variant: v }))}
+                            className={`rounded-xl px-3 py-2.5 text-start ring-1 ring-inset transition-colors ${on ? (v === "product" ? "bg-emerald-50 ring-emerald-400 dark:bg-emerald-400/10" : "bg-brand-50 ring-brand-400 dark:bg-brand-400/10") : "ring-slate-200 hover:bg-slate-50 dark:ring-white/10 dark:hover:bg-white/[0.04]"}`}
+                          >
+                            <span className="flex items-center gap-2 text-sm font-semibold text-slate-900 dark:text-white">
+                              <span className={`h-2.5 w-2.5 rounded-full ${v === "product" ? "bg-emerald-500" : "bg-brand-500"}`} />
+                              {label}
+                            </span>
+                            <span className="mt-0.5 block text-xs text-slate-500 dark:text-slate-400">{sub}</span>
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+                  <Field label="Title (optional)" hint={form.variant === "product" ? "Default: “Add your product here”" : "Default: “Promote your brand here”"} htmlFor="ad-title">
+                    <input id="ad-title" className={inputCls} value={form.title} onChange={(e) => set("title", e.target.value)} placeholder={form.variant === "product" ? "Add your product here" : "Promote your brand here"} maxLength={140} />
+                  </Field>
+                  <Field label="Text (optional)" htmlFor="ad-desc" hint={`${form.description.length}/500`}>
+                    <textarea id="ad-desc" rows={2} className={`${inputCls} h-auto resize-y py-2`} value={form.description} onChange={(e) => set("description", e.target.value)} placeholder="Reach thousands of people testing their internet every month." maxLength={500} />
+                  </Field>
+                  <Field label="Button label (optional)" hint="Default: “Advertise with us”" htmlFor="ad-btn">
+                    <input id="ad-btn" className={inputCls} value={form.buttonText} onChange={(e) => set("buttonText", e.target.value)} placeholder="Advertise with us" maxLength={40} />
+                  </Field>
+                  <Field label="Link (optional)" hint="Default: the Advertise page in the visitor’s language. Use /contact or a full https:// address." htmlFor="ad-link">
+                    <input id="ad-link" className={inputCls} value={form.link} onChange={(e) => set("link", e.target.value.trim())} placeholder="/advertise" />
+                  </Field>
+                </>
               )}
 
               {form.type === "html" && (

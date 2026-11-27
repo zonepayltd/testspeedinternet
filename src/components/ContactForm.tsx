@@ -74,6 +74,23 @@ export default function ContactForm() {
     };
   }, []);
 
+  // ?topic=advertising|partnership|support|press|feedback preselects the subject (e.g. from /advertise).
+  useEffect(() => {
+    try {
+      const topic = new URLSearchParams(window.location.search).get("topic")?.toLowerCase() || "";
+      const map: Record<string, Fields["subject"]> = {
+        advertising: "Advertising",
+        partnership: "Cooperation / Partnership",
+        support: "Support",
+        press: "Press / Media",
+        feedback: "Feedback",
+      };
+      if (map[topic]) setFields((f) => (f.subject ? f : { ...f, subject: map[topic] }));
+    } catch {
+      /* ignore */
+    }
+  }, []);
+
   const set = (key: keyof Fields, value: string) => {
     setFields((f) => ({ ...f, [key]: value }));
     setErrors((e) => ({ ...e, [key]: undefined }));
@@ -149,7 +166,7 @@ export default function ContactForm() {
   const [privacyBefore, privacyLabel, privacyAfter] = pm ? [pm[1], pm[2], pm[3]] : [t.privacyNote, "", ""];
 
   return (
-    <form onSubmit={handleSubmit} noValidate className="card p-6 sm:p-8">
+    <form id="contact-form" onSubmit={handleSubmit} noValidate className="card scroll-mt-24 p-6 sm:p-8">
       <div className="mb-6 border-b border-slate-200/80 pb-5 dark:border-white/[0.08]">
         <h2 className="text-xl font-bold tracking-tight text-slate-900 dark:text-white">{t.title}</h2>
         <p className="muted mt-1 text-sm">{t.subtitle}</p>

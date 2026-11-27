@@ -48,10 +48,25 @@ export async function POST(request: Request) {
   let countryCode =
     request.headers.get("cf-ipcountry") || request.headers.get("x-vercel-ip-country") || "";
   let country = "";
-  let city = "";
+  // Vercel also sends the visitor's city (URL-encoded), so we don't need a lookup for it.
+  let city = (() => {
+    try {
+      return decodeURIComponent(request.headers.get("x-vercel-ip-city") || "").slice(0, 80);
+    } catch {
+      return "";
+    }
+  })();
 
   const isPrivate = (a: string) =>
     !a || a === "::1" || a.startsWith("127.") || a.startsWith("10.") || a.startsWith("192.168.") || /^172\.(1[6-9]|2\d|3[01])\./.test(a) || a.startsWith("fc") || a.startsWith("fd");
+
+  if (countryCode && !country) {
+    try {
+      country = new Intl.DisplayNames(["en"], { type: "region" }).of(countryCode.toUpperCase()) || "";
+    } catch {
+      /* keep empty */
+    }
+  }
 
   if (!countryCode || isPrivate(ip)) {
     try {
@@ -63,7 +78,7 @@ export async function POST(request: Request) {
       if (geo?.status === "success") {
         country = geo.country || "";
         countryCode = geo.countryCode || countryCode;
-        city = geo.city || "";
+        city = geo.city || city;
         if (isPrivate(ip)) ip = geo.query || ip;
       }
     } catch {

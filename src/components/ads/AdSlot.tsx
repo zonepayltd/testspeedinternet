@@ -52,11 +52,19 @@ export default function AdSlot({
   className = "",
   vertical = false,
   label = true,
+  nth,
+  fallback,
 }: {
   placement: Placement;
   className?: string;
   vertical?: boolean;
   label?: boolean;
+  /** For several slots of the same placement on one page: slot 0, 1, 2… each show a
+   *  different ad. AdSense units may repeat; custom ads never show twice. */
+  nth?: number;
+  /** Other placements whose ads may fill this slot once its own ads run out
+   *  (so every banner you have gets shown on long pages). */
+  fallback?: Placement[];
 }) {
   const ads = useAds();
   const { locale: pathLocale, path: pathname } = splitLocale(usePathname() || "/");
@@ -81,13 +89,25 @@ export default function AdSlot({
       const inArticle = pickFor("inArticle");
       if (inArticle.length) return inArticle;
     }
-    return pickFor(placement);
-  }, [ads, device, pathname, locale, placement, isArticle]);
+    const own = pickFor(placement);
+    if (!fallback?.length) return own;
+    const seen = new Set(own.map((a) => a.id));
+    const extra = fallback.flatMap(pickFor).filter((a) => !seen.has(a.id) && (seen.add(a.id), true));
+    return [...own, ...extra];
+  }, [ads, device, pathname, locale, placement, isArticle, fallback]);
 
   // Lowest priority wins; rotate between ads sharing it (chosen once per page view).
   const key = candidates.map((a) => a.id).join(",");
   const ad = useMemo(() => {
     if (!candidates.length) return undefined;
+    if (nth != null) {
+      // Own-placement ads first (by priority), then fallback ads (by priority).
+      const rank = (a: PublicAd) => (a.placement === placement ? 0 : 1);
+      const sorted = [...candidates].sort((a, b) => rank(a) - rank(b) || (a.order ?? 0) - (b.order ?? 0) || a.id.localeCompare(b.id));
+      if (nth < sorted.length) return sorted[nth];
+      const adsense = sorted.filter((a) => a.type === "adsense");
+      return adsense.length ? adsense[nth % adsense.length] : undefined;
+    }
     const min = Math.min(...candidates.map((a) => a.order ?? 0));
     const top = candidates.filter((a) => (a.order ?? 0) === min);
     return top[Math.floor(Math.random() * top.length)];

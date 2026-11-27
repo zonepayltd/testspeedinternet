@@ -29,6 +29,7 @@ import {
 import { AD_TYPES, PLACEMENTS, SCOPES, adStatus, labelOf, type Ad, type AdStatus } from "@/lib/adsModel";
 import { LOCALE_META } from "@/i18n/config";
 import { StatusBadge, TypeBadge, TYPE_META, ctrOf, fmtPct } from "@/components/admin/ads/shared";
+import ReadyMadeAds from "@/components/admin/ads/ReadyMadeAds";
 
 type View = "list" | "grid";
 
@@ -227,6 +228,8 @@ export default function AdminAdsPage() {
         <StatCard label="Clicks" value={fmtCompact(kpi.clk)} hint="all time" icon={MousePointerClick} tone="violet" loading={loading} />
         <StatCard label="CTR" value={fmtPct(kpi.ctr)} hint="clicks / impressions" icon={Percent} tone="amber" loading={loading} />
       </div>
+
+      <ReadyMadeAds onAdded={load} />
 
       <Card className="mt-6" bodyClassName="p-0">
         <div className="flex flex-col gap-3 border-b border-slate-100 p-4 dark:border-white/[0.06] lg:flex-row lg:items-center">

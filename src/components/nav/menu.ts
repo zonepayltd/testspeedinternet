@@ -8,6 +8,7 @@ import {
   Globe,
   HelpCircle,
   Mail,
+  Megaphone,
   Newspaper,
   Star,
   ShieldCheck,
@@ -58,6 +59,7 @@ export const MENUS: Menu[] = [
       { key: "about", href: "/about", icon: Building2 },
       { key: "editorial", href: "/editorial-policy", icon: FileCheck2 },
       { key: "contact", href: "/contact", icon: Mail },
+      { key: "advertise", href: "/advertise", icon: Megaphone },
     ],
   },
 ];

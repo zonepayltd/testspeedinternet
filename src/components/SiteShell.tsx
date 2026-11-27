@@ -32,10 +32,10 @@ export default function SiteShell({ children, locale }: { children: React.ReactN
         {/* Side ads — placed in the empty gutter near the top. They scroll away
             with the page (NOT sticky) and only show on wide screens that have
             real empty space, so they never cover the content. */}
-        <div className="absolute start-3 top-36 z-10 hidden w-[160px] xl:block">
+        <div className="absolute start-4 top-36 z-40 hidden w-[160px] 2xl:block">
           <AdSlot placement="sidebarLeft" vertical label={false} />
         </div>
-        <div className="absolute end-3 top-36 z-10 hidden w-[160px] xl:block">
+        <div className="absolute end-4 top-36 z-40 hidden w-[160px] 2xl:block">
           <AdSlot placement="sidebarRight" vertical label={false} />
         </div>
 

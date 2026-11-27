@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Building2, HelpCircle, LifeBuoy, Mail, MessageSquare } from "lucide-react";
+import { ArrowRight, BarChart3, Building2, HelpCircle, LifeBuoy, Mail, Megaphone, MessageSquare } from "lucide-react";
 import { COMPANY } from "@/lib/company";
 import { lp, pick } from "@/i18n/config";
 import { localeFromParams, pageMetadata } from "@/i18n/server";
 import { contactMessages } from "@/i18n/messages/contact";
+import { advertiseMessages } from "@/i18n/messages/advertise";
 import ContactForm from "@/components/ContactForm";
 import { fill } from "@/components/LegalPage";
 
@@ -21,6 +22,7 @@ const CHANNEL_ICONS = [Mail, LifeBuoy];
 export default async function ContactPage({ params }: Props) {
   const locale = await localeFromParams(params);
   const t = pick(contactMessages, locale);
+  const ad = pick(advertiseMessages, locale).contactCard;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -71,6 +73,26 @@ export default async function ContactPage({ params }: Props) {
           <ContactForm />
 
           <aside className="space-y-4">
+            {/* Advertise with us */}
+            <Link
+              href={lp(locale, "/advertise")}
+              className="group relative block overflow-hidden rounded-3xl bg-gradient-to-br from-brand-600 via-brand-700 to-indigo-800 p-6 text-white shadow-xl shadow-brand-900/20 ring-1 ring-inset ring-white/10 transition-transform hover:-translate-y-0.5"
+            >
+              <span aria-hidden="true" className="absolute -end-16 -top-16 h-48 w-48 rounded-full bg-cyan-400/30 blur-3xl" />
+              <span className="relative flex items-center gap-3">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white/15 ring-1 ring-inset ring-white/25">
+                  <Megaphone className="h-5 w-5" aria-hidden="true" />
+                </span>
+                <span className="text-lg font-extrabold tracking-tight">{ad.title}</span>
+              </span>
+              <span className="relative mt-3 block text-sm leading-relaxed text-blue-50">{ad.text}</span>
+              <span className="relative mt-5 inline-flex items-center gap-2 rounded-xl bg-white px-4 py-2.5 text-sm font-bold text-brand-700 shadow-md">
+                <BarChart3 className="h-4 w-4" aria-hidden="true" />
+                {ad.button}
+                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 rtl:rotate-180 rtl:group-hover:-translate-x-0.5" aria-hidden="true" />
+              </span>
+            </Link>
+
             {t.channels.map((c, i) => {
               const Icon = CHANNEL_ICONS[i] ?? Mail;
               return (

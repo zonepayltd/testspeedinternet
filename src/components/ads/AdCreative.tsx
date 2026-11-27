@@ -3,6 +3,7 @@
 import AdUnit from "./AdUnit";
 import CustomAdCard from "./CustomAdCard";
 import HtmlAd from "./HtmlAd";
+import PromoAd from "./PromoAd";
 import type { PublicAd } from "@/lib/adsModel";
 
 // Tag the advertiser's link so their analytics shows the traffic came from us.
@@ -18,7 +19,7 @@ export function withUtm(link: string): string {
   }
 }
 
-export type CreativeAd = Pick<PublicAd, "type" | "adsenseSlot" | "image" | "alt" | "title" | "description" | "buttonText" | "link" | "html" | "width" | "height">;
+export type CreativeAd = Pick<PublicAd, "type" | "adsenseSlot" | "image" | "alt" | "title" | "description" | "buttonText" | "link" | "html" | "width" | "height"> & { variant?: PublicAd["variant"] };
 
 /**
  * Renders one ad of any type. Used by the public AdSlot and by the admin live
@@ -58,6 +59,10 @@ export default function AdCreative({
         style={vertical ? { display: "block", width: 160, minHeight: 600 } : { display: "block", minHeight: 90 }}
       />
     );
+  }
+
+  if (ad.type === "promo") {
+    return <PromoAd variant={ad.variant} title={ad.title} description={ad.description} buttonText={ad.buttonText} link={ad.link} vertical={vertical} preview={preview} onClick={onClick} />;
   }
 
   if (ad.type === "html") {

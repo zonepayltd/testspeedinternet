@@ -21,6 +21,7 @@ const en = {
     about: { title: "About Us", desc: "Who runs TestSpeedInternet" },
     editorial: { title: "Editorial Policy", desc: "How we research and check our guides" },
     contact: { title: "Contact", desc: "Questions, feedback and partnerships" },
+    advertise: { title: "Advertise", desc: "Media kit, live audience stats and ad spots" },
   } satisfies Record<string, Item>,
   featured: {
     speedTitle: "Test your connection now",
@@ -67,6 +68,7 @@ const fr: NavMessages = {
     about: { title: "À propos", desc: "Qui gère TestSpeedInternet" },
     editorial: { title: "Politique éditoriale", desc: "Comment nous rédigeons et vérifions nos guides" },
     contact: { title: "Contact", desc: "Questions, avis et partenariats" },
+    advertise: { title: "Publicité", desc: "Kit média, audience en direct et emplacements" },
   },
   featured: {
     speedTitle: "Testez votre connexion",
@@ -111,6 +113,7 @@ const es: NavMessages = {
     about: { title: "Sobre nosotros", desc: "Quién está detrás de TestSpeedInternet" },
     editorial: { title: "Política editorial", desc: "Cómo investigamos y revisamos nuestras guías" },
     contact: { title: "Contacto", desc: "Preguntas, comentarios y colaboraciones" },
+    advertise: { title: "Publicidad", desc: "Kit de medios, audiencia en vivo y espacios" },
   },
   featured: {
     speedTitle: "Prueba tu conexión ahora",
@@ -155,6 +158,7 @@ const ar: NavMessages = {
     about: { title: "من نحن", desc: "من يدير TestSpeedInternet" },
     editorial: { title: "السياسة التحريرية", desc: "كيف نبحث ونراجع أدلتنا" },
     contact: { title: "اتصل بنا", desc: "الأسئلة والملاحظات والشراكات" },
+    advertise: { title: "أعلن معنا", desc: "ملف إعلامي وإحصاءات الجمهور ومساحات الإعلان" },
   },
   featured: {
     speedTitle: "اختبر اتصالك الآن",
@@ -199,6 +203,7 @@ const ru: NavMessages = {
     about: { title: "О нас", desc: "Кто стоит за TestSpeedInternet" },
     editorial: { title: "Редакционная политика", desc: "Как мы готовим и проверяем материалы" },
     contact: { title: "Контакты", desc: "Вопросы, отзывы и сотрудничество" },
+    advertise: { title: "Реклама", desc: "Медиакит, живая статистика и рекламные места" },
   },
   featured: {
     speedTitle: "Проверьте подключение",
