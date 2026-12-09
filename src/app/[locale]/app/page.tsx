@@ -37,7 +37,7 @@ const fill = (s: string) =>
 function DownloadButton({ label, className = "" }: { label: string; className?: string }) {
   return (
     <a
-      href={DOWNLOAD}
+      href={`${DOWNLOAD}?src=page`}
       className={`group inline-flex items-center justify-center gap-3 rounded-2xl bg-white px-6 py-3.5 text-base font-bold text-slate-900 shadow-xl shadow-brand-950/30 ring-1 ring-white/60 transition-all hover:-translate-y-0.5 hover:shadow-2xl ${className}`}
     >
       <svg viewBox="0 0 24 24" className="h-6 w-6 text-emerald-500" fill="currentColor" aria-hidden="true">

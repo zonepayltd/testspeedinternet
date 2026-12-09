@@ -391,6 +391,7 @@ export default function SpeedTest({ mode = "full" }: { mode?: Mode }) {
         finishedAt: Date.now(),
       });
       reportTest({ testId, status: "completed", ...r, durationMs: performance.now() - startedAt, server: coloRef.current });
+      window.dispatchEvent(new Event("tsi:test-complete")); // lets the Android app prompt show after the result
       setAnnounce(`${t.live.finished} ${summaryLines(r, t, locale).join(". ")}`);
     } catch (e) {
       if (runRef.current !== ctrl) return; // a newer run (or unmount) took over

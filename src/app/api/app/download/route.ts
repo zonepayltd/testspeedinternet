@@ -8,8 +8,12 @@ import { countryFrom, dayKey } from "@/lib/appApi";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-/** GET /api/app/download: counts the APK download, then redirects to the file. */
+const SOURCES = new Set(["popup", "banner", "page", "footer", "other"]);
+
+/** GET /api/app/download?src=popup|banner|page|footer: counts the APK download (and where it came from), then redirects to the file. */
 export async function GET(request: Request) {
+  const raw = (new URL(request.url).searchParams.get("src") || "").toLowerCase();
+  const src = SOURCES.has(raw) ? raw : "other";
   const ua = request.headers.get("user-agent") || "";
   if (adminConfigured && ua && !identifyBot(ua) && parseUA(ua).device !== "bot") {
     try {
@@ -17,8 +21,8 @@ export async function GET(request: Request) {
       const inc = FieldValue.increment(1);
       const db = adminDb();
       await Promise.all([
-        db.collection("appDaily").doc(dayKey()).set({ day: dayKey(), apkDownloads: inc, dlByCountry: { [cc]: inc } }, { merge: true }),
-        db.collection("appMeta").doc("stats").set({ apkDownloads: inc, lastDownload: FieldValue.serverTimestamp() }, { merge: true }),
+        db.collection("appDaily").doc(dayKey()).set({ day: dayKey(), apkDownloads: inc, dlByCountry: { [cc]: inc }, dlBySource: { [src]: inc } }, { merge: true }),
+        db.collection("appMeta").doc("stats").set({ apkDownloads: inc, dlBySource: { [src]: inc }, lastDownload: FieldValue.serverTimestamp() }, { merge: true }),
       ]);
     } catch {
       /* never block the download */

@@ -42,7 +42,9 @@ export default function AppDownloads() {
 
       <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
         {available.map(({ key, top, label, icon: Icon }) => {
-          const url = apps[key];
+          // Count footer APK downloads by source when the link goes through our download counter.
+          const raw = apps[key];
+          const url = raw && /\/api\/app\/download(?!.*[?&]src=)/.test(raw) ? `${raw}${raw.includes("?") ? "&" : "?"}src=footer` : raw;
           // Our own /app page opens in the same tab; direct APK links download.
           const isApk = key === "appApk" && !url?.startsWith("/");
           const internal = Boolean(url?.startsWith("/"));

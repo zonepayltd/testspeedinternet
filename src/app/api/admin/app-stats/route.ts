@@ -60,10 +60,12 @@ export async function GET(request: Request) {
     });
     const screens: Counts = {};
     const dlByCountry: Counts = {};
+    const dlBySource: Counts = {};
     for (const s of daySnaps) {
       if (!s.exists) continue;
       add(screens, counts(s.get("screens")));
       add(dlByCountry, counts(s.get("dlByCountry")));
+      add(dlBySource, counts(s.get("dlBySource")));
     }
 
     // Breakdowns from the most recently active devices (up to 1000).
@@ -114,6 +116,8 @@ export async function GET(request: Request) {
       series,
       screens,
       dlByCountry,
+      dlBySource,
+      dlBySourceTotal: counts(meta.get("dlBySource")),
       byCountry,
       byVersion,
       byAndroid,

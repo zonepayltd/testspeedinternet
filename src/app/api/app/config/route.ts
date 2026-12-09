@@ -10,7 +10,37 @@ export const dynamic = "force-dynamic";
 
 const APP_TYPES = new Set(["image", "card", "text", "promo"]);
 
-function toAppAd(a: Ad, locale: Locale) {
+type AppAd = ReturnType<typeof toAppAd>;
+type Slot = "appHome" | "appResults";
+
+// Website placements used as fallback when an app slot has no ad of its own (in priority order).
+const FALLBACK: Record<Slot, string[]> = {
+  appHome: ["top", "inContent", "footer"],
+  appResults: ["afterResults", "inArticle", "inContent"],
+};
+
+/** Built-in "advertise here" promo, so app banners are never empty. */
+function houseAd(slot: Slot, locale: Locale): AppAd {
+  const all = pick(promoAdMessages, locale);
+  const product = slot === "appResults";
+  const m = product ? all.product : all;
+  return {
+    id: slot === "appHome" ? "house-home" : "house-results",
+    type: "promo",
+    placement: slot,
+    image: "",
+    alt: "",
+    title: `${m.titleLead} ${m.titleHighlight}`,
+    description: m.text,
+    buttonText: m.cta,
+    link: absUrl(lp(locale, "/advertise")),
+    variant: product ? "product" : "brand",
+    order: 9999,
+    fallback: true,
+  };
+}
+
+function toAppAd(a: Ad, locale: Locale, slot?: Slot) {
   let { title, description, buttonText, link } = a;
   if (a.type === "promo") {
     const all = pick(promoAdMessages, locale);
@@ -23,7 +53,7 @@ function toAppAd(a: Ad, locale: Locale) {
   return {
     id: a.id,
     type: a.type,
-    placement: a.placement,
+    placement: (slot ?? a.placement) as string,
     image: absUrl(a.image),
     alt: a.alt,
     title,
@@ -32,6 +62,7 @@ function toAppAd(a: Ad, locale: Locale) {
     link: absUrl(link),
     variant: a.type === "promo" ? a.variant : "",
     order: a.order,
+    fallback: Boolean(slot),
   };
 }
 
@@ -50,20 +81,31 @@ export async function GET(request: Request) {
     apkUrl: `${SITE}/api/app/download`,
     notes: APP_RELEASE.notes,
   };
-  let ads: ReturnType<typeof toAppAd>[] = [];
+  let ads: AppAd[] = [];
   if (adminConfigured) {
     try {
       const now = Date.now();
       const snap = await adminDb().collection("ads").where("enabled", "==", true).get();
-      ads = snap.docs
+      const live = snap.docs
         .map((d) => mapAd(d.id, d.data()))
-        .filter((a) => isAppPlacement(a.placement) && APP_TYPES.has(a.type) && inSchedule(a, now) && usable(a))
+        .filter((a) => APP_TYPES.has(a.type) && inSchedule(a, now) && usable(a))
         .filter((a) => !a.locales.length || a.locales.includes(locale))
-        .sort((a, b) => a.order - b.order || b.updatedAt - a.updatedAt)
-        .map((a) => toAppAd(a, locale));
+        .sort((a, b) => a.order - b.order || b.updatedAt - a.updatedAt);
+      ads = live.filter((a) => isAppPlacement(a.placement)).map((a) => toAppAd(a, locale));
+      for (const slot of ["appHome", "appResults"] as Slot[]) {
+        if (ads.some((a) => a.placement === slot)) continue;
+        // Website banners (desktop-only ads stay on the website).
+        const web = FALLBACK[slot]
+          .flatMap((pl) => live.filter((a) => a.placement === pl && a.device !== "desktop"))
+          .filter((a, i, arr) => arr.findIndex((b) => b.id === a.id) === i);
+        ads.push(...web.map((a) => toAppAd(a, locale, slot)));
+      }
     } catch {
       ads = [];
     }
+  }
+  for (const slot of ["appHome", "appResults"] as Slot[]) {
+    if (!ads.some((a) => a.placement === slot)) ads.push(houseAd(slot, locale));
   }
   return Response.json({ ok: true, site: SITE, latest, ads }, { headers: { "Cache-Control": "public, max-age=60" } });
 }

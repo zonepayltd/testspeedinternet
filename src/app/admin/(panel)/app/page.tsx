@@ -16,6 +16,8 @@ type Data = {
   series: { day: string; opens: number; newDevices: number; activeDevices: number; apkDownloads: number; tests: number }[];
   screens: Counts;
   dlByCountry: Counts;
+  dlBySource?: Counts;
+  dlBySourceTotal?: Counts;
   byCountry: Counts;
   byVersion: Counts;
   byAndroid: Counts;
@@ -26,6 +28,7 @@ type Range = "7" | "30" | "90";
 
 const top = (c: Counts = {}, n = 8) => Object.entries(c).sort((a, b) => b[1] - a[1]).slice(0, n);
 const SCREEN: Record<string, string> = { home: "Speed test", results: "Results", history: "History", ip: "IP tools", learn: "Articles", article: "Article reader", settings: "Settings" };
+const SOURCE: Record<string, string> = { popup: "Full-screen install prompt", banner: "Bottom banner", page: "App page (/app)", footer: "Footer link", other: "Other / direct" };
 const SERIES = [
   { key: "opens", name: "App opens", color: "#3b82f6" },
   { key: "newDevices", name: "New installs", color: "#10b981" },
@@ -130,6 +133,9 @@ export default function AppAnalyticsPage() {
         </Card>
         <Card title="APK downloads by country" description={`Last ${range} days`} icon={Download}>
           <BarList items={top(data?.dlByCountry).map(([c, n]) => ({ key: c, label: flagLabel(c), value: n }))} />
+        </Card>
+        <Card title="APK downloads by source" description={`Last ${range} days, ${fmtNum(Object.values(data?.dlBySourceTotal || {}).reduce((a, n) => a + n, 0))} tracked all time`} icon={Download}>
+          <BarList items={top(data?.dlBySource).map(([c, n]) => ({ key: c, label: SOURCE[c] || c, value: n }))} />
         </Card>
       </div>
 

@@ -23,6 +23,8 @@ export async function POST(request: Request) {
   if (!/^[A-Za-z0-9_-]{1,64}$/.test(adId) || (type !== "impression" && type !== "click")) {
     return Response.json({ ok: true });
   }
+  // Built-in app house ads ("house-home", "house-results") have no ad document.
+  if (adId.startsWith("house-")) return Response.json({ ok: true });
 
   try {
     const db = adminDb();

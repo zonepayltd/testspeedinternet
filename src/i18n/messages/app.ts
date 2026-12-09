@@ -53,6 +53,22 @@ const en = {
   },
   cta: { title: "Ready to test on the go?", text: "Get the free app and check your speed anywhere in seconds." },
   banner: { title: "TestSpeedInternet for Android", text: "Faster tests, history and more. Free.", get: "Get", close: "Close" },
+  prompt: {
+    eyebrow: "Free Android app",
+    title: "Test your speed directly on your phone",
+    text: "Get the TestSpeedInternet app: quicker to open, more accurate, and your results stay with you.",
+    reasons: [
+      "More accurate: tests run natively on your device, without browser overhead",
+      "Every result saved in your history",
+      "Check your IP and network anywhere",
+      "Free, about 19 MB, no account needed",
+    ],
+    install: "Install the free app",
+    downloading: "Downloading… Open the downloaded file to install the app.",
+    continue: "Continue in browser",
+    how: "How to install",
+    close: "Close",
+  },
 };
 export type AppPageMessages = typeof en;
 
@@ -108,6 +124,22 @@ const fr: AppPageMessages = {
   },
   cta: { title: "Prêt à tester partout ?", text: "Installez l'application gratuite et vérifiez votre débit en quelques secondes." },
   banner: { title: "TestSpeedInternet pour Android", text: "Tests plus rapides, historique et plus. Gratuit.", get: "Obtenir", close: "Fermer" },
+  prompt: {
+    eyebrow: "Application Android gratuite",
+    title: "Testez votre débit directement sur votre téléphone",
+    text: "Installez l\u2019application TestSpeedInternet : plus rapide à ouvrir, plus précise, et vos résultats restent avec vous.",
+    reasons: [
+      "Plus précis : les tests tournent nativement sur votre appareil, sans la surcharge du navigateur",
+      "Chaque résultat enregistré dans votre historique",
+      "Vérifiez votre IP et votre réseau partout",
+      "Gratuite, environ 19 Mo, sans compte",
+    ],
+    install: "Installer l\u2019application gratuite",
+    downloading: "Téléchargement… Ouvrez le fichier téléchargé pour installer l\u2019application.",
+    continue: "Continuer dans le navigateur",
+    how: "Comment installer",
+    close: "Fermer",
+  },
 };
 
 const es: AppPageMessages = {
@@ -162,6 +194,22 @@ const es: AppPageMessages = {
   },
   cta: { title: "¿Listo para medir en cualquier lugar?", text: "Consigue la app gratis y comprueba tu velocidad en segundos." },
   banner: { title: "TestSpeedInternet para Android", text: "Tests más rápidos, historial y más. Gratis.", get: "Obtener", close: "Cerrar" },
+  prompt: {
+    eyebrow: "App gratis para Android",
+    title: "Mide tu velocidad directamente en tu teléfono",
+    text: "Instala la app TestSpeedInternet: abre más rápido, mide con más precisión y tus resultados se quedan contigo.",
+    reasons: [
+      "Más precisa: las pruebas se ejecutan de forma nativa en tu dispositivo, sin la carga del navegador",
+      "Cada resultado guardado en tu historial",
+      "Consulta tu IP y tu red en cualquier lugar",
+      "Gratis, unos 19 MB, sin cuenta",
+    ],
+    install: "Instalar la app gratis",
+    downloading: "Descargando… Abre el archivo descargado para instalar la app.",
+    continue: "Seguir en el navegador",
+    how: "Cómo instalar",
+    close: "Cerrar",
+  },
 };
 
 const ar: AppPageMessages = {
@@ -216,6 +264,22 @@ const ar: AppPageMessages = {
   },
   cta: { title: "مستعد للاختبار أينما كنت؟", text: "احصل على التطبيق المجاني وتحقق من سرعتك في ثوانٍ." },
   banner: { title: "TestSpeedInternet لأندرويد", text: "اختبارات أسرع وسجل والمزيد. مجانًا.", get: "تثبيت", close: "إغلاق" },
+  prompt: {
+    eyebrow: "تطبيق أندرويد مجاني",
+    title: "اختبر سرعتك مباشرة على هاتفك",
+    text: "ثبّت تطبيق TestSpeedInternet: يفتح أسرع، ويقيس بدقة أكبر، وتبقى نتائجك محفوظة معك.",
+    reasons: [
+      "أدق: تعمل الاختبارات مباشرة على جهازك دون عبء المتصفح",
+      "كل نتيجة محفوظة في سجلك",
+      "اعرف عنوان IP وشبكتك في أي مكان",
+      "مجاني، حوالي 19 ميجابايت، بدون حساب",
+    ],
+    install: "ثبّت التطبيق المجاني",
+    downloading: "جارٍ التنزيل… افتح الملف الذي تم تنزيله لتثبيت التطبيق.",
+    continue: "المتابعة في المتصفح",
+    how: "طريقة التثبيت",
+    close: "إغلاق",
+  },
 };
 
 const ru: AppPageMessages = {
@@ -270,6 +334,22 @@ const ru: AppPageMessages = {
   },
   cta: { title: "Готовы проверять скорость где угодно?", text: "Установите бесплатное приложение и узнайте скорость за секунды." },
   banner: { title: "TestSpeedInternet для Android", text: "Быстрые тесты, история и многое другое. Бесплатно.", get: "Скачать", close: "Закрыть" },
+  prompt: {
+    eyebrow: "Бесплатное приложение для Android",
+    title: "Проверяйте скорость прямо на телефоне",
+    text: "Установите приложение TestSpeedInternet: открывается быстрее, измеряет точнее, а результаты всегда под рукой.",
+    reasons: [
+      "Точнее: тест работает прямо на устройстве, без нагрузки браузера",
+      "Все результаты сохраняются в истории",
+      "Узнавайте свой IP и данные сети где угодно",
+      "Бесплатно, около 19 МБ, без регистрации",
+    ],
+    install: "Установить бесплатное приложение",
+    downloading: "Загрузка… Откройте скачанный файл, чтобы установить приложение.",
+    continue: "Продолжить в браузере",
+    how: "Как установить",
+    close: "Закрыть",
+  },
 };
 
 export const appPageMessages: Record<Locale, AppPageMessages> = { en, fr, es, ar, ru };
