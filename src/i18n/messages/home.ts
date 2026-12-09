@@ -3,9 +3,9 @@ import type { Locale } from "../config";
 // Homepage copy (hero, explainers, features, speed-needs table, FAQ, CTA).
 const en = {
   meta: {
-    title: "Internet Speed Test: Free Download, Upload & Ping Test",
+    title: "Internet Speed Test: Check Your WiFi & Broadband Speed Free",
     description:
-      "Run a free internet speed test now. Measure your download speed, upload speed, ping and jitter in seconds on any device. No app or signup required.",
+      "Free internet speed test: check your download and upload speed, ping and jitter in about 20 seconds. Accurate WiFi and broadband speed check on any device, no app needed.",
     keywords: [
       "internet speed test",
       "speed test",
@@ -200,9 +200,9 @@ export type HomeMessages = typeof en;
 
 const fr: HomeMessages = {
   meta: {
-    title: "Test de débit internet gratuit : download, upload et ping",
+    title: "Test de vitesse internet gratuit : test de débit et ping",
     description:
-      "Faites un test de débit internet gratuit : mesurez vos débits descendant et montant, le ping et la gigue en quelques secondes. Sans application ni inscription.",
+      "Test de vitesse internet gratuit : mesurez votre débit descendant et montant, le ping et la gigue en 20 secondes. Test de débit fiable en Wi-Fi ou fibre, sans application.",
     keywords: [
       "test de débit",
       "test de vitesse internet",
@@ -395,9 +395,9 @@ const fr: HomeMessages = {
 
 const es: HomeMessages = {
   meta: {
-    title: "Test de velocidad internet gratis: descarga, subida y ping",
+    title: "Prueba de velocidad de internet gratis: descarga, subida y ping",
     description:
-      "Haz un test de velocidad de internet gratis: mide tu velocidad de descarga y subida, el ping y el jitter en segundos desde cualquier dispositivo. Sin registro.",
+      "Prueba de velocidad de internet gratis: mide tu velocidad de descarga y subida, el ping y el jitter en 20 segundos. Test de velocidad WiFi preciso, sin apps ni registro.",
     keywords: [
       "test de velocidad",
       "test de velocidad de internet",
@@ -590,9 +590,9 @@ const es: HomeMessages = {
 
 const ar: HomeMessages = {
   meta: {
-    title: "اختبار سرعة الإنترنت مجانًا: التحميل والرفع والبينغ",
+    title: "اختبار سرعة النت مجانًا | قياس سرعة الإنترنت بدقة",
     description:
-      "أجرِ اختبار سرعة الإنترنت مجانًا الآن، وقِس سرعة التحميل والرفع والبينغ والتذبذب خلال ثوانٍ على أي جهاز دون تطبيق أو تسجيل. قياس سرعة النت بدقة وبسهولة.",
+      "اختبار سرعة النت مجانًا الآن: قِس سرعة التحميل والرفع والبينغ خلال 20 ثانية على أي جهاز. قياس سرعة الإنترنت والواي فاي بدقة، دون تطبيق أو تسجيل.",
     keywords: [
       "اختبار سرعة الإنترنت",
       "قياس سرعة النت",
@@ -785,9 +785,9 @@ const ar: HomeMessages = {
 
 const ru: HomeMessages = {
   meta: {
-    title: "Тест скорости интернета бесплатно: загрузка, отдача и пинг",
+    title: "Проверка скорости интернета онлайн бесплатно | Спидтест",
     description:
-      "Проверьте скорость интернета бесплатно: спидтест измерит загрузку, отдачу, пинг и джиттер за секунды на любом устройстве. Без приложений и регистрации.",
+      "Проверка скорости интернета онлайн бесплатно: спидтест измерит загрузку, отдачу, пинг и джиттер за 20 секунд на любом устройстве. Точный тест скорости без приложений.",
     keywords: [
       "тест скорости интернета",
       "проверить скорость интернета",

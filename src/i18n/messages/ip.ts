@@ -3,9 +3,9 @@ import type { Locale } from "../config";
 // "What Is My IP" page + the <IpDetails /> widget.
 const en = {
   meta: {
-    title: "What Is My IP Address? Public IP, Location & ISP",
+    title: "What's My IP Address? See Your Public IP, ISP & Location",
     description:
-      "Instantly see what your IP address is: your public IPv4 or IPv6, approximate location on a map, internet provider (ISP), ASN and time zone. Free and private.",
+      "What is my IP address? See your public IPv4 and IPv6 address instantly, plus your internet provider (ISP), location on a map and IP risk check. Free, fast and private.",
     keywords: [
       "what is my ip",
       "my ip address",

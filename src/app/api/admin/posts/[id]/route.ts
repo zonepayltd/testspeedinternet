@@ -1,4 +1,5 @@
 import { adminDb, adminConfigured } from "@/lib/firebaseAdmin";
+import { pingIndexNow } from "@/lib/indexnow";
 import { FieldValue, Timestamp } from "firebase-admin/firestore";
 import { requireAdmin, unauthorized } from "@/lib/requireAdmin";
 import { postFields, uniqueSlug } from "@/components/admin/blog/postFields";
@@ -74,7 +75,10 @@ async function save(request: Request, ctx: Ctx, partial: boolean) {
     let slug: string | undefined;
     if (!partial || "slug" in b) slug = await uniqueSlug(String(b.slug || fields.title || existing.data()?.title || "post"), id);
     await ref.set({ ...fields, ...(slug ? { slug } : {}), updatedAt: FieldValue.serverTimestamp() }, { merge: true });
-    return Response.json({ ok: true, id, slug: slug ?? existing.data()?.slug ?? "" });
+    const finalSlug = slug ?? existing.data()?.slug ?? "";
+    // Tell Bing & co. right away when a published post is saved.
+    if ((fields.status ?? existing.data()?.status) === "published" && finalSlug) await pingIndexNow([`/blog/${finalSlug}`, "/blog"]);
+    return Response.json({ ok: true, id, slug: finalSlug });
   } catch (err) {
     return Response.json({ ok: false, error: String(err) }, { status: 500 });
   }

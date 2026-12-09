@@ -3,7 +3,7 @@
 //   node scripts/indexnow.mjs                 -> submits every URL in the live sitemap
 //   node scripts/indexnow.mjs /blog/some-slug  -> submits only the given paths
 const SITE = "https://www.testspeedinternet.com";
-const KEY = "a4f0efae24bd5a6e24f8ff8839cff4a3"; // must match public/<KEY>.txt
+const KEY = "cb1c294ae7904f39a35b6935c84985d5"; // must match public/<KEY>.txt (key generated in Bing Webmaster Tools)
 
 const args = process.argv.slice(2);
 let urls;

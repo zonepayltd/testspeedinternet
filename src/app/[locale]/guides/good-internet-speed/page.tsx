@@ -39,17 +39,19 @@ import SpeedCalculator from "@/components/guide/SpeedCalculator";
 import YourSpeed from "@/components/guide/YourSpeed";
 import DownloadTimes from "@/components/guide/DownloadTimes";
 import GuideToc from "@/components/guide/GuideToc";
+import QuickAnswers from "@/components/guide/QuickAnswers";
 import { LOCALE_META, lp, pick } from "@/i18n/config";
 import { localeFromParams, pageMetadata } from "@/i18n/server";
 import { guideMessages } from "@/i18n/messages/guide";
 import { guideExtraMessages } from "@/i18n/messages/guideExtra";
+import { guideQuickMessages } from "@/i18n/messages/guideQuick";
 import { navMessages } from "@/i18n/messages/nav";
 import { getPublishedPosts, type Post } from "@/lib/posts";
 import { COMPANY } from "@/lib/company";
 
 const PATH = "/guides/good-internet-speed";
 // When this guide was last reviewed (shown on the page and in the Article schema).
-const UPDATED = "2026-11-27";
+const UPDATED = "2026-12-09";
 const PUBLISHED = "2026-11-06";
 // Related blog posts: articles about speed, WiFi, ping, streaming or gaming.
 const RELATED_RE = /speed|mbps|wifi|wi-fi|ping|latency|stream|gaming|slow|router|fiber|upload|download/i;
@@ -122,6 +124,7 @@ export default async function GoodSpeedPage({ params }: Props) {
   const locale = await localeFromParams(params);
   const t = pick(guideMessages, locale);
   const x = pick(guideExtraMessages, locale);
+  const qa = pick(guideQuickMessages, locale);
   const nav = pick(navMessages, locale);
   const inLanguage = LOCALE_META[locale].htmlLang;
   const url = `${COMPANY.siteUrl}${lp(locale, PATH)}`;
@@ -138,6 +141,7 @@ export default async function GoodSpeedPage({ params }: Props) {
     ["calculator", x.toc.calculator],
     ["uses", x.toc.uses],
     ["speed-table", x.toc.table],
+    ["is-my-speed-good", qa.toc],
     ["factors", x.toc.factors],
     ["download-time", x.toc.downloadTime],
     ["units", x.toc.units],
@@ -167,7 +171,16 @@ export default async function GoodSpeedPage({ params }: Props) {
 
   return (
     <>
-      <JsonLd data={faqJsonLd(t.faqs, inLanguage)} />
+      <JsonLd
+        data={faqJsonLd(
+          [
+            ...t.faqs,
+            ...qa.speeds.map((s) => ({ q: qa.question.replace("{n}", new Intl.NumberFormat(inLanguage).format(s.mbps)), a: s.a })),
+            ...qa.more,
+          ],
+          inLanguage,
+        )}
+      />
       <JsonLd data={articleJsonLd} />
       <JsonLd
         data={{
@@ -342,7 +355,17 @@ export default async function GoodSpeedPage({ params }: Props) {
         </div>
       </section>
 
-      <AdSlot placement="inContent" nth={1} fallback={AD_FALLBACK} className="container max-w-4xl pt-14" />
+      {/* ───── Is my speed good? (quick answers) ───── */}
+      <section id="is-my-speed-good" className="scroll-mt-32 py-16 md:py-24">
+        <div className="container max-w-5xl">
+          <SectionTitle eyebrow={qa.eyebrow} icon={Gauge} title={qa.title} intro={qa.intro} />
+          <div className="mt-12">
+            <QuickAnswers t={qa} tierLabels={tierLabels} testHref={testHref} />
+          </div>
+        </div>
+      </section>
+
+      <AdSlot placement="inContent" nth={1} fallback={AD_FALLBACK} className="container max-w-4xl" />
 
       {/* ───── What decides it ───── */}
       <section id="factors" className="scroll-mt-32 py-16 md:py-24">

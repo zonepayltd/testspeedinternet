@@ -32,9 +32,9 @@ export const dynamic = "force-dynamic";
 
 const SITE_META: Record<Locale, { title: string; description: string }> = {
   en: {
-    title: "Internet Speed Test: Free Download, Upload & Ping Test",
+    title: "Internet Speed Test: Check Your WiFi & Broadband Speed Free",
     description:
-      "Run a free internet speed test in seconds. Check your download speed, upload speed, ping and latency on any device. Accurate, no-app-needed broadband speed test.",
+      "Free internet speed test: check your download and upload speed, ping and jitter in about 20 seconds. Accurate WiFi and broadband speed check on any device, no app needed.",
   },
   fr: {
     title: "Test de vitesse Internet gratuit : débit, upload et ping",
@@ -52,9 +52,9 @@ const SITE_META: Record<Locale, { title: string; description: string }> = {
       "اختبر سرعة الإنترنت مجانًا خلال ثوانٍ: سرعة التنزيل وسرعة الرفع وزمن الاستجابة على أي جهاز، بدقة ودون الحاجة إلى تطبيق.",
   },
   ru: {
-    title: "Тест скорости интернета бесплатно: загрузка, отдача и пинг",
+    title: "Проверка скорости интернета онлайн бесплатно | Спидтест",
     description:
-      "Бесплатно проверьте скорость интернета за несколько секунд: загрузка, отдача, пинг и задержка на любом устройстве. Точный тест без установки приложений.",
+      "Проверка скорости интернета онлайн бесплатно: спидтест измерит загрузку, отдачу, пинг и джиттер за 20 секунд на любом устройстве. Точный тест скорости без приложений.",
   },
 };
 

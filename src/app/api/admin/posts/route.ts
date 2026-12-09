@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import { pingIndexNow } from "@/lib/indexnow";
 import path from "node:path";
 import { adminDb, adminConfigured } from "@/lib/firebaseAdmin";
 import { FieldValue, Timestamp } from "firebase-admin/firestore";
@@ -106,6 +107,7 @@ export async function POST(request: Request) {
     if (!fields.title) return Response.json({ ok: false, error: "Title is required" }, { status: 400 });
     const slug = await uniqueSlug(String(b.slug || fields.title));
     const ref = await col.add({ ...fields, slug, createdAt: now, updatedAt: now });
+    if (fields.status === "published") await pingIndexNow([`/blog/${slug}`, "/blog"]);
     return Response.json({ ok: true, id: ref.id, slug });
   } catch (err) {
     return Response.json({ ok: false, error: String(err) }, { status: 500 });
@@ -128,6 +130,10 @@ export async function PATCH(request: Request) {
       const batch = db.batch();
       for (const id of list.slice(i, i + CHUNK)) batch.update(db.collection("posts").doc(id), { status: b.status, updatedAt: FieldValue.serverTimestamp() });
       await batch.commit();
+    }
+    if (b.status === "published") {
+      const snaps = await db.getAll(...list.map((id) => db.collection("posts").doc(id)));
+      await pingIndexNow([...snaps.map((d) => `/blog/${d.get("slug")}`).filter((p) => !p.endsWith("/undefined")), "/blog"]);
     }
     return Response.json({ ok: true, updated: list.length });
   } catch (err) {

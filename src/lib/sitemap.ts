@@ -38,7 +38,7 @@ export const STATIC_PAGES: { path: string; priority: number; freq: Freq }[] = [
 ];
 
 // When the static pages last changed meaningfully (update when you redesign/rewrite them).
-const PAGES_UPDATED = "2026-11-06";
+const PAGES_UPDATED = "2026-12-09";
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
 const url = (l: Locale, path: string) => `${SITE}${lp(l, path)}`;
