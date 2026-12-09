@@ -39,6 +39,7 @@ export default function ConsentBanner() {
       }
     }
     setShow(false);
+    window.dispatchEvent(new Event("tsi:consent"));
   };
 
   if (!show) return null;

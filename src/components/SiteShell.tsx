@@ -6,6 +6,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Tracker from "@/components/Tracker";
 import ConsentBanner from "@/components/ConsentBanner";
+import AndroidAppBanner from "@/components/AndroidAppBanner";
 import { AdsProvider } from "@/components/ads/AdsContext";
 import AdSlot from "@/components/ads/AdSlot";
 import { LocaleProvider } from "@/i18n/client";
@@ -57,6 +58,7 @@ export default function SiteShell({ children, locale }: { children: React.ReactN
 
       <Footer />
       <ConsentBanner />
+      <AndroidAppBanner />
       <InterstitialAd />
     </AdsProvider>
     </LocaleProvider>

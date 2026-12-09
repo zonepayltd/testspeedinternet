@@ -24,6 +24,7 @@ export const STATIC_PAGES: { path: string; priority: number; freq: Freq }[] = [
   { path: "/guides/good-internet-speed", priority: 0.8, freq: "monthly" },
   { path: "/blog", priority: 0.8, freq: "daily" },
   { path: "/providers", priority: 0.7, freq: "daily" },
+  { path: "/app", priority: 0.7, freq: "monthly" },
   { path: "/how-it-works", priority: 0.6, freq: "monthly" },
   { path: "/faq", priority: 0.6, freq: "monthly" },
   { path: "/about", priority: 0.5, freq: "yearly" },

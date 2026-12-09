@@ -28,6 +28,15 @@ const nextConfig = {
         ],
       },
       {
+        // Android app download: right MIME type so phones offer to install it.
+        source: "/app/:file*.apk",
+        headers: [
+          { key: "Content-Type", value: "application/vnd.android.package-archive" },
+          { key: "Content-Disposition", value: 'attachment; filename="TestSpeedInternet.apk"' },
+          { key: "Cache-Control", value: "public, max-age=300, must-revalidate" },
+        ],
+      },
+      {
         source: "/blog/:file*.svg",
         headers: [{ key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=86400" }],
       },

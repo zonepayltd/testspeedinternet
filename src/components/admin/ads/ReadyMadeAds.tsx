@@ -19,6 +19,7 @@ const SPOTS: { key: string; label: string; icon: typeof RectangleHorizontal; pla
   { key: "afterResults", label: "After speed-test results", icon: RectangleHorizontal, placements: ["afterResults"] },
   { key: "rails", label: "Left + right side rails", icon: LayoutPanelLeft, placements: ["sidebarLeft", "sidebarRight"] },
   { key: "interstitial", label: "Full-screen interstitial", icon: Maximize2, placements: ["interstitial"] },
+  { key: "app", label: "Android app (home + results)", icon: RectangleHorizontal, placements: ["appHome", "appResults"] },
 ];
 
 const PLACEMENT_NAME: Record<string, string> = {
@@ -27,6 +28,8 @@ const PLACEMENT_NAME: Record<string, string> = {
   sidebarLeft: "Left rail",
   sidebarRight: "Right rail",
   interstitial: "Interstitial",
+  appHome: "App home",
+  appResults: "App results",
 };
 
 const KEY = "tsi-admin-readymade-open";

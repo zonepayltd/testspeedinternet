@@ -59,7 +59,7 @@ export default function AdPreview({ ad, placement }: { ad: CreativeAd; placement
   const [theme, setTheme] = useState<"light" | "dark">("light");
   const mobile = device === "mobile";
   const rail = placement === "sidebarLeft" || placement === "sidebarRight";
-  const interstitial = placement === "interstitial";
+  const interstitial = placement === "interstitial" || placement === "appInterstitial";
   const slot = (
     <div className={rail ? "" : "mx-auto w-full max-w-3xl"}>
       {(ad.type === "adsense" || ad.type === "html") && !rail && (
@@ -113,7 +113,7 @@ export default function AdPreview({ ad, placement }: { ad: CreativeAd; placement
       <div className="space-y-6 px-5 py-6">
         {placement === "top" && slot}
         {content}
-        {placement === "afterResults" ? (
+        {placement === "afterResults" || placement === "appResults" ? (
           <>
             <MockSpeedTest />
             {slot}
@@ -121,7 +121,7 @@ export default function AdPreview({ ad, placement }: { ad: CreativeAd; placement
         ) : (
           <MockSpeedTest />
         )}
-        {(placement === "inContent" || placement === "inArticle") && slot}
+        {(placement === "inContent" || placement === "inArticle" || placement === "appHome") && slot}
         <MockText lines={4} />
         {placement === "footer" && slot}
       </div>

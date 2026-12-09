@@ -81,6 +81,9 @@ export default function InterstitialAd() {
     const top = candidates.filter((a) => (a.order ?? 0) === min);
     const pickAd = top[Math.floor(Math.random() * top.length)];
     const timer = setTimeout(() => {
+      // The Android "get the app" banner is up: don't stack a full-screen ad on top.
+      if (document.documentElement.dataset.appBanner === "1") return;
+      document.documentElement.dataset.interstitial = "1";
       safe(() => localStorage.setItem(LAST_KEY, String(Date.now())), undefined);
       setAd(pickAd);
       sendEvent(pickAd.id, "impression");
@@ -89,6 +92,10 @@ export default function InterstitialAd() {
   }, [views, candidates, rawPath]);
 
   const close = useCallback(() => setAd(null), []);
+  // Release the "interstitial shown" flag once it's closed.
+  useEffect(() => {
+    if (!ad) delete document.documentElement.dataset.interstitial;
+  }, [ad]);
 
   // Escape to close, lock page scroll, focus the close button.
   useEffect(() => {

@@ -12,6 +12,7 @@ import {
   Newspaper,
   Star,
   ShieldCheck,
+  Smartphone,
   Upload,
   Wifi,
   Workflow,
@@ -35,6 +36,7 @@ export const MENUS: Menu[] = [
       { key: "ping", href: "/tools/ping-test", icon: Activity },
       { key: "wifi", href: "/tools/wifi-speed-test", icon: Wifi },
       { key: "providers", href: "/providers", icon: Star },
+      { key: "androidApp", href: "/app", icon: Smartphone },
     ],
   },
   {

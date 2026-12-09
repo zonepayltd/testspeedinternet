@@ -9,6 +9,7 @@ import {
   MessageSquareText,
   Radio,
   Settings,
+  Smartphone,
   UserRound,
   Users,
   type LucideIcon,
@@ -25,6 +26,7 @@ export const NAV_GROUPS: NavGroup[] = [
       { href: "/admin", label: "Overview", icon: LayoutDashboard, keywords: "dashboard home kpi" },
       { href: "/admin/online", label: "Online now", icon: Radio, badge: "online", keywords: "live presence realtime" },
       { href: "/admin/analytics", label: "Analytics", icon: BarChart3, keywords: "traffic sources search engines google bing" },
+      { href: "/admin/app", label: "App analytics", icon: Smartphone, keywords: "android app installs apk downloads devices mobile" },
     ],
   },
   {

@@ -1,5 +1,5 @@
 import { adminDb, adminConfigured } from "@/lib/firebaseAdmin";
-import { mapAd, toPublicAd, inSchedule, adIsRenderable } from "@/lib/adsModel";
+import { mapAd, toPublicAd, inSchedule, adIsRenderable, isAppPlacement } from "@/lib/adsModel";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -16,7 +16,7 @@ export async function GET() {
     const snap = await adminDb().collection("ads").where("enabled", "==", true).get();
     const ads = snap.docs
       .map((d) => mapAd(d.id, d.data()))
-      .filter((a) => inSchedule(a, now) && adIsRenderable(a))
+      .filter((a) => !isAppPlacement(a.placement) && inSchedule(a, now) && adIsRenderable(a))
       .sort((a, b) => a.order - b.order || b.updatedAt - a.updatedAt)
       .map(toPublicAd);
     return Response.json({ ads }, { headers: { "Cache-Control": "public, max-age=60" } });

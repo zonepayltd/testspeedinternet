@@ -6,7 +6,11 @@ import { LOCALES, type Locale } from "@/i18n/config";
 
 /** "custom" is the legacy stored type (image/text/card chosen by customFormat); mapAd converts it. */
 export type AdType = "adsense" | "image" | "card" | "text" | "html" | "promo";
-export type Placement = "top" | "inContent" | "afterResults" | "inArticle" | "sidebarLeft" | "sidebarRight" | "footer" | "interstitial";
+export type Placement = "top" | "inContent" | "afterResults" | "inArticle" | "sidebarLeft" | "sidebarRight" | "footer" | "interstitial" | "appHome" | "appResults" | "appInterstitial";
+
+/** Placements shown only inside the Android app (never on the website). */
+export const APP_PLACEMENTS: Placement[] = ["appHome", "appResults", "appInterstitial"];
+export const isAppPlacement = (p: string) => (APP_PLACEMENTS as string[]).includes(p);
 export type Scope = "all" | "home" | "blog" | "tools" | "ip" | "path";
 export type Device = "all" | "desktop" | "mobile";
 export type AdStatus = "active" | "scheduled" | "expired" | "disabled";
@@ -102,6 +106,9 @@ export const PLACEMENTS: { value: Placement; label: string; hint: string }[] = [
   { value: "sidebarRight", label: "Right side rail", hint: "160–300px wide rail (grows with the screen), big screens ≥1536px, stays in view while scrolling" },
   { value: "footer", label: "Footer banner", hint: "Above the footer on every page" },
   { value: "interstitial", label: "Interstitial (full screen)", hint: "Full-screen ad from the 2nd page view, max once a day per visitor, easy to close" },
+  { value: "appHome", label: "App: home banner", hint: "Android app only: banner on the app's home screen, under the speed test. Use Image, Card, Text or Ready-made ads (AdSense and HTML don't run in the app)" },
+  { value: "appResults", label: "App: after test result", hint: "Android app only: shown under the result after each speed test. Image, Card, Text or Ready-made ads" },
+  { value: "appInterstitial", label: "App: full-screen (interstitial)", hint: "Android app only: full-screen ad after a finished test, max once a day per device, easy to close. Image, Card, Text or Ready-made ads" },
 ];
 
 export const SCOPES: { value: Scope; label: string }[] = [
