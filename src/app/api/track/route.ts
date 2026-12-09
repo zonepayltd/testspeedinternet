@@ -3,6 +3,7 @@ import { FieldValue } from "firebase-admin/firestore";
 import { parseUA } from "@/lib/ua";
 import { identifyBot } from "@/lib/bots";
 import { sourceFromReferrer } from "@/lib/sources";
+import { recordPostView } from "@/lib/postStats";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -128,6 +129,9 @@ export async function POST(request: Request) {
       }
       tx.set(visitorRef, data, { merge: true });
     });
+
+    // 3) Per-article counters for the blog analytics page.
+    await recordPostView(path, source, countryCode).catch(() => {});
 
     return Response.json({ ok: true });
   } catch {

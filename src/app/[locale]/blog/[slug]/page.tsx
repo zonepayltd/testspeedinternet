@@ -12,6 +12,7 @@ import { commonMessages } from "@/i18n/messages/common";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import PostCard from "@/components/PostCard";
 import AdSlot from "@/components/ads/AdSlot";
+import PostLinkTracker from "@/components/PostLinkTracker";
 
 export const dynamic = "force-dynamic";
 
@@ -235,6 +236,7 @@ export default async function PostPage({ params }: Props) {
             )}
 
             <div className="post-body" dangerouslySetInnerHTML={{ __html: html }} />
+            <PostLinkTracker slug={post.slug} locale={locale} />
 
             <AdSlot placement="inContent" className="my-12" />
 

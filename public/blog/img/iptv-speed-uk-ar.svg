@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1023"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.6"><stop offset="0" stop-color="#7c3aed" stop-opacity="0.35"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+    <linearGradient id="g0" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient>
+    <linearGradient id="g1" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+    <linearGradient id="g2" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+    <linearGradient id="g3" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#db2777"/></linearGradient>
+  </defs>
+  <rect width="1200" height="675" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="675" rx="28" fill="url(#glow)"/>
+  <text x="600" y="95" font-size="44" font-weight="800" fill="#ffffff" text-anchor="middle" direction="rtl">سرعة الإنترنت المطلوبة لـ IPTV</text>
+  <text x="600" y="140" font-size="22" fill="#94a3b8" text-anchor="middle" direction="rtl">لكل بث، مع هامش لصورة مستقرة</text>
+  <text x="1110" y="215" font-size="26" font-weight="600" fill="#e2e8f0" text-anchor="start" direction="rtl">SD</text>
+  <text x="90" y="215" font-size="30" font-weight="800" fill="#ffffff" text-anchor="start" direction="ltr">5 <tspan font-size="20" font-weight="600" fill="#94a3b8">ميجابت/ث</tspan></text>
+  <rect x="90" y="231" width="1020" height="22" rx="11" fill="#ffffff" fill-opacity="0.07"/>
+  <rect x="987.6" y="231" width="122.39999999999999" height="22" rx="11" fill="url(#g0)"/>
+  <text x="1110" y="307" font-size="26" font-weight="600" fill="#e2e8f0" text-anchor="start" direction="rtl">HD</text>
+  <text x="90" y="307" font-size="30" font-weight="800" fill="#ffffff" text-anchor="start" direction="ltr">10 <tspan font-size="20" font-weight="600" fill="#94a3b8">ميجابت/ث</tspan></text>
+  <rect x="90" y="323" width="1020" height="22" rx="11" fill="#ffffff" fill-opacity="0.07"/>
+  <rect x="865.2" y="323" width="244.79999999999998" height="22" rx="11" fill="url(#g1)"/>
+  <text x="1110" y="399" font-size="26" font-weight="600" fill="#e2e8f0" text-anchor="start" direction="rtl">4K Ultra HD</text>
+  <text x="90" y="399" font-size="30" font-weight="800" fill="#ffffff" text-anchor="start" direction="ltr">25 <tspan font-size="20" font-weight="600" fill="#94a3b8">ميجابت/ث</tspan></text>
+  <rect x="90" y="415" width="1020" height="22" rx="11" fill="#ffffff" fill-opacity="0.07"/>
+  <rect x="549" y="415" width="561" height="22" rx="11" fill="url(#g2)"/>
+  <text x="1110" y="491" font-size="26" font-weight="600" fill="#e2e8f0" text-anchor="start" direction="rtl">منزل مزدحم (تلفازان أو أكثر)</text>
+  <text x="90" y="491" font-size="30" font-weight="800" fill="#ffffff" text-anchor="start" direction="ltr">50+ <tspan font-size="20" font-weight="600" fill="#94a3b8">ميجابت/ث</tspan></text>
+  <rect x="90" y="507" width="1020" height="22" rx="11" fill="#ffffff" fill-opacity="0.07"/>
+  <rect x="90" y="507" width="1020" height="22" rx="11" fill="url(#g3)"/>
+  <text x="600" y="637" font-size="20" font-weight="600" fill="#7dd3fc" text-anchor="middle" direction="rtl">اختبر سرعتك مجانًا على testspeedinternet.com</text>
+</svg>

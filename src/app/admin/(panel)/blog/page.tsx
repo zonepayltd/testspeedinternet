@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { AlertTriangle, BookOpen, Copy, Eye, EyeOff, ExternalLink, FileText, Info, Pencil, Plus, RefreshCw, Trash2 } from "lucide-react";
+import { AlertTriangle, BarChart3, BookOpen, Copy, Eye, EyeOff, ExternalLink, FileText, Info, Pencil, Plus, RefreshCw, Trash2 } from "lucide-react";
 import {
   Badge,
   Button,
@@ -192,6 +192,9 @@ export default function AdminBlogPage() {
             <Button icon={RefreshCw} onClick={load} disabled={loading}>
               Refresh
             </Button>
+            <Link href="/admin/blog/analytics" className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3.5 text-sm font-medium text-slate-700 shadow-sm hover:bg-slate-50 dark:border-white/10 dark:bg-white/[0.04] dark:text-slate-200">
+              <BarChart3 className="h-4 w-4" aria-hidden="true" /> Analytics
+            </Link>
             <Link href="/admin/blog/new" className="inline-flex h-9 items-center gap-1.5 rounded-lg bg-brand-600 px-3.5 text-sm font-medium text-white shadow-sm hover:bg-brand-700 dark:bg-brand-500 dark:hover:bg-brand-400">
               <Plus className="h-4 w-4" aria-hidden="true" /> New post
             </Link>
