@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { CartesianGrid, Legend, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
-import { Activity, Download, ExternalLink, Gauge, Globe, Layers, MousePointerClick, RefreshCw, Smartphone, SmartphoneNfc, Tag, UserPlus, Users } from "lucide-react";
+import { Activity, Download, ExternalLink, Gauge, Globe, Layers, Monitor, MousePointerClick, RefreshCw, Smartphone, SmartphoneNfc, Tag, UserPlus, Users } from "lucide-react";
 import { BarList, Button, Card, EmptyState, Flag, PageHeader, Segmented, Skeleton, StatCard, TBody, THead, Table, api, fmtNum, timeAgo } from "@/components/admin/ui";
 
 type Counts = Record<string, number>;
@@ -12,7 +12,7 @@ type Data = {
   error?: string;
   release: { versionCode: number; versionName: string };
   days: number;
-  kpis: { installs: number; activeToday: number; active7: number; active30: number; opens: number; newDevices: number; tests: number; apkDownloads: number; apkDownloadsTotal: number; adClicks: number };
+  kpis: { installs: number; activeToday: number; active7: number; active30: number; opens: number; newDevices: number; tests: number; apkDownloads: number; apkDownloadsTotal: number; winDownloads?: number; winDownloadsTotal?: number; adClicks: number };
   series: { day: string; opens: number; newDevices: number; activeDevices: number; apkDownloads: number; tests: number }[];
   screens: Counts;
   dlByCountry: Counts;
@@ -28,7 +28,7 @@ type Range = "7" | "30" | "90";
 
 const top = (c: Counts = {}, n = 8) => Object.entries(c).sort((a, b) => b[1] - a[1]).slice(0, n);
 const SCREEN: Record<string, string> = { home: "Speed test", results: "Results", history: "History", ip: "IP tools", learn: "Articles", article: "Article reader", settings: "Settings" };
-const SOURCE: Record<string, string> = { popup: "Full-screen install prompt", banner: "Bottom banner", page: "App page (/app)", footer: "Footer link", other: "Other / direct" };
+const SOURCE: Record<string, string> = { update: "In-app update", popup: "Full-screen install prompt", banner: "Bottom banner", page: "App page (/app)", footer: "Footer link", other: "Other / direct" };
 const SERIES = [
   { key: "opens", name: "App opens", color: "#3b82f6" },
   { key: "newDevices", name: "New installs", color: "#10b981" },
@@ -90,6 +90,7 @@ export default function AppAnalyticsPage() {
         <StatCard label="Speed tests in app" value={fmtNum(k?.tests)} icon={Gauge} tone="cyan" loading={loading} hint={`last ${range} days`} />
         <StatCard label="New installs" value={fmtNum(k?.newDevices)} icon={UserPlus} tone="green" loading={loading} hint={`last ${range} days`} />
         <StatCard label="APK downloads" value={fmtNum(k?.apkDownloads)} icon={Download} tone="amber" loading={loading} hint={k ? `${fmtNum(k.apkDownloadsTotal)} all time, from the website` : undefined} />
+        <StatCard label="Windows downloads" value={fmtNum(k?.winDownloads ?? 0)} icon={Monitor} tone="blue" loading={loading} hint={k ? `${fmtNum(k.winDownloadsTotal ?? 0)} all time, Windows app installer` : undefined} />
         <StatCard label="Install rate" value={k && k.apkDownloads ? `${Math.min(100, Math.round((k.newDevices / k.apkDownloads) * 100))}%` : "–"} icon={Layers} tone="blue" loading={loading} hint="new installs ÷ APK downloads" />
         <StatCard label="Ad clicks in app" value={fmtNum(k?.adClicks)} icon={MousePointerClick} tone="rose" loading={loading} hint="details on the Ads page" />
       </div>

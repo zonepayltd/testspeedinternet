@@ -1,6 +1,6 @@
 import { adminDb, adminConfigured } from "@/lib/firebaseAdmin";
 import { mapAd, inSchedule, isAppPlacement, type Ad } from "@/lib/adsModel";
-import { APP_RELEASE } from "@/lib/appRelease";
+import { APP_RELEASE, WINDOWS_RELEASE } from "@/lib/appRelease";
 import { SITE, absUrl, localeParam } from "@/lib/appApi";
 import { lp, pick, type Locale } from "@/i18n/config";
 import { promoAdMessages } from "@/i18n/messages/promoAd";
@@ -72,7 +72,7 @@ const usable = (a: Ad) =>
   (a.type === "card" && a.image && a.title && a.link) ||
   (a.type === "text" && a.title && a.link);
 
-/** GET /api/app/config?locale=xx: latest app release + ads for the Android app. */
+/** GET /api/app/config?locale=xx: latest app releases (Android + Windows) + ads for the Android app. */
 export async function GET(request: Request) {
   const locale = localeParam(request);
   const latest = {
@@ -80,6 +80,12 @@ export async function GET(request: Request) {
     versionName: APP_RELEASE.versionName,
     apkUrl: `${SITE}/api/app/download`,
     notes: APP_RELEASE.notes,
+  };
+  const windows = {
+    version: WINDOWS_RELEASE.version,
+    notes: WINDOWS_RELEASE.notes,
+    url: `${SITE}/api/app/download?platform=windows&src=update`,
+    sizeMb: WINDOWS_RELEASE.sizeMb,
   };
   let ads: AppAd[] = [];
   if (adminConfigured) {
@@ -107,5 +113,5 @@ export async function GET(request: Request) {
   for (const slot of ["appHome", "appResults"] as Slot[]) {
     if (!ads.some((a) => a.placement === slot)) ads.push(houseAd(slot, locale));
   }
-  return Response.json({ ok: true, site: SITE, latest, ads }, { headers: { "Cache-Control": "public, max-age=60" } });
+  return Response.json({ ok: true, site: SITE, latest, windows, ads }, { headers: { "Cache-Control": "public, max-age=60" } });
 }

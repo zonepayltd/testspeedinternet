@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowDown, ArrowUp, BookOpen, Check, Download, Gauge, Globe, History, Languages, ShieldCheck, Smartphone, UserX, Zap } from "lucide-react";
+import { ArrowDown, ArrowUp, BookOpen, Check, Download, Gauge, Globe, History, Info, Languages, Monitor, ShieldCheck, Smartphone, UserX, Zap } from "lucide-react";
 import SectionHead from "@/components/marketing/SectionHead";
 import FaqList from "@/components/marketing/FaqList";
 import JsonLd, { faqJsonLd } from "@/components/marketing/JsonLd";
@@ -8,7 +8,7 @@ import { LOCALE_META, lp, pick } from "@/i18n/config";
 import { localeFromParams, pageMetadata } from "@/i18n/server";
 import { appPageMessages } from "@/i18n/messages/app";
 import { COMPANY } from "@/lib/company";
-import { APP_RELEASE } from "@/lib/appRelease";
+import { APP_RELEASE, WINDOWS_RELEASE } from "@/lib/appRelease";
 
 const PATH = "/app";
 // Plain <a> (not next/link) so the download isn't prefetched or counted twice.
@@ -45,6 +45,29 @@ function DownloadButton({ label, className = "" }: { label: string; className?: 
       </svg>
       {label}
       <Download className="h-5 w-5 text-slate-400 transition-transform group-hover:translate-y-0.5" aria-hidden="true" />
+    </a>
+  );
+}
+
+const fillWin = (s: string) =>
+  s.replace("{v}", WINDOWS_RELEASE.version).replace("{size}", String(WINDOWS_RELEASE.sizeMb)).replace("{min}", WINDOWS_RELEASE.minWindows);
+
+function WindowsLogo({ className = "" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} fill="currentColor" aria-hidden="true">
+      <path d="M3 5.1 10.4 4v7.2H3V5.1zm0 13.8 7.4 1.1v-7.1H3v6zm8.3 1.2L21 21.5V12.9h-9.7v7.2zm0-16.2v7.3H21V2.5l-9.7 1.4z" />
+    </svg>
+  );
+}
+
+function WindowsButton({ label, className = "" }: { label: string; className?: string }) {
+  return (
+    <a
+      href={`${DOWNLOAD}?platform=windows&src=page`}
+      className={`group inline-flex items-center justify-center gap-3 rounded-2xl bg-white/10 px-6 py-3.5 text-base font-bold text-white ring-1 ring-inset ring-white/25 transition-all hover:-translate-y-0.5 hover:bg-white/15 ${className}`}
+    >
+      <WindowsLogo className="h-5 w-5 text-sky-300" />
+      {label}
     </a>
   );
 }
@@ -125,9 +148,25 @@ export default async function AppPage({ params }: Props) {
     publisher: { "@type": "Organization", name: COMPANY.brand, url: COMPANY.siteUrl },
   };
 
+  const windowsJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    name: `${COMPANY.brand} for Windows`,
+    operatingSystem: `Windows ${WINDOWS_RELEASE.minWindows}, Windows 11`,
+    applicationCategory: "UtilitiesApplication",
+    softwareVersion: WINDOWS_RELEASE.version,
+    fileSize: `${WINDOWS_RELEASE.sizeMb}MB`,
+    downloadUrl: `${COMPANY.siteUrl}${DOWNLOAD}?platform=windows`,
+    url: `${url}#windows`,
+    inLanguage,
+    offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+    publisher: { "@type": "Organization", name: COMPANY.brand, url: COMPANY.siteUrl },
+  };
+
   return (
     <>
       <JsonLd data={appJsonLd} />
+      <JsonLd data={windowsJsonLd} />
       <JsonLd data={faqJsonLd(faqs, inLanguage)} />
 
       {/* Hero */}
@@ -146,6 +185,7 @@ export default async function AppPage({ params }: Props) {
             <p className="mx-auto mt-5 max-w-xl text-pretty text-lg leading-relaxed text-slate-300 lg:mx-0">{t.hero.subtitle}</p>
             <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center lg:justify-start">
               <DownloadButton label={t.hero.download} className="w-full sm:w-auto" />
+              <WindowsButton label={t.windows.page.download} className="w-full sm:w-auto" />
               <Link href={`${lp(locale, "/")}#speed-test`} className="text-sm font-semibold text-slate-300 underline-offset-4 hover:text-white hover:underline">
                 {t.hero.web}
               </Link>
@@ -156,6 +196,52 @@ export default async function AppPage({ params }: Props) {
             </p>
           </div>
           <PhoneMockup t={t.phone} />
+        </div>
+      </section>
+
+      {/* Windows */}
+      <section id="windows" className="scroll-mt-20 border-b border-slate-200/70 py-16 dark:border-white/[0.06] md:py-20">
+        <div className="container max-w-5xl">
+          <div className="grid items-center gap-10 overflow-hidden rounded-3xl bg-white p-6 ring-1 ring-slate-900/[0.06] dark:bg-white/[0.03] dark:ring-white/[0.08] sm:p-10 md:grid-cols-[1.2fr_0.8fr]">
+            <div>
+              <span className="inline-flex items-center gap-2 rounded-full bg-sky-50 px-3 py-1 text-xs font-semibold text-sky-700 ring-1 ring-inset ring-sky-200 dark:bg-sky-400/10 dark:text-sky-200 dark:ring-sky-400/20">
+                <Monitor className="h-3.5 w-3.5" aria-hidden="true" /> {t.windows.page.eyebrow}
+              </span>
+              <h2 className="mt-4 text-balance text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">{t.windows.page.title}</h2>
+              <p className="mt-3 text-pretty leading-relaxed text-slate-600 dark:text-slate-300">{t.windows.page.text}</p>
+              <a
+                href={`${DOWNLOAD}?platform=windows&src=page`}
+                className="mt-6 inline-flex items-center gap-3 rounded-2xl bg-gradient-to-r from-brand-600 to-indigo-600 px-6 py-3.5 text-base font-bold text-white shadow-lg shadow-brand-600/30 transition hover:-translate-y-0.5 hover:brightness-110"
+              >
+                <WindowsLogo className="h-5 w-5" />
+                {t.windows.page.download}
+                <Download className="h-5 w-5 text-white/70" aria-hidden="true" />
+              </a>
+              <p className="mt-3 text-xs text-slate-500 dark:text-slate-400"><bdi>{fillWin(t.windows.page.meta)}</bdi></p>
+              <p className="mt-4 flex items-start gap-2 rounded-2xl bg-slate-50 p-3 text-xs leading-relaxed text-slate-600 ring-1 ring-slate-900/[0.05] dark:bg-white/[0.04] dark:text-slate-300 dark:ring-white/[0.06]">
+                <Info className="mt-0.5 h-4 w-4 shrink-0 text-sky-500" aria-hidden="true" />
+                {t.windows.page.note}
+              </p>
+            </div>
+            <div className="relative hidden md:block" aria-hidden="true">
+              <div className="absolute -inset-6 rounded-full bg-brand-500/20 blur-3xl" />
+              <div className="relative overflow-hidden rounded-2xl bg-[#0b1023] shadow-2xl ring-1 ring-slate-900/10 dark:ring-white/15">
+                <div className="flex h-7 items-center gap-2 border-b border-white/10 bg-white/[0.04] px-3" dir="ltr">
+                  <span className="text-[10px] font-semibold text-white/70">TestSpeedInternet</span>
+                  <span className="ms-auto text-[10px] text-white/40">— ▢ ✕</span>
+                </div>
+                <div className="bg-[radial-gradient(120%_90%_at_30%_0%,#1e3a8a_0%,#0b1023_65%)] px-6 py-8 text-center" dir="ltr">
+                  <p className="text-5xl font-extrabold text-white">286<span className="ms-1 text-base font-semibold text-slate-400">Mbps</span></p>
+                  <p className="mt-2 text-xs text-cyan-300">{t.phone.status}</p>
+                  <div className="mx-auto mt-5 grid max-w-[220px] grid-cols-3 gap-2 text-[10px] text-white/60">
+                    <span className="rounded-lg bg-white/[0.06] py-1.5">↓ 286</span>
+                    <span className="rounded-lg bg-white/[0.06] py-1.5">↑ 94.2</span>
+                    <span className="rounded-lg bg-white/[0.06] py-1.5">12 ms</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
