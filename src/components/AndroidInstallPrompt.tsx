@@ -44,7 +44,7 @@ export default function AndroidInstallPrompt() {
   const locale = useLocale();
   const all = pick(appPageMessages, locale);
   const { path } = splitLocale(usePathname() || "/");
-  const blocked = path === "/app" || path.startsWith("/admin") || path.startsWith("/account");
+  const blocked = path === "/app" || path.startsWith("/app/") || path.startsWith("/admin") || path.startsWith("/account");
   const [platform, setPlatform] = useState<AppPlatform | null>(null);
   const [device, setDevice] = useState<string | null>(null);
   const [show, setShow] = useState(false);

@@ -25,6 +25,8 @@ export const STATIC_PAGES: { path: string; priority: number; freq: Freq }[] = [
   { path: "/blog", priority: 0.8, freq: "daily" },
   { path: "/providers", priority: 0.7, freq: "daily" },
   { path: "/app", priority: 0.7, freq: "monthly" },
+  { path: "/app/android", priority: 0.7, freq: "monthly" },
+  { path: "/app/windows", priority: 0.7, freq: "monthly" },
   { path: "/how-it-works", priority: 0.6, freq: "monthly" },
   { path: "/faq", priority: 0.6, freq: "monthly" },
   { path: "/about", priority: 0.5, freq: "yearly" },
@@ -39,7 +41,7 @@ export const STATIC_PAGES: { path: string; priority: number; freq: Freq }[] = [
 ];
 
 // When the static pages last changed meaningfully (update when you redesign/rewrite them).
-const PAGES_UPDATED = "2026-12-09";
+const PAGES_UPDATED = "2026-12-10";
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
 const url = (l: Locale, path: string) => `${SITE}${lp(l, path)}`;

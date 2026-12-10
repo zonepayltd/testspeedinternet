@@ -1,75 +1,105 @@
 "use client";
 
+// Footer "Get our apps" block: Android and Windows apps (always shown), plus store badges
+// (Google Play, App Store, Amazon) once their links are set in the admin settings.
 import { useEffect, useState } from "react";
-import { Play, Smartphone, ShoppingBag, Download } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, Play, ShoppingBag, Smartphone } from "lucide-react";
 import { useLocale } from "@/i18n/client";
 import { lp, pick } from "@/i18n/config";
-import { chromeMessages, type ChromeMessages } from "@/i18n/messages/chrome";
+import { chromeMessages } from "@/i18n/messages/chrome";
+import { appsMessages } from "@/i18n/messages/apps";
+import { AndroidLogo, WindowsLogo } from "@/components/apps/PlatformArt";
 
-type Apps = {
-  appGooglePlay?: string;
-  appApple?: string;
-  appAmazon?: string;
-  appApk?: string;
-};
-
-const items = (t: ChromeMessages["apps"]) => [
-  { key: "appGooglePlay" as const, top: t.googlePlayTop, label: "Google Play", icon: Play },
-  { key: "appApple" as const, top: t.appleTop, label: "App Store", icon: Smartphone },
-  { key: "appAmazon" as const, top: t.amazonTop, label: "Amazon Appstore", icon: ShoppingBag },
-  { key: "appApk" as const, top: t.apkTop, label: t.apkLabel, icon: Download },
-];
+type Stores = { appGooglePlay?: string; appApple?: string; appAmazon?: string };
 
 export default function AppDownloads() {
-  const [apps, setApps] = useState<Apps>({});
   const locale = useLocale();
-  const t = pick(chromeMessages, locale).apps;
+  const t = pick(appsMessages, locale).footer;
+  const c = pick(chromeMessages, locale).apps;
+  const [stores, setStores] = useState<Stores>({});
 
   useEffect(() => {
     fetch("/api/config", { cache: "no-store" })
       .then((r) => r.json())
-      .then((d) => setApps({ ...(d || {}), appApk: d?.appApk || lp(locale, "/app") }))
-      .catch(() => setApps({ appApk: lp(locale, "/app") }));
-  }, [locale]);
+      .then((d) => setStores({ appGooglePlay: d?.appGooglePlay, appApple: d?.appApple, appAmazon: d?.appAmazon }))
+      .catch(() => setStores({}));
+  }, []);
 
-  // Only show stores that have a link in the admin settings; hide the row otherwise.
-  const available = items(t).filter(({ key }) => Boolean(apps[key]));
-  if (available.length === 0) return null;
+  const badges = [
+    { href: stores.appGooglePlay, top: c.googlePlayTop, label: "Google Play", Icon: Play },
+    { href: stores.appApple, top: c.appleTop, label: "App Store", Icon: Smartphone },
+    { href: stores.appAmazon, top: c.amazonTop, label: "Amazon Appstore", Icon: ShoppingBag },
+  ].filter((b) => Boolean(b.href));
+
+  const platforms = [
+    { key: "android", m: t.android, Logo: AndroidLogo, tone: "text-emerald-400", ring: "hover:ring-emerald-400/40", page: lp(locale, "/app/android"), download: "/api/app/download?src=footer" },
+    { key: "windows", m: t.windows, Logo: WindowsLogo, tone: "text-sky-400", ring: "hover:ring-sky-400/40", page: lp(locale, "/app/windows"), download: "/api/app/download?platform=windows&src=footer" },
+  ];
 
   return (
-    <div className="mt-14 border-t border-slate-200/80 pt-10 text-center dark:border-white/[0.07]">
-      <h2 className="text-sm font-semibold text-slate-900 dark:text-white">{t.heading}</h2>
+    <section aria-labelledby="footer-apps-title" className="mt-14">
+      <div className="relative overflow-hidden rounded-3xl bg-[radial-gradient(120%_160%_at_0%_0%,rgba(37,99,235,0.28)_0%,rgba(15,23,42,0.2)_45%,transparent_100%)] p-6 ring-1 ring-white/[0.08] sm:p-8 lg:p-10">
+        <span aria-hidden="true" className="pointer-events-none absolute -end-20 -top-24 h-72 w-72 rounded-full bg-violet-500/15 blur-3xl" />
+        <div className="relative grid items-center gap-8 lg:grid-cols-[1fr_1.25fr]">
+          <div className="text-center lg:text-start">
+            <p className="text-xs font-semibold uppercase tracking-wider text-cyan-300 [html[lang=ar]_&]:normal-case [html[lang=ar]_&]:tracking-normal">{t.eyebrow}</p>
+            <h2 id="footer-apps-title" className="mt-2 text-balance text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
+              {t.title}
+            </h2>
+            <p className="mx-auto mt-3 max-w-md text-pretty text-sm leading-relaxed text-slate-400 lg:mx-0">{t.text}</p>
+            <Link href={lp(locale, "/app")} className="group mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-cyan-300 hover:text-cyan-200">
+              {t.all}
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 rtl:rotate-180 rtl:group-hover:-translate-x-0.5" aria-hidden="true" />
+            </Link>
+          </div>
 
-      <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
-        {available.map(({ key, top, label, icon: Icon }) => {
-          // Count footer APK downloads by source when the link goes through our download counter.
-          const raw = apps[key];
-          const url = raw && /\/api\/app\/download(?!.*[?&]src=)/.test(raw) ? `${raw}${raw.includes("?") ? "&" : "?"}src=footer` : raw;
-          // Our own /app page opens in the same tab; direct APK links download.
-          const isApk = key === "appApk" && !url?.startsWith("/");
-          const internal = Boolean(url?.startsWith("/"));
+          <div className="grid gap-4 sm:grid-cols-2">
+            {platforms.map(({ key, m, Logo, tone, ring, page, download }) => (
+              <div key={key} className={`flex flex-col rounded-2xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] transition ${ring}`}>
+                <div className="flex items-center gap-3">
+                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white/[0.07] ring-1 ring-white/10">
+                    <Logo className={`h-6 w-6 ${tone}`} />
+                  </span>
+                  <div className="min-w-0">
+                    <p className="text-base font-bold text-white">{m.name}</p>
+                    <p className="truncate text-xs text-slate-400">{m.sub}</p>
+                  </div>
+                </div>
+                <div className="mt-5 flex items-center gap-2">
+                  <a href={download} className="inline-flex h-10 flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-white px-4 text-sm font-bold text-slate-900 transition hover:bg-slate-100">
+                    <Logo className={`h-4 w-4 ${key === "windows" ? "text-sky-500" : "text-emerald-500"}`} />
+                    {m.get}
+                  </a>
+                  <Link href={page} className="inline-flex h-10 items-center justify-center whitespace-nowrap rounded-full px-4 text-sm font-semibold text-slate-300 ring-1 ring-inset ring-white/15 transition hover:bg-white/10 hover:text-white">
+                    {t.details}
+                  </Link>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
 
-          if (url) {
-            return (
+        {badges.length > 0 && (
+          <div className="relative mt-8 flex flex-wrap items-center justify-center gap-3 border-t border-white/[0.07] pt-6 lg:justify-start">
+            {badges.map(({ href, top, label, Icon }) => (
               <a
-                key={key}
-                href={url}
-                {...(internal ? {} : { target: "_blank", rel: "noopener noreferrer" })}
-                {...(isApk ? { download: "" } : {})}
-                className="group flex items-center gap-2.5 rounded-xl bg-slate-900 px-4 py-2.5 text-white shadow-sm ring-1 ring-inset ring-white/10 transition-all hover:-translate-y-0.5 hover:bg-slate-800 hover:shadow-md dark:bg-white/[0.06] dark:hover:bg-white/10"
+                key={label}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex items-center gap-2.5 rounded-xl bg-black/40 px-4 py-2 text-white ring-1 ring-inset ring-white/15 transition hover:-translate-y-0.5 hover:bg-black/60"
               >
-                <Icon className="h-6 w-6 text-cyan-400 transition-transform group-hover:scale-110" aria-hidden="true" />
+                <Icon className="h-5 w-5 text-cyan-400" aria-hidden="true" />
                 <span className="flex flex-col text-start leading-tight">
                   <span className="text-[10px] font-medium text-slate-300">{top}</span>
                   <span className="text-sm font-bold">{label}</span>
                 </span>
               </a>
-            );
-          }
-
-          return null;
-        })}
+            ))}
+          </div>
+        )}
       </div>
-    </div>
+    </section>
   );
 }

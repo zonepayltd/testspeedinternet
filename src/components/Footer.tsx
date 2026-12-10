@@ -152,7 +152,7 @@ export default function Footer() {
             ))}
           </div>
 
-          {/* App downloads (only once store links are set in the admin) */}
+          {/* Get our apps: Android + Windows (+ store badges once set in the admin) */}
           <AppDownloads />
 
           {/* Languages + back to top */}

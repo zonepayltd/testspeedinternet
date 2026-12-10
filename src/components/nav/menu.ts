@@ -9,6 +9,7 @@ import {
   HelpCircle,
   Mail,
   Megaphone,
+  Monitor,
   Newspaper,
   Star,
   ShieldCheck,
@@ -36,7 +37,8 @@ export const MENUS: Menu[] = [
       { key: "ping", href: "/tools/ping-test", icon: Activity },
       { key: "wifi", href: "/tools/wifi-speed-test", icon: Wifi },
       { key: "providers", href: "/providers", icon: Star },
-      { key: "androidApp", href: "/app", icon: Smartphone },
+      { key: "androidApp", href: "/app/android", icon: Smartphone },
+      { key: "windowsApp", href: "/app/windows", icon: Monitor },
     ],
   },
   {
