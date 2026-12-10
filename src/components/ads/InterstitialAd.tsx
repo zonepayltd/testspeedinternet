@@ -81,8 +81,7 @@ export default function InterstitialAd() {
     const top = candidates.filter((a) => (a.order ?? 0) === min);
     const pickAd = top[Math.floor(Math.random() * top.length)];
     const timer = setTimeout(() => {
-      // The Android "get the app" banner is up: don't stack a full-screen ad on top.
-      if (document.documentElement.dataset.appBanner === "1") return;
+      // The slim "get the app" banner may be up: the ad simply covers it until closed.
       document.documentElement.dataset.interstitial = "1";
       safe(() => localStorage.setItem(LAST_KEY, String(Date.now())), undefined);
       setAd(pickAd);
