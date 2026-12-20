@@ -17,7 +17,7 @@ const en = {
   facts: [
     { label: "Operated by", value: "{company}" },
     { label: "Price", value: "Free, no signup" },
-    { label: "Languages", value: "5 languages" },
+    { label: "Languages", value: "7 languages" },
     { label: "Contact", value: "{email}" },
   ],
   mission: {
@@ -130,7 +130,7 @@ const fr: AboutMessages = {
   facts: [
     { label: "Exploité par", value: "{company}" },
     { label: "Prix", value: "Gratuit, sans inscription" },
-    { label: "Langues", value: "5 langues" },
+    { label: "Langues", value: "7 langues" },
     { label: "Contact", value: "{email}" },
   ],
   mission: {
@@ -241,7 +241,7 @@ const es: AboutMessages = {
   facts: [
     { label: "Operado por", value: "{company}" },
     { label: "Precio", value: "Gratis, sin registro" },
-    { label: "Idiomas", value: "5 idiomas" },
+    { label: "Idiomas", value: "7 idiomas" },
     { label: "Contacto", value: "{email}" },
   ],
   mission: {
@@ -352,7 +352,7 @@ const ar: AboutMessages = {
   facts: [
     { label: "الجهة المشغّلة", value: "{company}" },
     { label: "السعر", value: "مجاني ودون تسجيل" },
-    { label: "اللغات", value: "5 لغات" },
+    { label: "اللغات", value: "7 لغات" },
     { label: "التواصل", value: "{email}" },
   ],
   mission: {
@@ -463,7 +463,7 @@ const ru: AboutMessages = {
   facts: [
     { label: "Оператор", value: "{company}" },
     { label: "Стоимость", value: "Бесплатно, без регистрации" },
-    { label: "Языки", value: "5 языков" },
+    { label: "Языки", value: "7 языков" },
     { label: "Контакты", value: "{email}" },
   ],
   mission: {
@@ -558,4 +558,227 @@ const ru: AboutMessages = {
   },
 };
 
-export const aboutMessages: Record<Locale, AboutMessages> = { en, fr, es, ar, ru };
+
+const de: AboutMessages = {
+  meta: {
+    title: "Über uns: Wer hinter diesem Speedtest steht",
+    description:
+      "Erfahren Sie mehr über TestSpeedInternet, den kostenlosen Speedtest von ZONEPAY LTD: unsere Mission, Tools und Ratgeber, wie der Test funktioniert und unsere Standards.",
+  },
+  hero: {
+    badge: "Über uns",
+    titleA: "Das Team hinter",
+    lead: "{brand} ist eine kostenlose Website für Internet-Speedtests und Netzwerk-Tools, betrieben von {company}. Unsere Mission: allen eine schnelle, genaue und private Möglichkeit zu bieten, ihre Internetverbindung zu messen.",
+    ctaPrimary: "Geschwindigkeit testen",
+    ctaSecondary: "Kontakt",
+  },
+  facts: [
+    { label: "Betrieben von", value: "{company}" },
+    { label: "Preis", value: "Kostenlos, ohne Anmeldung" },
+    { label: "Sprachen", value: "7 Sprachen" },
+    { label: "Kontakt", value: "{email}" },
+  ],
+  mission: {
+    kicker: "Unsere Mission",
+    title: "Wissen, was Ihre Verbindung wirklich leistet",
+    paragraphs: [
+      "Viele Menschen zahlen jeden Monat für ihr Internet, ohne einfach prüfen zu können, ob sie auch bekommen, wofür sie bezahlen. Deshalb haben wir {brand} entwickelt: einen übersichtlichen, modernen Speedtest, der Download, Upload, Ping und Jitter in Sekunden misst und erklärt, was die Werte bedeuten.",
+      "Über die Geschwindigkeit hinaus helfen wir Ihnen, Ihre Verbindung zu verstehen – mit Tools wie unserer Seite [Wie ist meine IP](/what-is-my-ip) und unserem [IP Risk Score](/ip-risk-score) sowie mit praktischen Ratgebern in verständlicher Sprache.",
+    ],
+  },
+  offer: {
+    kicker: "Unser Angebot",
+    title: "Tools und Ratgeber für eine bessere Verbindung",
+    lead: "Alles ist kostenlos im Browser nutzbar, auf jedem Gerät. Keine App, kein Konto.",
+    items: [
+      {
+        title: "Internet-Speedtest",
+        text: "Messen Sie Download, Upload, Ping und Jitter in wenigen Sekunden – mit Ergebnissen, die jeder versteht.",
+        href: "/",
+        cta: "Test starten",
+      },
+      {
+        title: "Wie ist meine IP",
+        text: "Sehen Sie Ihre öffentliche IP-Adresse, Ihren ungefähren Standort und Ihren Internetanbieter auf einen Blick.",
+        href: "/what-is-my-ip",
+        cta: "Meine IP prüfen",
+      },
+      {
+        title: "IP Risk Score",
+        text: "Prüfen Sie, ob eine IP-Adresse wie ein Proxy, ein VPN oder eine Quelle von Missbrauch aussieht.",
+        href: "/ip-risk-score",
+        cta: "IP prüfen",
+      },
+      {
+        title: "Ratgeber und Artikel",
+        text: "Praktische Hilfe zu WLAN, Ping, Streaming, Heimnetzwerk und langsamem Internet.",
+        href: "/blog",
+        cta: "Zum Blog",
+      },
+    ],
+  },
+  how: {
+    kicker: "So funktioniert der Test",
+    title: "Echte Übertragungen, gemessen in Ihrem Browser",
+    lead: "Der Speedtest läuft vollständig in Ihrem Browser und misst echte Datenübertragungen über mehrere parallele Verbindungen.",
+    steps: [
+      { title: "Latenz", text: "Wir senden eine Reihe kleiner Anfragen, um Ping (Antwortzeit) und Jitter (dessen Schwankung) zu messen." },
+      { title: "Download", text: "Ihr Browser lädt Testdaten über mehrere parallele Verbindungen herunter, um zu messen, wie schnell Sie Daten empfangen." },
+      { title: "Upload", text: "Anschließend sendet Ihr Browser Testdaten zurück, um zu messen, wie schnell Sie Daten senden können." },
+      { title: "Ergebnisse", text: "Wir zeigen Download, Upload, Ping und Jitter an und erklären, was sie für den Alltag bedeuten." },
+    ],
+    more: "Alle Details finden Sie unter [So funktioniert unser Speedtest](/how-it-works), oder lesen Sie, [was eine gute Internetgeschwindigkeit ist](/guides/good-internet-speed).",
+  },
+  editorial: {
+    kicker: "Redaktionelle Standards",
+    title: "Ratgeber, denen Sie vertrauen können",
+    text: "Unser Redaktionsteam veröffentlicht praktische Ratgeber im [{brand}-Blog](/blog). Jeder Artikel basiert auf offiziellen Dokumentationen und Standards, wird auf Richtigkeit geprüft und aktualisiert, wenn sich etwas ändert. Werbekunden haben keinen Einfluss auf unsere Inhalte.",
+    cta: "Unsere Redaktionsrichtlinien lesen",
+  },
+  values: {
+    kicker: "Unsere Werte",
+    title: "Wofür wir stehen",
+    items: [
+      {
+        title: "Genau von Grund auf",
+        text: "Wir messen echte Übertragungen mit parallelen Verbindungen, damit Ihre Ergebnisse Ihre tatsächliche Geschwindigkeit widerspiegeln.",
+      },
+      {
+        title: "Privat und kostenlos",
+        text: "Keine Anmeldung, keine App und kein Verkauf persönlicher Daten. Testen Sie so oft Sie möchten, auf jedem Gerät.",
+      },
+      {
+        title: "Einfach für alle",
+        text: "Ein Tippen genügt, um Download, Upload, Ping und Jitter zu testen – mit Ergebnissen, die jeder versteht.",
+      },
+      {
+        title: "Transparent",
+        text: "Wir erklären, wie unsere Tools funktionieren, woher unsere Informationen stammen und wie die Website finanziert wird.",
+      },
+    ],
+  },
+  company: {
+    title: "Betrieben von {company}",
+    subtitle: "Das Unternehmen hinter {brand}",
+    text: "{brand} gehört {company} und wird von {company} betrieben. Für Partnerschaften, Presse oder allgemeine Anfragen kontaktieren Sie uns über unsere [Kontaktseite](/contact) oder per E-Mail an {email}.",
+    links: "Richtlinien",
+  },
+  cta: {
+    title: "Bereit, Ihre Verbindung zu prüfen?",
+    text: "Machen Sie in Sekunden einen kostenlosen Speedtest. Keine App, keine Anmeldung.",
+    button: "Speedtest starten",
+  },
+};
+
+const tr: AboutMessages = {
+  meta: {
+    title: "Hakkımızda: Bu Hız Testini Kim Yönetiyor",
+    description:
+      "ZONEPAY LTD tarafından işletilen ücretsiz internet hız testi TestSpeedInternet'i tanıyın: misyonumuz, araçlarımız, rehberlerimiz, testin işleyişi ve standartlarımız.",
+  },
+  hero: {
+    badge: "Hakkımızda",
+    titleA: "Arkasındaki ekip:",
+    lead: "{brand}, {company} tarafından işletilen ücretsiz bir internet hız testi ve ağ araçları sitesidir. Misyonumuz, herkese internet bağlantısını ölçmek için hızlı, doğru ve gizliliğe saygılı bir yol sunmaktır.",
+    ctaPrimary: "Hızınızı test edin",
+    ctaSecondary: "Bize ulaşın",
+  },
+  facts: [
+    { label: "İşleten", value: "{company}" },
+    { label: "Ücret", value: "Ücretsiz, kayıt gerekmez" },
+    { label: "Diller", value: "7 dil" },
+    { label: "İletişim", value: "{email}" },
+  ],
+  mission: {
+    kicker: "Misyonumuz",
+    title: "Bağlantınızın tam olarak ne sunduğunu bilin",
+    paragraphs: [
+      "Pek çok kişi her ay internete para ödüyor ama ödediğinin karşılığını alıp almadığını kolayca öğrenemiyor. {brand}'i bunu değiştirmek için geliştirdik: indirme hızınızı, yükleme hızınızı, ping ve jitter değerlerinizi saniyeler içinde ölçen ve bu sayıların ne anlama geldiğini açıklayan sade, modern bir hız testi.",
+      "Hızın ötesinde, [IP Adresim Ne](/what-is-my-ip) sayfamız ve [IP Risk Skoru](/ip-risk-score) aracımız gibi araçlarla ve sade bir dille yazılmış pratik rehberlerle bağlantınızı anlamanıza yardımcı oluyoruz.",
+    ],
+  },
+  offer: {
+    kicker: "Neler sunuyoruz",
+    title: "Daha iyi bir bağlantı için araçlar ve rehberler",
+    lead: "Her şey tarayıcınızda, her cihazda ücretsiz kullanılabilir. Uygulama ve hesap gerekmez.",
+    items: [
+      {
+        title: "İnternet hız testi",
+        text: "İndirme, yükleme, ping ve jitter değerlerini birkaç saniyede ölçün; sonuçları herkes anlayabilir.",
+        href: "/",
+        cta: "Test yap",
+      },
+      {
+        title: "IP Adresim Ne",
+        text: "Genel IP adresinizi, yaklaşık konumunuzu ve internet sağlayıcınızı bir bakışta görün.",
+        href: "/what-is-my-ip",
+        cta: "IP'mi kontrol et",
+      },
+      {
+        title: "IP Risk Skoru",
+        text: "Bir IP adresinin proxy, VPN veya kötüye kullanım kaynağı gibi görünüp görünmediğini kontrol edin.",
+        href: "/ip-risk-score",
+        cta: "IP kontrol et",
+      },
+      {
+        title: "Rehberler ve makaleler",
+        text: "Wi-Fi, ping, yayın izleme, ev ağı ve yavaş interneti düzeltme konularında pratik yardım.",
+        href: "/blog",
+        cta: "Blogu oku",
+      },
+    ],
+  },
+  how: {
+    kicker: "Test nasıl çalışır",
+    title: "Tarayıcınızda ölçülen gerçek veri aktarımları",
+    lead: "Hız testi tamamen tarayıcınızda çalışır ve birden fazla paralel bağlantı üzerinden gerçek veri aktarımlarını ölçer.",
+    steps: [
+      { title: "Gecikme", text: "Ping'i (yanıt süresi) ve jitter'ı (bunun ne kadar değiştiğini) ölçmek için bir dizi küçük istek göndeririz." },
+      { title: "İndirme", text: "Tarayıcınız, veriyi ne kadar hızlı aldığınızı ölçmek için birden fazla paralel bağlantı üzerinden test verisi indirir." },
+      { title: "Yükleme", text: "Ardından tarayıcınız, veriyi ne kadar hızlı gönderebildiğinizi ölçmek için test verisini geri gönderir." },
+      { title: "Sonuçlar", text: "İndirme, yükleme, ping ve jitter değerlerinizi gösterir ve günlük kullanım için ne anlama geldiklerini açıklarız." },
+    ],
+    more: "Tüm ayrıntılar için [hız testimiz nasıl çalışır](/how-it-works) sayfasını okuyun ya da [iyi bir internet hızının ne olduğuna](/guides/good-internet-speed) göz atın.",
+  },
+  editorial: {
+    kicker: "Editoryal standartlar",
+    title: "Güvenebileceğiniz rehberler",
+    text: "Editör ekibimiz [{brand} blogunda](/blog) pratik rehberler yayınlar. Her makale resmi belgeler ve standartlar temel alınarak hazırlanır, doğruluğu kontrol edilir ve gelişmeler oldukça güncellenir. Reklamverenler yazdıklarımızı asla etkilemez.",
+    cta: "Editoryal politikamızı okuyun",
+  },
+  values: {
+    kicker: "Değerlerimiz",
+    title: "Neyi savunuyoruz",
+    items: [
+      {
+        title: "Tasarımı gereği doğru",
+        text: "Gerçek aktarımları paralel bağlantılarla ölçeriz; böylece sonuçlarınız gerçek hayattaki hızınızı yansıtır.",
+      },
+      {
+        title: "Gizli ve ücretsiz",
+        text: "Kayıt yok, uygulama yok, kişisel veri satışı yok. Her cihazda istediğiniz kadar test yapın.",
+      },
+      {
+        title: "Herkes için basit",
+        text: "İndirme, yükleme, ping ve jitter testini tek dokunuşla yapın; sonuçları herkes anlayabilir.",
+      },
+      {
+        title: "Şeffaf",
+        text: "Araçlarımızın nasıl çalıştığını, bilgilerimizin nereden geldiğini ve sitenin nasıl finanse edildiğini açıklarız.",
+      },
+    ],
+  },
+  company: {
+    title: "{company} tarafından işletilir",
+    subtitle: "{brand}'in arkasındaki şirket",
+    text: "{brand}, {company} şirketine aittir ve onun tarafından işletilir. İş birlikleri, basın veya genel sorularınız için [iletişim sayfamızdan](/contact) ya da {email} adresinden bize ulaşın.",
+    links: "Politikalar",
+  },
+  cta: {
+    title: "Bağlantınızı kontrol etmeye hazır mısınız?",
+    text: "Saniyeler içinde ücretsiz bir hız testi yapın. Uygulama yok, kayıt yok.",
+    button: "Hız testini başlat",
+  },
+};
+
+export const aboutMessages: Record<Locale, AboutMessages> = { en, fr, es, de, tr, ar, ru };

@@ -189,6 +189,130 @@ const es: AccountMessages = {
   },
 };
 
+const de: AccountMessages = {
+  nav: { signIn: "Anmelden", createAccount: "Konto erstellen", account: "Mein Konto", dashboard: "Dashboard", myTests: "Meine Tests", compare: "Vergleichen", providers: "Meine Anbieter", reviews: "Meine Bewertungen", settings: "Einstellungen", signOut: "Abmelden" },
+  meta: { login: "Anmelden", signup: "Kostenloses Konto erstellen", forgot: "Passwort vergessen", reset: "Neues Passwort festlegen", verify: "E-Mail-Adresse bestätigen", dashboard: "Mein Dashboard", desc: "Ihr TestSpeedInternet-Konto: gespeicherte Speedtests, Anbietervergleiche und Bewertungen." },
+  fields: {
+    name: "Vollständiger Name", namePh: "z. B. Sara Benali", email: "E-Mail-Adresse", emailPh: "sie@beispiel.de", phone: "Telefonnummer", phonePh: "Telefonnummer",
+    country: "Land", countryAuto: "Automatisch erkannt, bei Bedarf ändern", password: "Passwort", passwordPh: "Mindestens 8 Zeichen", newPassword: "Neues Passwort",
+    currentPassword: "Aktuelles Passwort", show: "Passwort anzeigen", hide: "Passwort verbergen", searchCountry: "Land oder Vorwahl suchen", noCountries: "Keine Länder gefunden", selectCountry: "Land auswählen",
+    terms: "Ich stimme den [Nutzungsbedingungen](/terms) und der [Datenschutzerklärung](/privacy) zu.", marketing: "Senden Sie mir gelegentlich Tipps und Produktneuigkeiten (jederzeit abbestellbar).", language: "Sprache der E-Mails",
+  },
+  strength: { label: "Passwortstärke", weak: "Schwach", fair: "Mittel", good: "Gut", strong: "Stark" },
+  errors: {
+    generic: "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.", network: "Netzwerkfehler. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.", name: "Bitte geben Sie Ihren vollständigen Namen ein.", email: "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+    phone: "Bitte geben Sie eine gültige Telefonnummer ein.", country: "Bitte wählen Sie Ihr Land.", short: "Verwenden Sie mindestens 8 Zeichen.", weak: "Verwenden Sie Buchstaben und mindestens eine Zahl.", terms: "Bitte akzeptieren Sie die Bedingungen, um fortzufahren.",
+    captcha: "Bitte bestätigen Sie, dass Sie ein Mensch sind.", captchaFailed: "Die Bestätigung ist abgelaufen. Bitte wiederholen Sie sie.", emailTaken: "Mit dieser E-Mail-Adresse gibt es bereits ein Konto. Versuchen Sie, sich anzumelden.",
+    badLogin: "E-Mail-Adresse oder Passwort ist falsch.", tooMany: "Zu viele Versuche. Bitte warten Sie einige Minuten und versuchen Sie es erneut.", disabled: "Dieses Konto wurde deaktiviert. Wenden Sie sich an den Support.",
+    wrongPassword: "Ihr aktuelles Passwort ist nicht korrekt.", tokenInvalid: "Dieser Link ist ungültig oder abgelaufen.", notConfigured: "Konten sind vorübergehend nicht verfügbar.",
+    unverified: "Bitte bestätigen Sie zuerst Ihre E-Mail-Adresse.",
+    mailFailed: "Die E-Mail konnte gerade nicht gesendet werden. Bitte versuchen Sie es später erneut oder kontaktieren Sie support@testspeedinternet.com.",
+  },
+  login: { title: "Willkommen zurück", subtitle: "Melden Sie sich an, um Ihre gespeicherten Tests zu sehen und Anbieter zu vergleichen.", submit: "Anmelden", forgot: "Passwort vergessen?", noAccount: "Neu bei TestSpeedInternet?", create: "Kostenloses Konto erstellen" },
+  signup: {
+    title: "Kostenloses Konto erstellen", subtitle: "Speichern Sie jeden Speedtest, vergleichen Sie Anbieter und teilen Sie Bewertungen mit anderen Kunden.", submit: "Konto erstellen", have: "Sie haben bereits ein Konto?", signIn: "Anmelden",
+    benefits: ["Verlauf aller Ihrer Speedtests behalten", "Zwei Tests oder zwei Internetanbieter direkt vergleichen", "Ihren Anbieter bewerten und Bewertungen anderer Kunden lesen", "Für immer kostenlos, keine Werbung im Dashboard"],
+    claim: "Ihr letztes Testergebnis wird in Ihrem neuen Konto gespeichert.", doneTitle: "Konto erstellt!", doneText: "Wir haben einen Bestätigungslink an {email} gesendet. Klicken Sie darauf, um Ihre E-Mail-Adresse zu bestätigen.", mailFailed: "Ihr Konto funktioniert, aber die Bestätigungs-E-Mail konnte gerade nicht gesendet werden. Sie können sie über Ihr Dashboard erneut senden.", go: "Zu meinem Dashboard",
+  },
+  forgot: { title: "Passwort vergessen?", subtitle: "Geben Sie Ihre E-Mail-Adresse ein, und wir senden Ihnen einen Link zum Festlegen eines neuen Passworts.", submit: "Link zum Zurücksetzen senden", sentTitle: "Prüfen Sie Ihr Postfach", sent: "Falls ein Konto für {email} existiert, ist ein Link zum Zurücksetzen unterwegs. Er ist 1 Stunde gültig.", back: "Zurück zur Anmeldung" },
+  reset: { title: "Neues Passwort festlegen", subtitle: "Wählen Sie ein sicheres Passwort, das Sie nirgendwo sonst verwenden.", submit: "Neues Passwort speichern", invalid: "Dieser Link zum Zurücksetzen ist ungültig oder abgelaufen.", again: "Neuen Link anfordern" },
+  verify: { okTitle: "E-Mail bestätigt", okText: "Danke! Ihre E-Mail-Adresse ist bestätigt. Ihr Konto ist jetzt vollständig aktiv.", badTitle: "Link abgelaufen", badText: "Dieser Bestätigungslink ist ungültig, bereits verwendet oder abgelaufen. Melden Sie sich an und fordern Sie in Ihrem Dashboard einen neuen an.", dashboard: "Mein Dashboard öffnen", signIn: "Anmelden" },
+  dash: {
+    hello: "Hallo {name} 👋", subtitle: "Ihre Speedtests, Vergleiche und Bewertungen an einem Ort.", runTest: "Neuen Test starten",
+    tabs: { overview: "Übersicht", tests: "Meine Tests", compare: "Vergleichen", providers: "Anbieter", reviews: "Meine Bewertungen", settings: "Einstellungen" },
+    verifyBanner: "Bitte bestätigen Sie Ihre E-Mail-Adresse ({email}). Ihre Bewertungen werden veröffentlicht, sobald Ihre E-Mail-Adresse bestätigt ist.", resend: "E-Mail erneut senden", resent: "Bestätigungs-E-Mail gesendet.",
+    gateTitle: "Bestätigen Sie Ihre E-Mail-Adresse, um Ihr Dashboard zu öffnen", gateText: "Wir haben einen Bestätigungslink an {email} gesendet. Klicken Sie darauf, um Ihr Konto zu aktivieren – danach werden Ihre gespeicherten Tests, Vergleiche und Bewertungen freigeschaltet.", gateRefresh: "Ich habe meine E-Mail bestätigt", gateNotYet: "Noch nicht bestätigt. Öffnen Sie zuerst den Link in der E-Mail.", gateSpam: "Nicht gefunden? Prüfen Sie Ihren Spam- oder Werbeordner oder fordern Sie einen neuen Link an.", gateOther: "Anderes Konto verwenden",
+    stats: { tests: "Durchgeführte Tests", avgDown: "Ø Download", avgUp: "Ø Upload", avgPing: "Ø Ping", bestDown: "Bester Download" },
+    chartTitle: "Ihre Geschwindigkeit im Zeitverlauf", chartEmpty: "Führen Sie ein paar Tests durch, um Ihren Geschwindigkeitsverlauf zu sehen.", emptyTitle: "Noch keine Tests", emptyText: "Führen Sie angemeldet einen Speedtest durch – er wird hier automatisch gespeichert.", loading: "Wird geladen…",
+    latest: "Letzte Tests", viewAll: "Alle ansehen",
+  },
+  tests: {
+    date: "Datum", provider: "Anbieter", server: "Server", mode: "Typ", down: "Download", up: "Upload", ping: "Ping", actions: "Aktionen", remove: "Aus Verlauf entfernen", removeConfirm: "Diesen Test aus Ihrem Verlauf entfernen?",
+    compareSel: "Auswahl vergleichen", selectHint: "Wählen Sie zwei Tests aus, um sie zu vergleichen.", unknown: "Unbekannter Anbieter", modes: { full: "Vollständiger Test", download: "Download", upload: "Upload", ping: "Ping" }, count: "{n} Tests",
+  },
+  compare: {
+    title: "Zwei Tests vergleichen", subtitle: "Wählen Sie zwei beliebige Tests, zum Beispiel Ihre Verbindung zu Hause und im Büro oder zwei verschiedene Anbieter.", a: "Test A", b: "Test B", choose: "Test auswählen",
+    needTwo: "Für einen Vergleich brauchen Sie mindestens zwei gespeicherte Tests.", winner: "Besser", tie: "Gleich", faster: "{p} % schneller", lower: "{p} % niedriger", metric: "Messwert", overall: "Gesamtsieger", draw: "Unentschieden",
+    ratings: { excellent: "Hervorragend", good: "Gut", fair: "Ausreichend", slow: "Langsam" },
+  },
+  providers: { title: "Ihre Anbieter", subtitle: "Durchschnittswerte aus Ihren eigenen Tests plus die Community-Bewertung.", tests: "Tests", best: "Bester", community: "Community-Bewertung", reviewsN: "{n} Bewertungen", noReviews: "Noch keine Bewertungen", see: "Bewertungen ansehen", empty: "Ihre Anbieter erscheinen hier nach Ihrem ersten Test." },
+  reviews: { title: "Meine Bewertungen", empty: "Sie haben noch keinen Anbieter bewertet. Führen Sie einen Test durch und bewerten Sie Ihren Anbieter.", status: { pending: "Wartet auf E-Mail-Bestätigung", published: "Veröffentlicht", hidden: "Vom Moderator ausgeblendet" }, delete: "Bewertung löschen", deleteConfirm: "Diese Bewertung endgültig löschen?", view: "Ansehen" },
+  settings: {
+    profile: "Profil", profileText: "Ihr Name wird bei Bewertungen als Vorname + Initiale angezeigt.", save: "Änderungen speichern", saved: "Gespeichert.", email: "E-Mail", verified: "Bestätigt", notVerified: "Nicht bestätigt",
+    password: "Passwort", passwordText: "Wenn Sie Ihr Passwort ändern, werden Sie auf anderen Geräten abgemeldet.", change: "Passwort ändern", changed: "Passwort geändert.",
+    data: "Ihre Daten", dataText: "Laden Sie eine Kopie Ihres Profils, Ihrer Tests und Bewertungen herunter (JSON).", export: "Meine Daten exportieren",
+    danger: "Konto löschen", dangerText: "Löscht Ihr Konto und Ihre Bewertungen dauerhaft. Ihre Tests werden anonymisiert. Dies kann nicht rückgängig gemacht werden.", delete: "Mein Konto löschen", deleteConfirm: "Geben Sie zur Bestätigung Ihr Passwort ein", deleted: "Ihr Konto wurde gelöscht.", cancel: "Abbrechen",
+    memberSince: "Mitglied seit {date}",
+  },
+  prompt: {
+    title: "Ergebnis speichern & Anbieter vergleichen", text: "Erstellen Sie ein kostenloses Konto, um Ihren Testverlauf zu behalten, zwei Verbindungen zu vergleichen und das Beste aus Ihrem Internet herauszuholen.",
+    benefits: ["Testverlauf & Geschwindigkeitsdiagramme", "2 Tests oder Anbieter vergleichen", "Ihren Anbieter bewerten"], create: "Kostenloses Konto erstellen", signIn: "Anmelden", dismiss: "Schließen",
+    savedTitle: "In Ihrem Dashboard gespeichert", savedText: "Dieser Test ist in Ihrem Verlauf. Vergleichen Sie ihn mit einem anderen Test oder Anbieter.", viewTests: "Meine Tests", compare: "Vergleichen",
+  },
+};
+
+const tr: AccountMessages = {
+  nav: { signIn: "Giriş yap", createAccount: "Hesap oluştur", account: "Hesabım", dashboard: "Panel", myTests: "Testlerim", compare: "Karşılaştır", providers: "Sağlayıcılarım", reviews: "Yorumlarım", settings: "Ayarlar", signOut: "Çıkış yap" },
+  meta: { login: "Giriş yap", signup: "Ücretsiz hesabınızı oluşturun", forgot: "Şifremi unuttum", reset: "Yeni şifre belirleyin", verify: "E-postanızı doğrulayın", dashboard: "Panelim", desc: "TestSpeedInternet hesabınız: kayıtlı hız testleri, sağlayıcı karşılaştırmaları ve yorumlar." },
+  fields: {
+    name: "Ad soyad", namePh: "ör. Sara Benali", email: "E-posta adresi", emailPh: "siz@ornek.com", phone: "Telefon numarası", phonePh: "Telefon numarası",
+    country: "Ülke", countryAuto: "Otomatik algılandı, gerekirse değiştirin", password: "Şifre", passwordPh: "En az 8 karakter", newPassword: "Yeni şifre",
+    currentPassword: "Mevcut şifre", show: "Şifreyi göster", hide: "Şifreyi gizle", searchCountry: "Ülke veya kod arayın", noCountries: "Ülke bulunamadı", selectCountry: "Ülke seçin",
+    terms: "[Kullanım Koşulları](/terms) ve [Gizlilik Politikası](/privacy) metinlerini kabul ediyorum.", marketing: "Bana ara sıra ipuçları ve ürün haberleri gönderin (istediğiniz zaman abonelikten çıkabilirsiniz).", language: "E-posta dili",
+  },
+  strength: { label: "Şifre gücü", weak: "Zayıf", fair: "Orta", good: "İyi", strong: "Güçlü" },
+  errors: {
+    generic: "Bir sorun oluştu. Lütfen tekrar deneyin.", network: "Ağ hatası. Bağlantınızı kontrol edip tekrar deneyin.", name: "Lütfen adınızı ve soyadınızı girin.", email: "Lütfen geçerli bir e-posta adresi girin.",
+    phone: "Lütfen geçerli bir telefon numarası girin.", country: "Lütfen ülkenizi seçin.", short: "En az 8 karakter kullanın.", weak: "Harf ve en az bir rakam kullanın.", terms: "Devam etmek için lütfen koşulları kabul edin.",
+    captcha: "Lütfen insan doğrulamasını tamamlayın.", captchaFailed: "İnsan doğrulamasının süresi doldu. Lütfen tekrar yapın.", emailTaken: "Bu e-posta adresiyle zaten bir hesap var. Giriş yapmayı deneyin.",
+    badLogin: "E-posta veya şifre hatalı.", tooMany: "Çok fazla deneme yapıldı. Lütfen birkaç dakika bekleyip tekrar deneyin.", disabled: "Bu hesap devre dışı bırakıldı. Destek ekibiyle iletişime geçin.",
+    wrongPassword: "Mevcut şifreniz doğru değil.", tokenInvalid: "Bu bağlantı geçersiz veya süresi dolmuş.", notConfigured: "Hesaplar geçici olarak kullanılamıyor.",
+    unverified: "Lütfen önce e-posta adresinizi doğrulayın.",
+    mailFailed: "E-posta şu anda gönderilemedi. Lütfen daha sonra tekrar deneyin veya support@testspeedinternet.com adresine yazın.",
+  },
+  login: { title: "Tekrar hoş geldiniz", subtitle: "Kayıtlı testlerinizi görmek ve sağlayıcıları karşılaştırmak için giriş yapın.", submit: "Giriş yap", forgot: "Şifrenizi mi unuttunuz?", noAccount: "TestSpeedInternet'te yeni misiniz?", create: "Ücretsiz hesap oluşturun" },
+  signup: {
+    title: "Ücretsiz hesabınızı oluşturun", subtitle: "Her hız testinizi kaydedin, sağlayıcıları karşılaştırın ve diğer kullanıcılarla yorumlarınızı paylaşın.", submit: "Hesap oluştur", have: "Zaten hesabınız var mı?", signIn: "Giriş yap",
+    benefits: ["Tüm hız testlerinizin geçmişini saklayın", "İki testi veya iki internet sağlayıcısını yan yana karşılaştırın", "Sağlayıcınızı puanlayın ve diğer kullanıcıların yorumlarını okuyun", "Sonsuza kadar ücretsiz, panelinizde reklam yok"],
+    claim: "Son test sonucunuz yeni hesabınıza kaydedilecek.", doneTitle: "Hesap oluşturuldu!", doneText: "{email} adresine bir doğrulama bağlantısı gönderdik. E-posta adresinizi doğrulamak için bağlantıya tıklayın.", mailFailed: "Hesabınız çalışıyor, ancak doğrulama e-postası şu anda gönderilemedi. Panelinizden yeniden gönderebilirsiniz.", go: "Panelime git",
+  },
+  forgot: { title: "Şifrenizi mi unuttunuz?", subtitle: "E-posta adresinizi girin, size yeni şifre belirlemeniz için bir bağlantı gönderelim.", submit: "Sıfırlama bağlantısı gönder", sentTitle: "Gelen kutunuzu kontrol edin", sent: "{email} için bir hesap varsa sıfırlama bağlantısı yola çıktı. Bağlantı 1 saat geçerlidir.", back: "Girişe dön" },
+  reset: { title: "Yeni şifre belirleyin", subtitle: "Başka hiçbir yerde kullanmadığınız güçlü bir şifre seçin.", submit: "Yeni şifreyi kaydet", invalid: "Bu sıfırlama bağlantısı geçersiz veya süresi dolmuş.", again: "Yeni bağlantı iste" },
+  verify: { okTitle: "E-posta doğrulandı", okText: "Teşekkürler! E-posta adresiniz doğrulandı. Hesabınız artık tamamen aktif.", badTitle: "Bağlantının süresi doldu", badText: "Bu doğrulama bağlantısı geçersiz, daha önce kullanılmış veya süresi dolmuş. Giriş yapıp panelinizden yeni bir bağlantı isteyin.", dashboard: "Panelimi aç", signIn: "Giriş yap" },
+  dash: {
+    hello: "Merhaba {name} 👋", subtitle: "Hız testleriniz, karşılaştırmalarınız ve yorumlarınız tek bir yerde.", runTest: "Yeni test yap",
+    tabs: { overview: "Genel bakış", tests: "Testlerim", compare: "Karşılaştır", providers: "Sağlayıcılar", reviews: "Yorumlarım", settings: "Ayarlar" },
+    verifyBanner: "Lütfen e-posta adresinizi ({email}) doğrulayın. Yazdığınız yorumlar, e-postanız doğrulandıktan sonra yayınlanır.", resend: "E-postayı yeniden gönder", resent: "Doğrulama e-postası gönderildi.",
+    gateTitle: "Panelinizi açmak için e-postanızı doğrulayın", gateText: "{email} adresine bir doğrulama bağlantısı gönderdik. Hesabınızı etkinleştirmek için bağlantıya tıklayın; ardından kayıtlı testleriniz, karşılaştırmalarınız ve yorumlarınız açılır.", gateRefresh: "E-postamı doğruladım", gateNotYet: "Henüz doğrulanmadı. Önce e-postadaki bağlantıyı açın.", gateSpam: "Bulamıyor musunuz? Spam veya promosyonlar klasörünüze bakın ya da yeni bir bağlantı isteyin.", gateOther: "Başka bir hesap kullan",
+    stats: { tests: "Yapılan test", avgDown: "Ort. indirme", avgUp: "Ort. yükleme", avgPing: "Ort. ping", bestDown: "En iyi indirme" },
+    chartTitle: "Zaman içindeki hızınız", chartEmpty: "Hız eğilimini görmek için birkaç test yapın.", emptyTitle: "Henüz test yok", emptyText: "Giriş yapmışken bir hız testi yapın, buraya otomatik olarak kaydedilir.", loading: "Yükleniyor…",
+    latest: "Son testler", viewAll: "Tümünü gör",
+  },
+  tests: {
+    date: "Tarih", provider: "Sağlayıcı", server: "Sunucu", mode: "Tür", down: "İndirme", up: "Yükleme", ping: "Ping", actions: "İşlemler", remove: "Geçmişten kaldır", removeConfirm: "Bu test geçmişinizden kaldırılsın mı?",
+    compareSel: "Seçilenleri karşılaştır", selectHint: "Karşılaştırmak için iki test seçin.", unknown: "Bilinmeyen sağlayıcı", modes: { full: "Tam test", download: "İndirme", upload: "Yükleme", ping: "Ping" }, count: "{n} test",
+  },
+  compare: {
+    title: "İki testi karşılaştırın", subtitle: "İstediğiniz iki testi seçin; örneğin ev ve ofis bağlantınızı ya da iki farklı sağlayıcıyı.", a: "Test A", b: "Test B", choose: "Bir test seçin",
+    needTwo: "Karşılaştırma için en az iki kayıtlı test gerekir.", winner: "Daha iyi", tie: "Eşit", faster: "%{p} daha hızlı", lower: "%{p} daha düşük", metric: "Ölçüm", overall: "Genel kazanan", draw: "Berabere",
+    ratings: { excellent: "Mükemmel", good: "İyi", fair: "Orta", slow: "Yavaş" },
+  },
+  providers: { title: "Sağlayıcılarınız", subtitle: "Kendi testlerinizden elde edilen ortalamalar ve topluluk puanı.", tests: "test", best: "En iyi", community: "Topluluk puanı", reviewsN: "{n} yorum", noReviews: "Henüz yorum yok", see: "Yorumları gör", empty: "İlk testinizden sonra sağlayıcılarınız burada görünür." },
+  reviews: { title: "Yorumlarım", empty: "Henüz bir sağlayıcıyı değerlendirmediniz. Bir test yapın ve sağlayıcınızı puanlayın.", status: { pending: "E-posta doğrulaması bekleniyor", published: "Yayında", hidden: "Moderatör tarafından gizlendi" }, delete: "Yorumu sil", deleteConfirm: "Bu yorum kalıcı olarak silinsin mi?", view: "Görüntüle" },
+  settings: {
+    profile: "Profil", profileText: "Adınız yorumlarda ad + soyadın baş harfi olarak gösterilir.", save: "Değişiklikleri kaydet", saved: "Kaydedildi.", email: "E-posta", verified: "Doğrulandı", notVerified: "Doğrulanmadı",
+    password: "Şifre", passwordText: "Şifrenizi değiştirdiğinizde diğer cihazlardaki oturumlarınız kapatılır.", change: "Şifreyi değiştir", changed: "Şifre değiştirildi.",
+    data: "Verileriniz", dataText: "Profilinizin, testlerinizin ve yorumlarınızın bir kopyasını indirin (JSON).", export: "Verilerimi dışa aktar",
+    danger: "Hesabı sil", dangerText: "Hesabınızı ve yorumlarınızı kalıcı olarak siler. Testleriniz anonimleştirilir. Bu işlem geri alınamaz.", delete: "Hesabımı sil", deleteConfirm: "Onaylamak için şifrenizi girin", deleted: "Hesabınız silindi.", cancel: "İptal",
+    memberSince: "Üyelik tarihi: {date}",
+  },
+  prompt: {
+    title: "Bu sonucu kaydedin ve sağlayıcıları karşılaştırın", text: "Test geçmişinizi saklamak, iki bağlantıyı karşılaştırmak ve internetinizden en iyi şekilde yararlanmak için ücretsiz bir hesap oluşturun.",
+    benefits: ["Test geçmişi ve hız grafikleri", "2 testi veya sağlayıcıyı karşılaştırın", "Sağlayıcınızı değerlendirin"], create: "Ücretsiz hesap oluştur", signIn: "Giriş yap", dismiss: "Kapat",
+    savedTitle: "Panelinize kaydedildi", savedText: "Bu test geçmişinizde. Başka bir test veya sağlayıcıyla karşılaştırın.", viewTests: "Testlerim", compare: "Karşılaştır",
+  },
+};
+
 const ar: AccountMessages = {
   nav: { signIn: "تسجيل الدخول", createAccount: "إنشاء حساب", account: "حسابي", dashboard: "لوحة التحكم", myTests: "اختباراتي", compare: "مقارنة", providers: "مزوّدي", reviews: "تقييماتي", settings: "الإعدادات", signOut: "تسجيل الخروج" },
   meta: { login: "تسجيل الدخول", signup: "أنشئ حسابك المجاني", forgot: "نسيت كلمة المرور", reset: "كلمة مرور جديدة", verify: "تأكيد البريد الإلكتروني", dashboard: "لوحة التحكم", desc: "حسابك في TestSpeedInternet: الاختبارات المحفوظة ومقارنة المزوّدين والتقييمات." },
@@ -313,7 +437,7 @@ const ru: AccountMessages = {
   },
 };
 
-export const accountMessages: Record<Locale, AccountMessages> = { en, fr, es, ar, ru };
+export const accountMessages: Record<Locale, AccountMessages> = { en, fr, es, de, tr, ar, ru };
 
 /** Replace {key} placeholders. */
 export const fmt = (s: string, vars: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(vars[k] ?? ""));

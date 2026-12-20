@@ -568,6 +568,384 @@ const es: IpRiskMessages = {
   ],
 };
 
+const de: IpRiskMessages = {
+  meta: {
+    title: "IP-Risikowert: IP-Reputation, VPN & Proxy prüfen",
+    description:
+      "Prüfen Sie kostenlos Ihren IP-Risikowert. Sehen Sie, ob Ihre IP als Proxy, VPN, Tor oder Rechenzentrum markiert ist, mit Verbindungstyp und Betrugswert von 0–100.",
+    keywords: [
+      "ip risiko prüfen",
+      "ip reputation prüfen",
+      "ip blacklist check",
+      "ist meine ip auf einer blacklist",
+      "ip fraud score",
+      "vpn erkennung",
+      "proxy erkennung",
+      "ist meine ip sauber",
+      "ip adresse prüfen",
+      "ip reputation",
+    ],
+  },
+  breadcrumb: "IP-Risikowert",
+  hero: {
+    eyebrow: "IP-Reputation prüfen",
+    titleA: "Prüfen Sie Ihren",
+    titleB: "IP-Risikowert",
+    lead: "Sehen Sie sofort, ob Ihre IP-Adresse sauber ist oder als Proxy, VPN bzw. hohes Risiko markiert wird – mit einem Risikowert von 0–100 und Ihrem Verbindungstyp. Kostenlos und privat.",
+  },
+  widget: {
+    title: "IP-Sicherheitscheck",
+    checking: "Wird geprüft…",
+    checkingText: "Ihre IP-Reputation wird analysiert",
+    riskScore: "Risikowert",
+    scaleLow: "Sauber",
+    scaleHigh: "Hohes Risiko",
+    noScore: "Nicht bewertet",
+    levels: {
+      low: {
+        label: "Geringes Risiko",
+        blurb: "Diese IP sieht nach einer normalen Verbindung ohne nennenswerte Risikosignale aus. Die meisten Websites vertrauen ihr.",
+      },
+      medium: {
+        label: "Mittleres Risiko",
+        blurb: "Es wurden einige Risikosignale gefunden. Gelegentlich sehen Sie möglicherweise CAPTCHAs oder zusätzliche Prüfschritte.",
+      },
+      high: {
+        label: "Hohes Risiko",
+        blurb: "Es wurden starke Risikosignale gefunden. Manche Websites blockieren diese IP möglicherweise oder verlangen eine zusätzliche Verifizierung.",
+      },
+    },
+    flaggedBlurb: "Es wurde eine VPN-, Proxy- oder Tor-Verbindung erkannt. Viele Websites stufen diese IP daher als hohes Risiko ein.",
+    errorTitle: "Wir konnten diese IP nicht analysieren",
+    errorText: "Der Reputationsdienst hat nicht geantwortet. Bitte warten Sie einen Moment und versuchen Sie es erneut.",
+    retry: "Erneut versuchen",
+    ipLabel: "Geprüfte IP",
+    signalsTitle: "Geprüfte Signale",
+    status: { pass: "OK", warn: "Prüfen", fail: "Markiert", info: "Info" },
+    signals: {
+      type: {
+        label: "Verbindungstyp",
+        residential: "Private Breitband-IPs, die ein Endkunden-Anbieter vergibt, sind der vertrauenswürdigste Verbindungstyp.",
+        business: "Geschäftsanschlüssen wird im Allgemeinen vertraut, auch wenn sich viele Mitarbeitende eine IP teilen können.",
+        mobile: "Mobilfunk-IPs werden von vielen Nutzern gleichzeitig geteilt (CGNAT), daher behandeln Websites sie meist nachsichtig.",
+        hosting: "Hosting- und Rechenzentrums-IPs werden oft von Bots und Proxys genutzt, daher begegnen Websites ihnen mit mehr Misstrauen.",
+        vpn: "Diese Adresse gehört zu einem VPN-Dienst. Viele Websites prüfen VPN-Datenverkehr zusätzlich.",
+        tor: "Tor-Exit-Nodes sind öffentlich und anonym und werden häufig blockiert oder zusätzlich geprüft.",
+        proxy: "Diese Adresse ist dafür bekannt, als Proxy Datenverkehr für andere Nutzer weiterzuleiten.",
+        unknown: "Der Verbindungstyp dieser Adresse konnte nicht eingeordnet werden.",
+      },
+      vpn: {
+        label: "VPN / Proxy",
+        yes: "Erkannt",
+        no: "Nicht erkannt",
+        yesText: "Ihr Datenverkehr scheint über einen VPN- oder Proxy-Server statt direkt über Ihren Anbieter ins Internet zu gehen.",
+        noText: "Es wurde kein VPN oder Proxy erkannt. Ihr Datenverkehr scheint direkt von Ihrem Anbieter zu kommen.",
+      },
+      tor: {
+        label: "Tor-Exit-Node",
+        yes: "Ja",
+        no: "Nein",
+        yesText: "Diese IP ist ein Tor-Exit-Node – eines der stärksten Risikosignale für Websites.",
+        noText: "Diese IP ist nicht als Tor-Exit-Node gelistet.",
+      },
+      provider: {
+        label: "Netzbetreiber",
+        text: "Die Organisation, der dieser IP-Bereich gehört. Endkunden-Anbieter schneiden besser ab als Hosting-Unternehmen.",
+      },
+      location: {
+        label: "IP-Standort",
+        text: "Websites vergleichen ihn mit dem Land Ihres Kontos oder Ihrer Rechnungsadresse. Eine Abweichung kann zusätzliche Prüfungen auslösen.",
+      },
+    },
+    typeNames: {
+      residential: "Privatanschluss",
+      business: "Geschäftlich",
+      mobile: "Mobilfunk",
+      hosting: "Rechenzentrum",
+      vpn: "VPN",
+      tor: "Tor",
+      proxy: "Proxy",
+      unknown: "Unbekannt",
+    },
+    fullReport: "Vollständiger Risikobericht",
+    disclaimer: "Die Ergebnisse beruhen auf IP-Reputationsdaten von Drittanbietern und sind eine Schätzung, kein Urteil über Sie.",
+  },
+  links: {
+    details: "Alle IP-Details ansehen",
+    speed: "Internetgeschwindigkeit testen",
+  },
+  bands: {
+    kicker: "Bewertung",
+    title: "So lesen Sie Ihren IP-Risikowert",
+    lead: "Der Wert reicht von 0 (sauber) bis 100 (hohes Risiko). Das bedeuten die einzelnen Bereiche.",
+    items: [
+      { range: "0 – 33", label: "Geringes Risiko", desc: "Normaler Privat- oder Geschäftsanschluss ohne nennenswerte Missbrauchshistorie. Den meisten Websites vertrauenswürdig." },
+      { range: "34 – 66", label: "Mittleres Risiko", desc: "Einige Risikosignale, etwa eine geteilte oder Hosting-IP, gelegentliche Proxy-Nutzung oder ältere Missbrauchsmeldungen." },
+      { range: "67 – 100", label: "Hohes Risiko", desc: "Starke Proxy-, VPN-, Tor- oder Missbrauchssignale. Wird oft blockiert oder mit zusätzlichen Sicherheitsprüfungen belegt." },
+    ],
+  },
+  factors: {
+    kicker: "Signale",
+    title: "Was beeinflusst Ihren IP-Risikowert?",
+    lead: "Mehrere Signale entscheiden, ob eine IP-Adresse vertrauenswürdig oder riskant wirkt.",
+    items: [
+      {
+        title: "VPN- & Proxy-Nutzung",
+        text: "Datenverkehr über ein VPN, einen Proxy oder einen Tor-Exit-Node ist der häufigste Grund für einen höheren Risikowert einer IP.",
+      },
+      {
+        title: "Rechenzentrums-IPs",
+        text: "Adressen von Hosting- und Cloud-Anbietern erhalten höhere Werte als private Anschlüsse, weil dort häufig automatisierte Bots laufen.",
+      },
+      {
+        title: "Blacklists & früherer Missbrauch",
+        text: "Wurde eine IP (oder ihr Bereich) für Spam, Angriffe oder Betrug genutzt, kann sie auf Blacklists landen und eine Zeit lang markiert bleiben.",
+      },
+      {
+        title: "Bots & automatisierte Aktivität",
+        text: "Scraping, Credential Stuffing und andere automatisierte Aktivitäten von einer IP erhöhen ihr Reputationsrisiko.",
+      },
+      {
+        title: "Geteilte IPs",
+        text: "Mobilfunknetze und manche Anbieter bündeln viele Kunden hinter einer öffentlichen IP (CGNAT). Ein einziger missbräuchlicher Nutzer kann so alle betreffen, die sie teilen.",
+      },
+      {
+        title: "Standort-Konsistenz",
+        text: "Betrugserkennungssysteme vergleichen das Land der IP mit Ihrem Konto, Ihrer Karte oder Ihrer Zeitzone. Eine Abweichung beweist keinen Betrug, erhöht aber das Risiko.",
+      },
+    ],
+  },
+  tips: {
+    kicker: "Lösungen",
+    title: "So senken Sie einen hohen IP-Risikowert",
+    lead: "Wenn Websites Sie ständig blockieren oder CAPTCHAs anzeigen, helfen meist diese Schritte.",
+    steps: [
+      { title: "VPN oder Proxy ausschalten", text: "Trennen Sie die Verbindung und prüfen Sie erneut. Sinkt der Wert, lag es an der IP des VPN-Servers." },
+      { title: "Neue IP vom Anbieter holen", text: "Starten Sie Ihren Router neu, um eine neue dynamische IP zu erhalten, oder bitten Sie Ihren Anbieter um eine neue Adresse." },
+      { title: "Geräte scannen", text: "Malware oder ein kompromittiertes Gerät kann Spam oder Angriffe über Ihre IP versenden. Führen Sie auf jedem Gerät einen Sicherheitsscan durch." },
+      { title: "WLAN absichern", text: "Nutzen Sie WPA2 oder WPA3 mit einem starken Passwort, damit Nachbarn oder Fremde Ihre Verbindung nicht missbrauchen können." },
+      { title: "Entfernung beantragen", text: "Steht Ihre IP auf einer Blacklist, bieten die meisten Listen einen Antrag auf Entfernung an, sobald das Problem behoben ist." },
+    ],
+  },
+  faqTitle: "FAQ zum IP-Risikowert",
+  faqLead: "Antworten auf häufige Fragen zu IP-Reputation und Risikowerten.",
+  faq: [
+    {
+      q: "Was ist ein IP-Risikowert?",
+      a: "Ein IP-Risikowert ist eine Zahl von 0 bis 100, die schätzt, wie wahrscheinlich eine IP-Adresse mit Betrug, Bots, Proxys, VPNs oder früherem Missbrauch in Verbindung steht. Ein niedriger Wert bedeutet eine sauberere, vertrauenswürdigere Verbindung, ein hoher Wert mehr Risikosignale.",
+    },
+    {
+      q: "Was ist ein guter IP-Risikowert?",
+      a: "Ein Wert von 0–33 gilt als geringes Risiko und ist typisch für einen normalen privaten Internetanschluss. 34–66 ist mittleres Risiko, 67–100 hohes Risiko – solche IPs werden von Websites eher blockiert oder zusätzlich geprüft.",
+    },
+    {
+      q: "Warum wird meine IP als Proxy oder VPN markiert?",
+      a: "Wenn Sie über ein VPN, einen Proxy oder Tor verbunden sind, verlässt Ihr Datenverkehr das Netz über die IP dieses Dienstes, die erkannt und markiert wird. Auch Rechenzentrums- und Hosting-IPs werden häufig als Proxy eingestuft, selbst wenn Sie gar keinen nutzen.",
+    },
+    {
+      q: "Wie kann ich meinen IP-Risikowert senken?",
+      a: "Schalten Sie VPN oder Proxy aus, nutzen Sie einen normalen privaten Anschluss Ihres Anbieters und holen Sie sich eine neue IP (Router neu starten bei dynamischer IP oder Anbieter kontaktieren). Malwarefreie Geräte und der Verzicht auf missbräuchliche Aktivitäten halten Ihren Wert ebenfalls niedrig.",
+    },
+    {
+      q: "Ist ein hoher IP-Risikowert gefährlich für mich?",
+      a: "Nicht direkt. Er bedeutet vor allem, dass manche Websites und Dienste Sie blockieren, eine zusätzliche Verifizierung (etwa CAPTCHAs) verlangen oder den Zugang einschränken, weil sie die IP als riskanter einstufen. Ihre Identität verrät er nicht.",
+    },
+    {
+      q: "Warum prüfen Websites meine IP-Reputation?",
+      a: "Banken, Onlineshops, Streamingdienste und Login-Seiten nutzen die IP-Reputation, um Betrug, Fake-Konten und Bots zu stoppen. Mit einer sauberen IP kommen Sie problemlos durch, eine riskante kann CAPTCHAs, zusätzliche Verifizierung oder eine Sperre auslösen.",
+    },
+  ],
+};
+
+const tr: IpRiskMessages = {
+  meta: {
+    title: "IP Risk Puanı: IP İtibarı, VPN ve Proxy Kontrolü",
+    description:
+      "IP risk puanınızı ücretsiz kontrol edin. IP adresinizin proxy, VPN, Tor veya veri merkezi olarak işaretlenip işaretlenmediğini, bağlantı türünü ve 0-100 puanı görün.",
+    keywords: [
+      "ip risk puanı",
+      "ip itibar sorgulama",
+      "ip kara liste sorgulama",
+      "ip adresim kara listede mi",
+      "ip dolandırıcılık puanı",
+      "vpn tespiti",
+      "proxy tespiti",
+      "ip adresim temiz mi",
+      "ip adresi kontrol",
+      "ip adresi itibarı",
+    ],
+  },
+  breadcrumb: "IP Risk Puanı",
+  hero: {
+    eyebrow: "IP itibar kontrolü",
+    titleA: "IP risk puanınızı",
+    titleB: "kontrol edin",
+    lead: "IP adresinizin temiz mi yoksa proxy, VPN ya da yüksek riskli olarak mı işaretlendiğini 0-100 arası risk puanı ve bağlantı türünüzle anında görün. Ücretsiz ve gizli.",
+  },
+  widget: {
+    title: "IP güvenlik kontrolü",
+    checking: "Kontrol ediliyor…",
+    checkingText: "IP itibarınız analiz ediliyor",
+    riskScore: "Risk puanı",
+    scaleLow: "Temiz",
+    scaleHigh: "Yüksek risk",
+    noScore: "Puanlanmadı",
+    levels: {
+      low: {
+        label: "Düşük risk",
+        blurb: "Bu IP, dikkate değer risk sinyali olmayan normal bir bağlantı gibi görünüyor. Çoğu web sitesi ona güvenir.",
+      },
+      medium: {
+        label: "Orta risk",
+        blurb: "Bazı risk sinyalleri bulundu. Zaman zaman CAPTCHA veya ek doğrulama adımlarıyla karşılaşabilirsiniz.",
+      },
+      high: {
+        label: "Yüksek risk",
+        blurb: "Güçlü risk sinyalleri bulundu. Bazı web siteleri bu IP'yi engelleyebilir veya ek doğrulama isteyebilir.",
+      },
+    },
+    flaggedBlurb: "VPN, proxy veya Tor bağlantısı tespit edildi; bu nedenle birçok web sitesi bu IP'yi yüksek riskli kabul eder.",
+    errorTitle: "Bu IP'yi analiz edemedik",
+    errorText: "İtibar hizmeti yanıt vermedi. Lütfen biraz bekleyip tekrar deneyin.",
+    retry: "Tekrar dene",
+    ipLabel: "Kontrol edilen IP",
+    signalsTitle: "Kontrol ettiğimiz sinyaller",
+    status: { pass: "Geçti", warn: "İncele", fail: "İşaretli", info: "Bilgi" },
+    signals: {
+      type: {
+        label: "Bağlantı türü",
+        residential: "Bireysel bir internet sağlayıcının atadığı ev geniş bant IP'leri en güvenilir bağlantı türüdür.",
+        business: "Kurumsal bağlantılara genellikle güvenilir, ancak tek bir IP birçok çalışan tarafından paylaşılabilir.",
+        mobile: "Mobil operatör IP'leri aynı anda birçok kullanıcı tarafından paylaşılır (CGNAT), bu yüzden web siteleri onlara genellikle hoşgörülü davranır.",
+        hosting: "Hosting ve veri merkezi IP'leri sıklıkla botlar ve proxy'ler tarafından kullanılır, bu nedenle web siteleri onlara daha şüpheyle yaklaşır.",
+        vpn: "Bu adres bir VPN hizmetine ait. Birçok web sitesi VPN trafiği için ek kontroller uygular.",
+        tor: "Tor çıkış düğümleri herkese açık ve anonimdir; sıklıkla engellenir veya ek doğrulamaya tabi tutulur.",
+        proxy: "Bu adresin proxy olarak başka kullanıcıların trafiğini aktardığı biliniyor.",
+        unknown: "Bu adresin bağlantı türü sınıflandırılamadı.",
+      },
+      vpn: {
+        label: "VPN / proxy",
+        yes: "Tespit edildi",
+        no: "Tespit edilmedi",
+        yesText: "Trafiğiniz doğrudan internet sağlayıcınızdan değil, bir VPN veya proxy sunucusu üzerinden çıkıyor gibi görünüyor.",
+        noText: "VPN veya proxy tespit edilmedi. Trafiğiniz doğrudan sağlayıcınızdan geliyor gibi görünüyor.",
+      },
+      tor: {
+        label: "Tor çıkış düğümü",
+        yes: "Evet",
+        no: "Hayır",
+        yesText: "Bu IP bir Tor çıkış düğümüdür; web siteleri için en güçlü risk sinyallerinden biridir.",
+        noText: "Bu IP, Tor çıkış düğümü olarak listelenmemiş.",
+      },
+      provider: {
+        label: "Ağ sağlayıcı",
+        text: "Bu IP aralığının sahibi olan kuruluş. Bireysel internet sağlayıcıları, hosting şirketlerinden daha iyi puan alır.",
+      },
+      location: {
+        label: "IP konumu",
+        text: "Web siteleri bunu hesabınızın veya fatura adresinizin ülkesiyle karşılaştırır. Uyuşmazlık ek kontrolleri tetikleyebilir.",
+      },
+    },
+    typeNames: {
+      residential: "Ev",
+      business: "Kurumsal",
+      mobile: "Mobil",
+      hosting: "Veri merkezi",
+      vpn: "VPN",
+      tor: "Tor",
+      proxy: "Proxy",
+      unknown: "Bilinmiyor",
+    },
+    fullReport: "Tam risk raporu",
+    disclaimer: "Sonuçlar üçüncü taraf IP itibar verilerine dayanır ve sizin hakkınızda bir yargı değil, bir tahmindir.",
+  },
+  links: {
+    details: "Tüm IP ayrıntılarını görün",
+    speed: "İnternet hızınızı test edin",
+  },
+  bands: {
+    kicker: "Puan rehberi",
+    title: "IP risk puanınızı nasıl okursunuz?",
+    lead: "Puan 0 (temiz) ile 100 (yüksek risk) arasındadır. Her aralığın anlamı şöyle.",
+    items: [
+      { range: "0 – 33", label: "Düşük risk", desc: "Kayda değer kötüye kullanım geçmişi olmayan normal ev veya kurumsal bağlantı. Çoğu web sitesi tarafından güvenilir bulunur." },
+      { range: "34 – 66", label: "Orta risk", desc: "Paylaşılan veya hosting IP'si, hafif proxy kullanımı ya da eski kötüye kullanım bildirimleri gibi bazı risk sinyalleri." },
+      { range: "67 – 100", label: "Yüksek risk", desc: "Güçlü proxy, VPN, Tor veya kötüye kullanım sinyalleri. Sıklıkla engellenir veya ek güvenlik kontrolleri gösterilir." },
+    ],
+  },
+  factors: {
+    kicker: "Sinyaller",
+    title: "IP risk puanınızı neler etkiler?",
+    lead: "Bir IP adresinin güvenilir mi yoksa riskli mi göründüğünü birkaç sinyal belirler.",
+    items: [
+      {
+        title: "VPN ve proxy kullanımı",
+        text: "VPN, proxy veya Tor çıkış düğümü üzerinden yönlendirilen trafik, bir IP'nin daha yüksek risk puanı almasının en yaygın nedenidir.",
+      },
+      {
+        title: "Veri merkezi IP'leri",
+        text: "Hosting ve bulut sağlayıcılarına ait adresler, otomatik botlar sıklıkla orada çalıştığı için ev bağlantılarından daha yüksek puan alır.",
+      },
+      {
+        title: "Kara listeler ve geçmiş kötüye kullanım",
+        text: "Bir IP (veya aralığı) spam, saldırı ya da dolandırıcılık için kullanıldıysa kara listelere girebilir ve bir süre işaretli kalabilir.",
+      },
+      {
+        title: "Bot ve otomatik etkinlik",
+        text: "Bir IP'den gelen veri kazıma (scraping), kimlik bilgisi doldurma (credential stuffing) ve diğer otomatik davranışlar itibar riskini artırır.",
+      },
+      {
+        title: "Paylaşılan IP'ler",
+        text: "Mobil ağlar ve bazı sağlayıcılar birçok müşteriyi tek bir genel IP arkasında toplar (CGNAT); bu yüzden kötüye kullanan tek bir kullanıcı, IP'yi paylaşan herkesi etkileyebilir.",
+      },
+      {
+        title: "Konum tutarlılığı",
+        text: "Dolandırıcılık tespit sistemleri IP'nin ülkesini hesabınız, kartınız veya saat diliminizle karşılaştırır. Uyuşmazlık dolandırıcılık kanıtı değildir ama riski artırır.",
+      },
+    ],
+  },
+  tips: {
+    kicker: "Çözüm",
+    title: "Yüksek IP risk puanı nasıl düşürülür?",
+    lead: "Web siteleri sizi sürekli engelliyor veya CAPTCHA gösteriyorsa bu adımlar genellikle işe yarar.",
+    steps: [
+      { title: "VPN veya proxy'yi kapatın", text: "Bağlantıyı kesip tekrar kontrol edin. Puan düşerse sebep VPN sunucusunun IP'siydi." },
+      { title: "Sağlayıcınızdan yeni IP alın", text: "Yeni bir dinamik IP almak için modeminizi yeniden başlatın veya sağlayıcınızdan yeni bir adres isteyin." },
+      { title: "Cihazlarınızı tarayın", text: "Kötü amaçlı yazılım veya ele geçirilmiş bir cihaz, IP'niz üzerinden spam veya saldırı gönderebilir. Her cihazda güvenlik taraması yapın." },
+      { title: "WiFi'nizi güvenceye alın", text: "Komşuların veya yabancıların bağlantınızı kötüye kullanmaması için güçlü bir şifreyle WPA2 veya WPA3 kullanın." },
+      { title: "Listeden çıkarılma talep edin", text: "IP'niz bir kara listedeyse, sorun giderildikten sonra çoğu liste kaldırma talebi imkânı sunar." },
+    ],
+  },
+  faqTitle: "IP risk puanı hakkında SSS",
+  faqLead: "IP itibarı ve risk puanlarıyla ilgili sık sorulan sorulara yanıtlar.",
+  faq: [
+    {
+      q: "IP risk puanı nedir?",
+      a: "IP risk puanı, bir IP adresinin dolandırıcılık, botlar, proxy'ler, VPN'ler veya geçmiş kötüye kullanımla ne kadar ilişkili olabileceğini tahmin eden 0 ile 100 arasında bir sayıdır. Düşük puan daha temiz ve güvenilir bir bağlantı, yüksek puan ise daha fazla risk sinyali anlamına gelir.",
+    },
+    {
+      q: "İyi bir IP risk puanı nedir?",
+      a: "0–33 arası puan düşük risk kabul edilir ve normal bir ev internet bağlantısı için tipiktir. 34–66 orta risk, 67–100 ise yüksek risktir; bu IP'ler web siteleri tarafından daha sık engellenir veya ek güvenlik kontrollerine tabi tutulur.",
+    },
+    {
+      q: "IP'm neden proxy veya VPN olarak işaretleniyor?",
+      a: "VPN, proxy veya Tor üzerinden bağlıysanız trafiğiniz o hizmetin IP'sinden çıkar; bu IP tespit edilir ve işaretlenir. Veri merkezi ve hosting IP'leri de siz aktif olarak kullanmasanız bile sıklıkla proxy olarak etiketlenir.",
+    },
+    {
+      q: "IP risk puanımı nasıl düşürebilirim?",
+      a: "VPN veya proxy'yi kapatın, internet sağlayıcınızın normal ev bağlantısını kullanın ve yeni bir IP isteyin (dinamik IP için modeminizi yeniden başlatın veya sağlayıcınıza başvurun). Cihazlarınızı kötü amaçlı yazılımlardan arındırmak ve kötüye kullanım içeren etkinliklerden kaçınmak da puanınızı düşük tutar.",
+    },
+    {
+      q: "Yüksek IP risk puanı benim için tehlikeli mi?",
+      a: "Doğrudan değil. Esas olarak bazı web sitelerinin ve hizmetlerin IP'yi daha riskli gördüğü için sizi engelleyebileceği, ek doğrulama (CAPTCHA gibi) isteyebileceği veya erişimi kısıtlayabileceği anlamına gelir. Kimliğinizi ortaya çıkarmaz.",
+    },
+    {
+      q: "Web siteleri IP itibarımı neden kontrol ediyor?",
+      a: "Bankalar, online mağazalar, yayın hizmetleri ve giriş sayfaları; dolandırıcılığı, sahte hesapları ve botları durdurmak için IP itibarını kullanır. Temiz bir IP sorunsuz geçmenizi sağlarken riskli bir IP CAPTCHA, ek doğrulama veya engellemeye yol açabilir.",
+    },
+  ],
+};
+
 const ar: IpRiskMessages = {
   meta: {
     title: "درجة مخاطر IP: فحص سمعة عنوان IP وكشف VPN والبروكسي",
@@ -942,4 +1320,4 @@ const ru: IpRiskMessages = {
   ],
 };
 
-export const ipRiskMessages: Record<Locale, IpRiskMessages> = { en, fr, es, ar, ru };
+export const ipRiskMessages: Record<Locale, IpRiskMessages> = { en, fr, es, de, tr, ar, ru };

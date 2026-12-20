@@ -73,4 +73,32 @@ const ru: ChromeMessages = {
   adShort: "Реклама",
 };
 
-export const chromeMessages: Record<Locale, ChromeMessages> = { en, fr, es, ar, ru };
+const de: ChromeMessages = {
+  apps: {
+    heading: "Unsere Apps herunterladen",
+    googlePlayTop: "Jetzt bei",
+    appleTop: "Laden im",
+    amazonTop: "Erhältlich bei",
+    apkTop: "Direkt",
+    apkLabel: "APK herunterladen",
+    comingSoon: "Demnächst",
+  },
+  trustpilot: "Bewertungen auf Trustpilot",
+  adShort: "Anzeige",
+};
+
+const tr: ChromeMessages = {
+  apps: {
+    heading: "Uygulamalarımızı indirin",
+    googlePlayTop: "Hemen edinin",
+    appleTop: "Şuradan indirin:",
+    amazonTop: "Şurada mevcut:",
+    apkTop: "Doğrudan",
+    apkLabel: "APK indir",
+    comingSoon: "Çok yakında",
+  },
+  trustpilot: "Trustpilot yorumları",
+  adShort: "Reklam",
+};
+
+export const chromeMessages: Record<Locale, ChromeMessages> = { en, fr, es, de, tr, ar, ru };

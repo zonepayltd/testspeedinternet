@@ -167,4 +167,70 @@ const ru: NewsletterMessages = {
   },
 };
 
-export const newsletterMessages: Record<Locale, NewsletterMessages> = { en, fr, es, ar, ru };
+const de: NewsletterMessages = {
+  title: "Neue Speed-Ratgeber direkt in Ihr Postfach",
+  text: "Neue Artikel zu WLAN, Geschwindigkeit und Anbietern, etwa zweimal im Monat. Kein Spam, jederzeit abbestellbar.",
+  label: "E-Mail-Adresse",
+  placeholder: "sie@beispiel.de",
+  button: "Abonnieren",
+  sending: "Wird abonniert…",
+  consent: "Mit dem Abonnement stimmen Sie unserer {privacy} zu.",
+  privacy: "Datenschutzerklärung",
+  success: "Sie haben abonniert! Neue Ratgeber landen ab jetzt in Ihrem Postfach.",
+  already: "Sie haben bereits abonniert – danke fürs Lesen!",
+  errors: {
+    email: "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+    tooMany: "Zu viele Versuche. Bitte versuchen Sie es in ein paar Minuten erneut.",
+    generic: "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+  },
+  unsub: {
+    metaTitle: "Abmelden",
+    okTitle: "Sie wurden abgemeldet",
+    okText: "Sie erhalten unseren Newsletter nicht mehr. Sie können sich jederzeit über die Fußzeile jeder Seite wieder anmelden.",
+    badTitle: "Link ungültig",
+    badText: "Dieser Abmeldelink ist ungültig oder wurde bereits verwendet. Falls Sie weiterhin E-Mails von uns erhalten, antworten Sie einfach auf eine davon und wir tragen Sie aus.",
+    home: "Zurück zur Startseite",
+  },
+  mail: {
+    subject: "Willkommen beim TestSpeedInternet-Newsletter",
+    title: "Sie haben abonniert",
+    intro: "Danke für Ihr Abonnement! Etwa zweimal im Monat senden wir Ihnen unsere neuesten Ratgeber zu WLAN, Internetgeschwindigkeit und Anbietern.",
+    button: "Neueste Artikel lesen",
+    unsubscribe: "Keine E-Mails mehr erhalten? Abmelden",
+  },
+};
+
+const tr: NewsletterMessages = {
+  title: "Yeni hız rehberleri e-posta kutunuza gelsin",
+  text: "WiFi, internet hızı ve sağlayıcılar hakkında yeni yazılar, ayda yaklaşık iki kez. Spam yok, istediğiniz zaman abonelikten çıkabilirsiniz.",
+  label: "E-posta adresi",
+  placeholder: "siz@ornek.com",
+  button: "Abone ol",
+  sending: "Abone olunuyor…",
+  consent: "Abone olarak {privacy} metnimizi kabul etmiş olursunuz.",
+  privacy: "Gizlilik Politikası",
+  success: "Abone oldunuz! Yeni rehberler e-posta kutunuza gelecek.",
+  already: "Zaten abonesiniz, okuduğunuz için teşekkürler!",
+  errors: {
+    email: "Lütfen geçerli bir e-posta adresi girin.",
+    tooMany: "Çok fazla deneme yapıldı. Lütfen birkaç dakika sonra tekrar deneyin.",
+    generic: "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
+  },
+  unsub: {
+    metaTitle: "Abonelikten çık",
+    okTitle: "Abonelikten çıktınız",
+    okText: "Artık bültenimizi almayacaksınız. Dilediğiniz zaman herhangi bir sayfanın alt kısmından yeniden abone olabilirsiniz.",
+    badTitle: "Bağlantı geçersiz",
+    badText: "Bu abonelikten çıkma bağlantısı geçersiz veya daha önce kullanılmış. E-postalarımızı almaya devam ediyorsanız birini yanıtlayın, sizi listeden çıkaralım.",
+    home: "Ana sayfaya dön",
+  },
+  mail: {
+    subject: "TestSpeedInternet bültenine hoş geldiniz",
+    title: "Abone oldunuz",
+    intro: "Abone olduğunuz için teşekkürler! Ayda yaklaşık iki kez WiFi, internet hızı ve sağlayıcılar hakkındaki en yeni rehberlerimizi göndereceğiz.",
+    button: "En yeni yazıları okuyun",
+    unsubscribe: "Bu e-postaları istemiyor musunuz? Abonelikten çıkın",
+  },
+};
+
+export const newsletterMessages: Record<Locale, NewsletterMessages> = { en, fr, es, de, tr, ar, ru };

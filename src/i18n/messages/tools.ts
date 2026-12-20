@@ -1243,6 +1243,828 @@ const es: ToolsMessages = {
 };
 
 // ---------------------------------------------------------------------------
+// Deutsch
+// ---------------------------------------------------------------------------
+
+const deDownload: ToolPageMessages = {
+  meta: {
+    title: "Download Speedtest: Download Geschwindigkeit testen",
+    description:
+      "Kostenloser Download Speedtest: Messen Sie in Sekunden, wie schnell Sie Daten aus dem Internet laden, in Mbit/s und auf jedem Gerät. Genau, in Echtzeit, ohne App.",
+    keywords: [
+      "Download Speedtest",
+      "Download Geschwindigkeit testen",
+      "Download Geschwindigkeit messen",
+      "Downloadgeschwindigkeit",
+      "Internet Geschwindigkeit testen",
+      "Mbit/s Test",
+    ],
+  },
+  badge: "Kostenloser Download Speedtest",
+  titleLead: "Download",
+  titleHighlight: "Speedtest",
+  intro:
+    "Messen Sie Ihre tatsächliche Download-Geschwindigkeit in Megabit pro Sekunde (Mbit/s). Starten Sie den Test und sehen Sie, wie schnell Sie Daten für Streaming, Surfen, Gaming und Downloads empfangen.",
+  sectionsHeading: "Alles über die Download-Geschwindigkeit",
+  sectionsIntro: "Was die Download-Geschwindigkeit ist, was als gut gilt und wie wir sie messen.",
+  sections: [
+    {
+      title: "Was ist die Download-Geschwindigkeit?",
+      text: "Die Download-Geschwindigkeit gibt an, wie schnell Ihre Verbindung Daten aus dem Internet empfängt, gemessen in Mbit/s. Sie beeinflusst Streaming-Qualität, Ladezeiten von Webseiten, Datei-Downloads und Videoanrufe.",
+    },
+    {
+      title: "Was ist eine gute Download-Geschwindigkeit?",
+      text: "5–10 Mbit/s reichen zum Surfen, 25 Mbit/s für HD-Streaming, und ab 100 Mbit/s sind Sie ideal für 4K, Gaming und Haushalte mit vielen Geräten aufgestellt.",
+    },
+    {
+      title: "So messen wir",
+      text: "Wir bauen mehrere parallele Verbindungen zu einem nahegelegenen Server in einem globalen Netzwerk auf, übertragen einige Sekunden lang Daten und berechnen daraus Ihren tatsächlichen Download-Durchsatz in Mbit/s.",
+    },
+    {
+      title: "Tipps für ein genaues Ergebnis",
+      text: "Testen Sie wenn möglich per LAN-Kabel, pausieren Sie andere Downloads und Streams und lassen Sie diesen Tab während des Tests geöffnet, um das zuverlässigste Ergebnis zu erhalten.",
+    },
+  ],
+  table: {
+    title: "Benötigte Download-Geschwindigkeit nach Nutzung",
+    intro: "Typische Download-Geschwindigkeiten pro Gerät. Addieren Sie alles, was in Ihrem Haushalt gleichzeitig läuft.",
+    head: ["Nutzung", "Download-Geschwindigkeit"],
+    rows: [
+      ["E-Mail, Surfen, soziale Medien", "1–5 Mbit/s"],
+      ["Musik-Streaming", "1–2 Mbit/s"],
+      ["HD-Videoanrufe", "2–4 Mbit/s"],
+      ["HD-Video-Streaming (1080p)", "5–8 Mbit/s"],
+      ["4K-Streaming (Ultra HD)", "15–25 Mbit/s"],
+      ["Große Spiele und Dateien herunterladen", "100+ Mbit/s"],
+    ],
+  },
+  guide: {
+    title: "So verstehen Sie Ihr Download-Ergebnis",
+    paragraphs: [
+      "Die Download-Geschwindigkeit ist der Wert, mit dem die meisten Internettarife werben, und sie prägt den Großteil Ihres Online-Erlebnisses. Jede Webseite, jedes Video, jeder Song und jedes App-Update kommt per Download zu Ihnen. Eine höhere Download-Geschwindigkeit bedeutet also weniger Warten und bessere Videoqualität.",
+      "Ihr Ergebnis ist die Geschwindigkeit, die in diesem Moment an Ihrem Gerät ankommt. Sie kann unter Ihrem Tarif liegen, etwa wegen schwachem WLAN-Signal, anderen Geräten im Netz, einem älteren Router oder Computer, einem VPN oder Überlastung zu Stoßzeiten am Abend. Liegt das Ergebnis per Kabel dauerhaft unter 80 % Ihres Tarifs, sollten Sie das Ihrem Anbieter melden.",
+      "Um abzuschätzen, wie lange ein Download dauert: Geschwindigkeiten werden in Megabit angegeben, Dateigrößen in Megabyte. Teilen Sie Ihre Geschwindigkeit durch acht: 200 Mbit/s entsprechen etwa 25 MB pro Sekunde, ein 5-GB-Spiel ist unter idealen Bedingungen also in rund dreieinhalb Minuten geladen.",
+    ],
+  },
+  tips: {
+    title: "So erhöhen Sie Ihre Download-Geschwindigkeit",
+    items: [
+      "Verbinden Sie sich per LAN-Kabel oder gehen Sie näher an den Router.",
+      "Nutzen Sie das 5-GHz- oder 6-GHz-WLAN statt 2,4 GHz.",
+      "Pausieren Sie Cloud-Synchronisierung, Spiele-Updates und Streams auf anderen Geräten.",
+      "Starten Sie Router und Modem neu und halten Sie die Firmware aktuell.",
+      "Trennen Sie Ihr VPN, um die tatsächliche Geschwindigkeit Ihres Anbieters zu sehen.",
+      "Wechseln Sie zu einem schnelleren Tarif, wenn Ihr Haushalt regelmäßig mehr Bandbreite braucht.",
+    ],
+  },
+  faqHeading: "Häufige Fragen zur Download-Geschwindigkeit",
+  faqs: [
+    {
+      q: "Wie teste ich meine Download-Geschwindigkeit?",
+      a: "Klicken Sie einfach oben auf GO. Der Test misst Ihre Download-Geschwindigkeit in Mbit/s innerhalb weniger Sekunden. Für das genaueste Ergebnis schließen Sie andere Apps und testen per LAN-Kabel.",
+    },
+    {
+      q: "Warum ist meine Download-Geschwindigkeit langsamer als im Tarif angegeben?",
+      a: "WLAN-Störungen, Entfernung zum Router, alte Hardware, VPNs, Hintergrund-Downloads und Überlastung zu Stoßzeiten können die gemessene Download-Geschwindigkeit senken. Testen Sie per LAN-Kabel für das genaueste Ergebnis.",
+    },
+    {
+      q: "Was ist eine gute Download-Geschwindigkeit?",
+      a: "Für die meisten Haushalte sind 25–100 Mbit/s gut. Intensivnutzer, 4K-Streaming und Gaming profitieren von 100–500 Mbit/s, während für gelegentliches Surfen 5–10 Mbit/s genügen.",
+    },
+    {
+      q: "Sind 50 Mbit/s eine gute Download-Geschwindigkeit?",
+      a: "Ja, für ein bis drei Personen. 50 Mbit/s reichen gleichzeitig für HD- und einen 4K-Stream, Videoanrufe und Surfen. Größere Haushalte, die auf mehreren Bildschirmen gleichzeitig streamen, sind mit 100 Mbit/s oder mehr besser bedient.",
+    },
+    {
+      q: "Wie lange dauert der Download von 1 GB?",
+      a: "Bei 25 Mbit/s etwa 5,5 Minuten, bei 100 Mbit/s etwa 1,5 Minuten und bei 500 Mbit/s rund 16 Sekunden, sofern der Server mithält und nichts anderes Ihre Verbindung nutzt.",
+    },
+  ],
+};
+
+const deUpload: ToolPageMessages = {
+  meta: {
+    title: "Upload Speedtest: Upload Geschwindigkeit testen",
+    description:
+      "Kostenloser Upload Speedtest: Messen Sie, wie schnell Sie Daten ins Internet senden, in Mbit/s, für Videoanrufe, Backups, Streaming und Dateiaustausch. Genau und sofort.",
+    keywords: [
+      "Upload Speedtest",
+      "Upload Geschwindigkeit testen",
+      "Upload Geschwindigkeit messen",
+      "Uploadgeschwindigkeit",
+      "Internet Upload testen",
+      "Mbit/s Upload Test",
+    ],
+  },
+  badge: "Kostenloser Upload Speedtest",
+  titleLead: "Upload",
+  titleHighlight: "Speedtest",
+  intro:
+    "Messen Sie Ihre tatsächliche Upload-Geschwindigkeit in Megabit pro Sekunde (Mbit/s). Starten Sie den Test und sehen Sie, wie schnell Sie Daten für Videoanrufe, Cloud-Backups, Livestreams und Dateiaustausch ins Internet senden.",
+  sectionsHeading: "Alles über die Upload-Geschwindigkeit",
+  sectionsIntro: "Warum der Upload wichtig ist, was als gut gilt und warum er oft niedriger als der Download ist.",
+  sections: [
+    {
+      title: "Was ist die Upload-Geschwindigkeit?",
+      text: "Die Upload-Geschwindigkeit gibt an, wie schnell Ihre Verbindung Daten ins Internet sendet, gemessen in Mbit/s. Sie ist wichtig für Videoanrufe, das Hochladen von Inhalten, Online-Backups und Livestreams.",
+    },
+    {
+      title: "Was ist eine gute Upload-Geschwindigkeit?",
+      text: "3–5 Mbit/s reichen für Videoanrufe, 10 Mbit/s sind für die meisten Uploads komfortabel, und ab 20 Mbit/s sind Sie für Content Creator, Streamer und große Cloud-Backups gut gerüstet.",
+    },
+    {
+      title: "So messen wir",
+      text: "Wir senden einige Sekunden lang Daten über mehrere parallele Verbindungen an einen nahegelegenen Server in einem globalen Netzwerk und berechnen daraus Ihren tatsächlichen Upload-Durchsatz in Mbit/s.",
+    },
+    {
+      title: "Warum der Upload langsamer als der Download ist",
+      text: "Die meisten Kabel- und DSL-Tarife sind asymmetrisch: Sie bieten deutlich mehr Download als Upload, weil Menschen mehr herunterladen als senden. Glasfaseranschlüsse sind meist ausgeglichener.",
+    },
+  ],
+  table: {
+    title: "Benötigte Upload-Geschwindigkeit nach Nutzung",
+    intro: "Typische Upload-Geschwindigkeiten für gängige Aufgaben. Wer im Homeoffice arbeitet oder Inhalte erstellt, sollte sich am oberen Ende orientieren.",
+    head: ["Nutzung", "Upload-Geschwindigkeit"],
+    rows: [
+      ["E-Mail, Messenger, Social-Media-Posts", "1 Mbit/s"],
+      ["HD-Videoanrufe (Zoom, Teams, Meet)", "3–4 Mbit/s"],
+      ["Gruppenanrufe und Bildschirmfreigabe", "5–10 Mbit/s"],
+      ["Livestreaming in 1080p", "6–10 Mbit/s"],
+      ["Livestreaming in 4K", "20–40 Mbit/s"],
+      ["Große Cloud-Backups und Video-Uploads", "50+ Mbit/s"],
+    ],
+  },
+  guide: {
+    title: "So verstehen Sie Ihr Upload-Ergebnis",
+    paragraphs: [
+      "Der Upload bekommt weniger Aufmerksamkeit als der Download, entscheidet aber darüber, wie Sie in Videoanrufen aussehen und klingen, wie schnell Ihre Fotos in die Cloud synchronisiert werden und ob ein Livestream scharf bleibt. Telefonieren mehrere Personen im selben Haushalt gleichzeitig per Video, wird oft zuerst der Upload knapp.",
+      "Viele Kabel- und DSL-Tarife bieten zehnmal mehr Download als Upload, ein niedriger Upload-Wert ist also nicht unbedingt ein Fehler. Prüfen Sie die in Ihrem Vertrag angegebene Upload-Geschwindigkeit: Liegt Ihr Ergebnis per Kabel nahe daran, funktioniert Ihr Anschluss wie vereinbart. Glasfasertarife sind meist symmetrisch, mit gleichem Upload und Download.",
+      "Liegt Ihr Upload deutlich unter Ihrem Tarif, suchen Sie nach Geräten, die im Hintergrund Fotos oder Videos sichern, einem überlasteten WLAN oder einem alten Router. Ein Test per Kabel, während nichts anderes läuft, ist der schnellste Weg, die Ursache zu finden.",
+    ],
+  },
+  tips: {
+    title: "So verbessern Sie Ihre Upload-Geschwindigkeit",
+    items: [
+      "Nutzen Sie für Anrufe und Streaming eine LAN-Verbindung.",
+      "Pausieren Sie Cloud-Backups und Foto-Synchronisierung während der Arbeit.",
+      "Reduzieren Sie die Videoqualität anderer Anrufe oder Streams in Ihrem Haushalt.",
+      "Starten Sie Ihren Router neu und aktualisieren Sie die Firmware.",
+      "Fragen Sie Ihren Anbieter nach Tarifen mit mehr Upload oder wechseln Sie zu Glasfaser.",
+    ],
+  },
+  faqHeading: "Häufige Fragen zur Upload-Geschwindigkeit",
+  faqs: [
+    {
+      q: "Wie teste ich meine Upload-Geschwindigkeit?",
+      a: "Klicken Sie oben auf GO. Der Test misst Ihre Upload-Geschwindigkeit in Mbit/s innerhalb weniger Sekunden.",
+    },
+    {
+      q: "Was ist eine gute Upload-Geschwindigkeit?",
+      a: "5–10 Mbit/s reichen für die meisten Nutzer und Videoanrufe. Streamer, Content Creator und alle, die große Cloud-Backups machen, profitieren von 20 Mbit/s oder mehr.",
+    },
+    {
+      q: "Warum ist meine Upload-Geschwindigkeit so niedrig?",
+      a: "Viele Internettarife sind asymmetrisch und bieten bewusst deutlich weniger Upload als Download. WLAN, alte Hardware und Überlastung können ihn weiter senken. Ein Glasfasertarif bietet meist höhere Upload-Geschwindigkeiten.",
+    },
+    {
+      q: "Welche Upload-Geschwindigkeit brauche ich im Homeoffice?",
+      a: "Für E-Mails und gelegentliche Videoanrufe reichen 5 Mbit/s. Wenn Sie den Großteil des Tages in Videoanrufen sind, Ihren Bildschirm teilen oder große Dateien senden, planen Sie 10–20 Mbit/s pro Person im Homeoffice ein.",
+    },
+    {
+      q: "Welche Upload-Geschwindigkeit brauche ich zum Streamen auf Twitch oder YouTube?",
+      a: "Streaming-Plattformen empfehlen etwa 3–6 Mbit/s für 720p und 6–10 Mbit/s für 1080p bei 60 Bildern pro Sekunde. Planen Sie rund 30 % Reserve über Ihrer Stream-Bitrate ein, damit der Stream stabil bleibt.",
+    },
+  ],
+};
+
+const dePing: ToolPageMessages = {
+  meta: {
+    title: "Ping Test: Latenz & Jitter kostenlos online messen",
+    description:
+      "Kostenloser Ping Test: Messen Sie die Reaktionszeit (Ping) und den Jitter Ihrer Verbindung in Millisekunden, entscheidend für Gaming, Videoanrufe und Livestreams.",
+    keywords: [
+      "Ping Test",
+      "Latenz Test",
+      "Ping messen",
+      "Ping testen",
+      "Jitter Test",
+      "Internet Latenz messen",
+      "Ping und Latenz",
+    ],
+  },
+  badge: "Kostenloser Ping- & Latenztest",
+  titleLead: "Ping & Latenz",
+  titleHighlight: "Test",
+  intro:
+    "Messen Sie Ping und Jitter Ihrer Verbindung in Millisekunden (ms). Starten Sie den Test, um Ihre Latenz zu prüfen, also die Reaktionszeit, auf die es bei Online-Gaming, Videoanrufen und Livestreams am meisten ankommt.",
+  sectionsHeading: "Alles über Ping, Latenz und Jitter",
+  sectionsIntro: "Die zwei Werte, die bestimmen, wie reaktionsschnell sich Ihre Verbindung anfühlt.",
+  sections: [
+    {
+      title: "Was ist Ping bzw. Latenz?",
+      text: "Ping (Latenz) ist die Zeit, die Daten von Ihrem Gerät zu einem Server und zurück brauchen, gemessen in Millisekunden. Je niedriger, desto besser, denn dann reagiert alles schneller.",
+    },
+    {
+      title: "Was ist Jitter?",
+      text: "Jitter ist die Schwankung Ihres Pings über die Zeit. Hoher Jitter verursacht Lag-Spitzen, Ruckler in Videoanrufen und Rubber-Banding in Spielen, selbst wenn Ihre Geschwindigkeit gut aussieht.",
+    },
+    {
+      title: "Was ist ein guter Ping?",
+      text: "Unter 20 ms ist hervorragend, 20–50 ms ist gut für Gaming, 50–100 ms reicht zum Surfen, und über 150 ms können sich Echtzeit-Anwendungen träge anfühlen.",
+    },
+    {
+      title: "So senken Sie Ihren Ping",
+      text: "Nutzen Sie eine LAN-Verbindung, schließen Sie bandbreitenintensive Apps, wählen Sie nahe Spieleserver und vermeiden Sie WLAN-Störungen. Eine Kabelverbindung senkt Latenz und Jitter fast immer.",
+    },
+  ],
+  table: {
+    title: "Ping-Werte erklärt",
+    intro: "Wie sich verschiedene Ping-Werte in der Praxis anfühlen. Der Jitter sollte idealerweise unter 30 ms bleiben.",
+    head: ["Ping", "Was Sie erwartet"],
+    rows: [
+      ["0–20 ms", "Hervorragend: ideal für kompetitives Gaming"],
+      ["20–50 ms", "Sehr gut: flüssiges Gaming und Anrufe"],
+      ["50–100 ms", "Gut: ausreichend für Surfen, Streaming und Gelegenheitsspiele"],
+      ["100–150 ms", "Mittelmäßig: spürbare Verzögerung in Spielen und Anrufen"],
+      ["150+ ms", "Schlecht: Lag in Echtzeit-Anwendungen"],
+    ],
+  },
+  guide: {
+    title: "Warum der Ping beim Gaming wichtiger ist als die Geschwindigkeit",
+    paragraphs: [
+      "Online-Spiele und Videoanrufe tauschen ständig kleine Datenmengen aus. Sie brauchen kaum Bandbreite, aber die Daten müssen schnell ankommen. Deshalb fühlt sich eine 50-Mbit/s-Leitung mit 15 ms Ping oft besser an als eine 500-Mbit/s-Leitung mit 120 ms Ping.",
+      "Der Ping hängt vor allem von der Entfernung und dem Weg Ihrer Daten ab. Glasfaser und Kabel liefern meist die niedrigste Latenz, 4G und 5G liegen höher und schwanken stärker, und Satellitenverbindungen können viel Verzögerung verursachen. WLAN fügt einige Millisekunden und vor allem Jitter hinzu.",
+      "Unser Test sendet eine Reihe kleiner Anfragen an einen nahegelegenen Server und gibt die schnellste Antwort als Ping und die durchschnittliche Schwankung als Jitter aus. Ein weit entfernter Spieleserver zeigt einen höheren Ping als dieser Test, weil die Daten einen längeren Weg haben.",
+    ],
+  },
+  tips: {
+    title: "So reduzieren Sie Ping und Jitter",
+    items: [
+      "Verbinden Sie Konsole oder PC per LAN-Kabel mit dem Router.",
+      "Beenden Sie große Downloads, Uploads und 4K-Streams, während Sie spielen.",
+      "Wählen Sie Spieleserver in Ihrer eigenen Region.",
+      "Aktivieren Sie QoS oder einen Gaming-Modus am Router, falls vorhanden.",
+      "Starten Sie Ihren Router neu und ersetzen Sie ihn, wenn er schon mehrere Jahre alt ist.",
+      "Schalten Sie Ihr VPN aus, es sei denn, es leitet Sie zu einem näheren Server.",
+    ],
+  },
+  faqHeading: "Häufige Fragen zu Ping & Latenz",
+  faqs: [
+    {
+      q: "Wie teste ich meinen Ping?",
+      a: "Klicken Sie oben auf GO. Der Test misst Ihren Ping und Jitter in Millisekunden innerhalb weniger Sekunden.",
+    },
+    {
+      q: "Was ist ein guter Ping fürs Gaming?",
+      a: "Unter 20 ms ist hervorragend und 20–50 ms gut für Online-Gaming. Ab 100 ms bemerken Sie eventuell Lag, und über 150 ms fühlen sich schnelle Spiele träge an.",
+    },
+    {
+      q: "Was verursacht hohen Ping und Jitter?",
+      a: "WLAN-Störungen, große Entfernung zum Server, Netzwerküberlastung, alte Router und Hintergrund-Downloads erhöhen Ping und Jitter. Eine Kabelverbindung ist die wirksamste Lösung.",
+    },
+    {
+      q: "Ist Ping dasselbe wie Latenz?",
+      a: "Im Alltag ja. Latenz ist die Verzögerung, mit der Daten durch das Netzwerk reisen, und Ping ist das Werkzeug und der Messwert, mit dem man sie prüft, meist als Hin- und Rückweg in Millisekunden.",
+    },
+    {
+      q: "Senkt ein schnellerer Internettarif meinen Ping?",
+      a: "Nicht unbedingt. Mehr Bandbreite hilft, wenn Ihre Leitung ausgelastet ist, aber der Ping hängt vor allem von der Anschlussart, der Entfernung zum Server und Ihrem Heimnetz ab. Der Wechsel von WLAN zu Kabel bringt oft mehr als ein Tarif-Upgrade.",
+    },
+  ],
+};
+
+const deWifi: ToolPageMessages = {
+  meta: {
+    title: "WLAN Speedtest: WLAN Geschwindigkeit kostenlos testen",
+    description:
+      "Kostenloser WLAN Speedtest: Prüfen Sie Download, Upload und Ping Ihres WLANs in jedem Raum und finden Sie Funklöcher.",
+    keywords: [
+      "WLAN Speedtest",
+      "WLAN Geschwindigkeit testen",
+      "WLAN Test",
+      "WLAN Geschwindigkeit messen",
+      "WiFi Speedtest",
+      "Funkverbindung testen",
+    ],
+  },
+  badge: "Kostenloser WLAN Speedtest",
+  titleLead: "WLAN",
+  titleHighlight: "Speedtest",
+  intro:
+    "Testen Sie Ihre WLAN-Geschwindigkeit in Sekunden. Starten Sie den Test, um Download, Upload und Ping Ihres WLANs zu messen, und wiederholen Sie ihn in anderen Räumen, um Funklöcher und den besten Platz für Ihren Router zu finden.",
+  sectionsHeading: "Alles über die WLAN-Geschwindigkeit",
+  sectionsIntro: "So testen Sie Ihr Funknetz richtig und holen mehr Geschwindigkeit heraus.",
+  sections: [
+    {
+      title: "So testen Sie Ihre WLAN-Geschwindigkeit",
+      text: "Verbinden Sie sich mit Ihrem WLAN, klicken Sie auf GO und notieren Sie das Ergebnis. Wiederholen Sie den Test dann in verschiedenen Räumen, um die Signalstärke zu vergleichen und Schwachstellen in Ihrer Wohnung zu finden.",
+    },
+    {
+      title: "Warum ist mein WLAN langsamer als mein Tarif?",
+      text: "WLAN verliert durch Entfernung, Wände, Störungen anderer Geräte und ältere Router an Geschwindigkeit. Die Geschwindigkeit an Ihrem Gerät ist oft niedriger als die, die an Ihrem Modem ankommt.",
+    },
+    {
+      title: "WLAN oder Kabel",
+      text: "Eine LAN-Verbindung ist schneller und stabiler als WLAN. Liegt Ihr WLAN-Ergebnis deutlich unter dem Ergebnis per Kabel, liegt der Engpass an Ihrem WLAN, nicht an Ihrem Anbieter.",
+    },
+    {
+      title: "So verbessern Sie die WLAN-Geschwindigkeit",
+      text: "Gehen Sie näher an den Router, nutzen Sie das 5-GHz-Band, reduzieren Sie Störungen, aktualisieren Sie die Firmware oder ergänzen Sie ein Mesh-System bzw. einen Repeater für große Wohnungen und Funklöcher.",
+    },
+  ],
+  table: {
+    title: "WLAN-Frequenzbänder und Standards im Überblick",
+    intro: "Die tatsächlichen Geschwindigkeiten liegen unter den theoretischen Maximalwerten auf der Verpackung und sinken mit Entfernung und Wänden.",
+    head: ["Band oder Standard", "Am besten für"],
+    rows: [
+      ["2,4-GHz-Band", "Große Reichweite und Wände, aber langsamer und stärker ausgelastet"],
+      ["5-GHz-Band", "Deutlich schneller auf kurze bis mittlere Distanz"],
+      ["6-GHz-Band (WiFi 6E / 7)", "Sehr schnell, wenig Störungen, geringste Reichweite"],
+      ["WiFi 5 (802.11ac)", "Gut für Tarife bis einige hundert Mbit/s"],
+      ["WiFi 6 / 6E (802.11ax)", "Haushalte mit vielen Geräten, Gigabit-Tarife"],
+      ["WiFi 7 (802.11be)", "Multi-Gigabit-Tarife und neueste Geräte"],
+    ],
+  },
+  guide: {
+    title: "So holen Sie das Beste aus Ihrem WLAN heraus",
+    paragraphs: [
+      "Ihr Internettarif legt die maximale Geschwindigkeit fest, die bei Ihnen ankommt, aber das WLAN entscheidet, wie viel davon jedes Gerät erreicht. Wände, Decken, Spiegel, Aquarien und sogar Mikrowellen schwächen das Signal, und jeder zusätzliche Meter vom Router kostet Geschwindigkeit.",
+      "Führen Sie diesen Test zuerst direkt neben dem Router durch und dann in den Räumen, in denen Sie das Internet am meisten nutzen. Bricht die Geschwindigkeit in manchen Räumen stark ein, stellen Sie den Router an einen zentralen, erhöhten und freien Platz oder ergänzen Sie ein Mesh-System, damit jeder Raum ein starkes Signal hat.",
+      "Ältere Smartphones und Laptops unterstützen oft nur ältere WLAN-Standards und erreichen nicht die Geschwindigkeit eines modernen Routers. Ist ein Gerät am selben Ort deutlich langsamer als die anderen, liegt die Grenze beim Gerät, nicht bei Ihrer Verbindung.",
+    ],
+  },
+  tips: {
+    title: "Schnelle Lösungen für langsames WLAN",
+    items: [
+      "Stellen Sie den Router zentral, frei und erhöht auf.",
+      "Verbinden Sie sich mit dem 5-GHz- oder 6-GHz-Netz, wenn Sie in der Nähe des Routers sind.",
+      "Wechseln Sie den WLAN-Kanal, wenn viele Nachbarnetze in der Nähe sind.",
+      "Aktualisieren Sie die Router-Firmware und starten Sie ihn gelegentlich neu.",
+      "Nutzen Sie in großen Wohnungen ein Mesh-System oder einen kabelgebundenen Access Point.",
+      "Schließen Sie Fernseher, Konsolen und Desktop-PCs nach Möglichkeit per Kabel an.",
+    ],
+  },
+  faqHeading: "Häufige Fragen zur WLAN-Geschwindigkeit",
+  faqs: [
+    {
+      q: "Wie teste ich meine WLAN-Geschwindigkeit?",
+      a: "Verbinden Sie Ihr Gerät mit dem WLAN und klicken Sie oben auf GO. Der Test misst Download, Upload und Ping Ihres WLANs. Wiederholen Sie ihn in verschiedenen Räumen, um Ihre Abdeckung zu erfassen.",
+    },
+    {
+      q: "Was ist eine gute WLAN-Geschwindigkeit?",
+      a: "Das hängt von Ihrem Tarif ab, aber 25–100 Mbit/s über WLAN sind für die meisten Haushalte gut. Liegt Ihr WLAN-Ergebnis weit unter Ihrem Tarif oder Ihrer Kabelgeschwindigkeit, ist Ihr WLAN der Engpass.",
+    },
+    {
+      q: "Wie mache ich mein WLAN schneller?",
+      a: "Gehen Sie näher an den Router, wechseln Sie ins 5-GHz-Band, reduzieren Sie Störungen durch andere Geräte, aktualisieren Sie die Router-Firmware oder ergänzen Sie ein Mesh-Netz bzw. einen Repeater gegen Funklöcher.",
+    },
+    {
+      q: "Warum ist mein WLAN auf einem Gerät schnell und auf einem anderen langsam?",
+      a: "Geräte unterstützen unterschiedliche WLAN-Standards und Antennen. Ein älteres Smartphone oder Laptop kann selbst am selben Ort auf deutlich niedrigere Geschwindigkeiten begrenzt sein als ein aktuelles. Auch Hintergrund-Apps und Energiesparmodi können ein einzelnes Gerät ausbremsen.",
+    },
+    {
+      q: "Ist 2,4 GHz oder 5 GHz besser?",
+      a: "5 GHz ist schneller und weniger ausgelastet und daher im selben Raum oder in der Nähe die bessere Wahl. 2,4 GHz reicht weiter und durchdringt Wände leichter, daher kann es weit vom Router entfernt zuverlässiger sein.",
+    },
+  ],
+};
+
+const de: ToolsMessages = {
+  ui: {
+    highlights: ["Genaue Ergebnisse in Echtzeit", "Keine App nötig", "Funktioniert auf jedem Gerät"],
+    learnKicker: "Wissen",
+    tipsKicker: "Tipps",
+    faqKicker: "FAQ",
+    fullTest: "Vollständigen Internet-Speedtest starten",
+    guideLink: "Was ist eine gute Internetgeschwindigkeit?",
+    otherTitle: "Weitere kostenlose Tools",
+    otherIntro: "Testen Sie einen anderen Teil Ihrer Verbindung oder prüfen Sie Ihre IP-Adresse.",
+    open: "Tool öffnen",
+  },
+  directory: {
+    full: { title: "Internet Speedtest", text: "Download, Upload, Ping und Jitter in einem Test." },
+    download: { title: "Download Speedtest", text: "Wie schnell Sie Daten empfangen, in Mbit/s." },
+    upload: { title: "Upload Speedtest", text: "Wie schnell Sie Daten für Anrufe und Backups senden." },
+    ping: { title: "Ping- & Latenztest", text: "Reaktionszeit und Jitter in Millisekunden." },
+    wifi: { title: "WLAN Speedtest", text: "WLAN-Geschwindigkeit Raum für Raum prüfen." },
+    myIp: { title: "Wie ist meine IP?", text: "Ihre öffentliche IP-Adresse, Ihr Anbieter und Standort." },
+    ipRisk: { title: "IP-Risikobewertung", text: "Prüfen Sie, ob eine IP ein VPN, Proxy oder gemeldet ist." },
+  },
+  pages: { download: deDownload, upload: deUpload, ping: dePing, wifi: deWifi },
+};
+
+// ---------------------------------------------------------------------------
+// Türkçe
+// ---------------------------------------------------------------------------
+
+const trDownload: ToolPageMessages = {
+  meta: {
+    title: "İndirme Hızı Testi: İnternet Hızınızı Ücretsiz Ölçün",
+    description:
+      "Ücretsiz indirme hızı testi. İnternetten ne kadar hızlı veri indirdiğinizi her cihazda saniyeler içinde Mbps olarak ölçün. Doğru, anlık ve uygulama gerektirmez.",
+    keywords: [
+      "indirme hızı testi",
+      "indirme hızı ölçme",
+      "download hız testi",
+      "internet hız testi",
+      "hız testi",
+      "mbps testi",
+    ],
+  },
+  badge: "Ücretsiz indirme hızı testi",
+  titleLead: "İndirme",
+  titleHighlight: "Hızı Testi",
+  intro:
+    "Gerçek indirme hızınızı saniyede megabit (Mbps) olarak ölçün. Testi başlatın ve video izleme, gezinme, oyun ve indirmeler için internetten ne kadar hızlı veri aldığınızı görün.",
+  sectionsHeading: "İndirme hızı hakkında",
+  sectionsIntro: "İndirme hızı nedir, ne kadarı iyidir ve nasıl ölçüyoruz.",
+  sections: [
+    {
+      title: "İndirme hızı nedir?",
+      text: "İndirme hızı, bağlantınızın internetten ne kadar hızlı veri alabildiğini gösterir ve Mbps ile ölçülür. Video kalitesini, sayfaların yüklenmesini, dosya indirmelerini ve görüntülü görüşmeleri etkiler.",
+    },
+    {
+      title: "İyi bir indirme hızı ne kadardır?",
+      text: "İnternette gezinmek için 5–10 Mbps, HD video için 25 Mbps yeterlidir. 4K, oyun ve çok cihazlı kalabalık evler için 100 Mbps ve üzeri idealdir.",
+    },
+    {
+      title: "Nasıl ölçüyoruz?",
+      text: "Küresel bir ağdaki yakın bir sunucuya birden fazla paralel bağlantı açar, birkaç saniye boyunca veri aktarır ve gerçek indirme hızınızı Mbps olarak hesaplarız.",
+    },
+    {
+      title: "Doğru sonuç için ipuçları",
+      text: "Mümkünse kablolu bağlantıyla test edin, diğer indirmeleri ve yayınları durdurun ve en güvenilir sonuç için test sürerken bu sekmeyi açık tutun.",
+    },
+  ],
+  table: {
+    title: "Kullanıma göre gereken indirme hızı",
+    intro: "Cihaz başına gereken tipik indirme hızları. Evinizde aynı anda çalışan her şeyi toplayın.",
+    head: ["Kullanım", "İndirme hızı"],
+    rows: [
+      ["E-posta, internette gezinme, sosyal medya", "1–5 Mbps"],
+      ["Müzik dinleme", "1–2 Mbps"],
+      ["HD görüntülü görüşme", "2–4 Mbps"],
+      ["HD (1080p) video izleme", "5–8 Mbps"],
+      ["4K (Ultra HD) video izleme", "15–25 Mbps"],
+      ["Büyük oyun ve dosya indirme", "100+ Mbps"],
+    ],
+  },
+  guide: {
+    title: "İndirme sonucunuzu anlamak",
+    paragraphs: [
+      "İndirme hızı, internet paketlerinin çoğunun reklamını yaptığı ve internet deneyiminizin büyük kısmını belirleyen değerdir. Aldığınız her web sayfası, video, şarkı ve uygulama güncellemesi size indirme yoluyla ulaşır; bu yüzden daha yüksek indirme hızı daha az bekleme ve daha iyi video kalitesi demektir.",
+      "Sonucunuz, şu anda cihazınızda ölçülen hızdır. Wi-Fi sinyalinin gücü, bağlantıyı kullanan diğer cihazlar, modeminizin veya bilgisayarınızın yaşı, VPN ya da akşam yoğun saatlerdeki ağ trafiği nedeniyle paketinizden düşük olabilir. Kablolu bağlantıda sonuç sürekli olarak paketinizin %80'inin altındaysa bunu servis sağlayıcınıza bildirmeniz önerilir.",
+      "Bir indirmenin ne kadar süreceğini hesaplarken hızların megabit, dosya boyutlarının ise megabayt cinsinden verildiğini unutmayın. Hızınızı sekize bölün: 200 Mbps yaklaşık saniyede 25 MB eder; yani 5 GB'lık bir oyun ideal koşullarda yaklaşık üç buçuk dakikada iner.",
+    ],
+  },
+  tips: {
+    title: "İndirme hızınızı artırmanın yolları",
+    items: [
+      "Ethernet kablosuyla bağlanın veya modeme yaklaşın.",
+      "2,4 GHz yerine 5 GHz veya 6 GHz Wi-Fi bandını kullanın.",
+      "Diğer cihazlardaki bulut senkronizasyonunu, oyun güncellemelerini ve yayınları duraklatın.",
+      "Modeminizi yeniden başlatın ve yazılımını güncel tutun.",
+      "Servis sağlayıcınızın gerçek hızını görmek için VPN'i kapatın.",
+      "Eviniz düzenli olarak daha fazla bant genişliğine ihtiyaç duyuyorsa paketinizi yükseltin.",
+    ],
+  },
+  faqHeading: "İndirme hızı hakkında sık sorulan sorular",
+  faqs: [
+    {
+      q: "İndirme hızımı nasıl test ederim?",
+      a: "Yukarıdaki GO düğmesine basmanız yeterli. Test, indirme hızınızı birkaç saniye içinde Mbps olarak ölçer. En doğru sonuç için diğer uygulamaları kapatın ve kablolu bağlantıyla test edin.",
+    },
+    {
+      q: "İndirme hızım neden paketimden düşük?",
+      a: "Wi-Fi parazitleri, modeme uzaklık, eski donanım, VPN'ler, arka plandaki indirmeler ve yoğun saatlerdeki ağ trafiği ölçülen indirme hızınızı düşürebilir. En doğru sonuç için kablolu bağlantıyla test edin.",
+    },
+    {
+      q: "İyi bir indirme hızı ne kadardır?",
+      a: "Çoğu ev için 25–100 Mbps iyidir. Yoğun kullanıcılar, 4K izleme ve oyun 100–500 Mbps'den faydalanır; basit internet gezintisi için 5–10 Mbps yeterlidir.",
+    },
+    {
+      q: "50 Mbps iyi bir indirme hızı mı?",
+      a: "Evet, bir ila üç kişi için. 50 Mbps aynı anda HD ve bir 4K yayını, görüntülü görüşmeleri ve internette gezinmeyi karşılar. Aynı anda birden çok ekranda izleme yapan kalabalık evler 100 Mbps veya üzeriyle daha rahat eder.",
+    },
+    {
+      q: "1 GB indirmek ne kadar sürer?",
+      a: "Sunucunun hıza yetiştiği ve bağlantınızı başka hiçbir şeyin kullanmadığı varsayılırsa 25 Mbps'de yaklaşık 5,5 dakika, 100 Mbps'de yaklaşık 1,5 dakika, 500 Mbps'de ise 16 saniye civarında sürer.",
+    },
+  ],
+};
+
+const trUpload: ToolPageMessages = {
+  meta: {
+    title: "Yükleme Hızı Testi: Upload Hızınızı Ücretsiz Ölçün",
+    description:
+      "Ücretsiz yükleme hızı testi. Görüntülü görüşme, yedekleme, canlı yayın ve dosya paylaşımı için internete ne kadar hızlı veri gönderdiğinizi Mbps olarak anında ölçün.",
+    keywords: [
+      "yükleme hızı testi",
+      "upload hız testi",
+      "yükleme hızı ölçme",
+      "internet yükleme hızı",
+      "internet hız testi",
+      "mbps upload testi",
+    ],
+  },
+  badge: "Ücretsiz yükleme hızı testi",
+  titleLead: "Yükleme",
+  titleHighlight: "Hızı Testi",
+  intro:
+    "Gerçek yükleme hızınızı saniyede megabit (Mbps) olarak ölçün. Testi başlatın ve görüntülü görüşmeler, bulut yedekleme, canlı yayın ve dosya paylaşımı için internete ne kadar hızlı veri gönderdiğinizi görün.",
+  sectionsHeading: "Yükleme hızı hakkında",
+  sectionsIntro: "Yükleme hızı neden önemlidir, ne kadarı iyidir ve neden çoğu zaman indirmeden düşüktür.",
+  sections: [
+    {
+      title: "Yükleme hızı nedir?",
+      text: "Yükleme hızı, bağlantınızın internete ne kadar hızlı veri gönderebildiğini gösterir ve Mbps ile ölçülür. Görüntülü görüşmeler, içerik paylaşımı, çevrimiçi yedekleme ve canlı yayın için önemlidir.",
+    },
+    {
+      title: "İyi bir yükleme hızı ne kadardır?",
+      text: "Görüntülü görüşmeler için 3–5 Mbps yeterlidir, çoğu yükleme için 10 Mbps rahattır; içerik üreticileri, yayıncılar ve büyük bulut yedeklemeleri için 20 Mbps ve üzeri uygundur.",
+    },
+    {
+      title: "Nasıl ölçüyoruz?",
+      text: "Küresel bir ağdaki yakın bir sunucuya birkaç saniye boyunca birden fazla paralel bağlantı üzerinden veri gönderir ve gerçek yükleme hızınızı Mbps olarak hesaplarız.",
+    },
+    {
+      title: "Yükleme neden indirmeden yavaştır?",
+      text: "Kablo ve ADSL/VDSL paketlerinin çoğu asimetriktir: İnsanlar gönderdiklerinden çok daha fazlasını indirdiği için yüklemeye göre çok daha yüksek indirme hızı sunar. Fiber bağlantılar genellikle daha dengelidir.",
+    },
+  ],
+  table: {
+    title: "Kullanıma göre gereken yükleme hızı",
+    intro: "Yaygın işler için gereken tipik yükleme hızları. Uzaktan çalışanlar ve içerik üreticileri üst sınırı hedeflemelidir.",
+    head: ["Kullanım", "Yükleme hızı"],
+    rows: [
+      ["E-posta, mesajlaşma, sosyal medya paylaşımları", "1 Mbps"],
+      ["HD görüntülü görüşme (Zoom, Teams, Meet)", "3–4 Mbps"],
+      ["Grup görüşmeleri ve ekran paylaşımı", "5–10 Mbps"],
+      ["1080p canlı yayın", "6–10 Mbps"],
+      ["4K canlı yayın", "20–40 Mbps"],
+      ["Büyük bulut yedeklemeleri ve video yükleme", "50+ Mbps"],
+    ],
+  },
+  guide: {
+    title: "Yükleme sonucunuzu anlamak",
+    paragraphs: [
+      "Yükleme hızı indirmeye göre daha az ilgi görür, ancak görüntülü görüşmelerde nasıl görünüp duyulduğunuzu, fotoğraflarınızın buluta ne kadar hızlı senkronize olduğunu ve canlı yayının net kalıp kalmayacağını belirler. Aynı evde birkaç kişi aynı anda görüşme yaptığında ilk tükenen genellikle yükleme hızıdır.",
+      "Birçok kablo ve DSL paketi yüklemenin on katı indirme hızı sunar, dolayısıyla düşük yükleme değeri her zaman bir arıza anlamına gelmez. Sözleşmenizde yazan yükleme hızını kontrol edin: Kablolu sonucunuz buna yakınsa hattınız satıldığı gibi çalışıyordur. Fiber paketler genellikle simetriktir; yükleme ve indirme hızları eşittir.",
+      "Yükleme hızınız paketinizin çok altındaysa arka planda fotoğraf veya video yedekleyen cihazları, aşırı yüklenmiş bir Wi-Fi ağını ya da eski bir modemi kontrol edin. Başka hiçbir şey çalışmazken kabloyla test etmek, sorunun kaynağını bulmanın en hızlı yoludur.",
+    ],
+  },
+  tips: {
+    title: "Yükleme hızınızı artırmanın yolları",
+    items: [
+      "Görüşmeler ve canlı yayınlar için kablolu Ethernet bağlantısı kullanın.",
+      "Çalışırken bulut yedeklemeyi ve fotoğraf senkronizasyonunu duraklatın.",
+      "Evinizdeki diğer görüşme veya yayınların video kalitesini düşürün.",
+      "Modeminizi yeniden başlatın ve yazılımını güncelleyin.",
+      "Servis sağlayıcınıza daha yüksek yükleme hızlı paketleri sorun veya fibere geçin.",
+    ],
+  },
+  faqHeading: "Yükleme hızı hakkında sık sorulan sorular",
+  faqs: [
+    {
+      q: "Yükleme hızımı nasıl test ederim?",
+      a: "Yukarıdaki GO düğmesine basın. Test, yükleme hızınızı birkaç saniye içinde Mbps olarak ölçer.",
+    },
+    {
+      q: "İyi bir yükleme hızı ne kadardır?",
+      a: "Çoğu kullanıcı ve görüntülü görüşme için 5–10 Mbps yeterlidir. Yayıncılar, içerik üreticileri ve büyük bulut yedeklemeleri yapanlar 20 Mbps veya üzerinden faydalanır.",
+    },
+    {
+      q: "Yükleme hızım neden bu kadar düşük?",
+      a: "Birçok internet paketi asimetriktir ve bilinçli olarak indirmeden çok daha düşük yükleme hızı sunar. Wi-Fi, eski donanım ve ağ yoğunluğu bunu daha da düşürebilir. Fiber paketler genellikle daha yüksek yükleme hızı sunar.",
+    },
+    {
+      q: "Evden çalışmak için ne kadar yükleme hızı gerekir?",
+      a: "E-posta ve ara sıra görüntülü görüşme için 5 Mbps yeterlidir. Günün büyük kısmını görüntülü görüşmelerde geçiriyor, ekran paylaşıyor veya büyük dosyalar gönderiyorsanız evden çalışan kişi başına 10–20 Mbps hedefleyin.",
+    },
+    {
+      q: "Twitch veya YouTube'da yayın yapmak için ne kadar yükleme hızı gerekir?",
+      a: "Yayın platformları 720p için yaklaşık 3–6 Mbps, saniyede 60 karede 1080p için 6–10 Mbps önerir. Yayının kararlı kalması için yayın bit hızınızın yaklaşık %30 üzerinde pay bırakın.",
+    },
+  ],
+};
+
+const trPing: ToolPageMessages = {
+  meta: {
+    title: "Ping Testi: Gecikme ve Jitter'ı Ücretsiz Ölçün",
+    description:
+      "Ücretsiz ping ve gecikme testi. Bağlantınızın tepki süresini (ping) ve jitter değerini milisaniye olarak ölçün; oyun, görüntülü görüşme ve canlı yayın için kritik.",
+    keywords: [
+      "ping testi",
+      "ping ölçme",
+      "gecikme testi",
+      "ping test",
+      "jitter testi",
+      "internet gecikme testi",
+      "ping ve gecikme",
+    ],
+  },
+  badge: "Ücretsiz ping ve gecikme testi",
+  titleLead: "Ping ve Gecikme",
+  titleHighlight: "Testi",
+  intro:
+    "Bağlantınızın ping ve jitter değerlerini milisaniye (ms) olarak ölçün. Testi başlatın ve çevrimiçi oyun, görüntülü görüşme ve canlı yayın için en önemli tepki süresi olan gecikmenizi kontrol edin.",
+  sectionsHeading: "Ping, gecikme ve jitter hakkında",
+  sectionsIntro: "Bağlantınızın ne kadar hızlı tepki verdiğini belirleyen iki değer.",
+  sections: [
+    {
+      title: "Ping / gecikme nedir?",
+      text: "Ping (gecikme), verinin cihazınızdan bir sunucuya gidip geri dönmesi için geçen süredir ve milisaniye ile ölçülür. Ne kadar düşükse o kadar iyidir; her şey daha hızlı tepki verir.",
+    },
+    {
+      title: "Jitter nedir?",
+      text: "Jitter, ping değerinizin zaman içindeki dalgalanmasıdır. Yüksek jitter, hızınız iyi görünse bile ani takılmalara, görüntülü görüşmelerde donmalara ve oyunlarda geri ışınlanmaya yol açar.",
+    },
+    {
+      title: "İyi bir ping ne kadardır?",
+      text: "20 ms altı mükemmel, 20–50 ms oyun için iyi, 50–100 ms internette gezinmek için yeterlidir; 150 ms üzeri ise gerçek zamanlı uygulamalarda gecikmeli hissettirebilir.",
+    },
+    {
+      title: "Ping nasıl düşürülür?",
+      text: "Kablolu Ethernet bağlantısı kullanın, yoğun bant genişliği tüketen uygulamaları kapatın, yakın oyun sunucularını seçin ve Wi-Fi parazitlerinden kaçının. Kablolu bağlantı neredeyse her zaman gecikmeyi ve jitter'ı düşürür.",
+    },
+  ],
+  table: {
+    title: "Ping aralıkları açıklaması",
+    intro: "Farklı ping değerlerinin pratikte nasıl hissettirdiği. Jitter ideal olarak 30 ms'nin altında kalmalıdır.",
+    head: ["Ping", "Ne beklemelisiniz"],
+    rows: [
+      ["0–20 ms", "Mükemmel: rekabetçi oyunlar için ideal"],
+      ["20–50 ms", "Çok iyi: akıcı oyun ve görüşmeler"],
+      ["50–100 ms", "İyi: gezinme, video izleme ve gündelik oyunlar için yeterli"],
+      ["100–150 ms", "Orta: oyunlarda ve görüşmelerde fark edilir gecikme"],
+      ["150+ ms", "Zayıf: gerçek zamanlı uygulamalarda takılma"],
+    ],
+  },
+  guide: {
+    title: "Oyunlarda ping neden hızdan daha önemlidir?",
+    paragraphs: [
+      "Çevrimiçi oyunlar ve görüntülü görüşmeler sürekli küçük miktarda veri alışverişi yapar. Çok az bant genişliğine ihtiyaç duyarlar ama bu verinin hızlı ulaşması gerekir. Bu yüzden 15 ms ping'e sahip 50 Mbps'lik bir bağlantı, 120 ms ping'e sahip 500 Mbps'lik bir bağlantıdan çoğu zaman daha iyi hissettirir.",
+      "Ping büyük ölçüde mesafeye ve verinizin izlediği yola bağlıdır. Fiber ve kablo genellikle en düşük gecikmeyi sunar, 4G ve 5G daha yüksek ve değişkendir, uydu bağlantıları ise ciddi gecikme ekleyebilir. Wi-Fi birkaç milisaniye ve daha da önemlisi jitter ekler.",
+      "Testimiz yakın bir sunucuya bir dizi küçük istek gönderir; en hızlı yanıtı ping, ortalama dalgalanmayı ise jitter olarak raporlar. Size uzak bir oyun sunucusu, verinin daha uzun yol katetmesi nedeniyle bu testten daha yüksek ping gösterecektir.",
+    ],
+  },
+  tips: {
+    title: "Ping ve jitter nasıl azaltılır?",
+    items: [
+      "Konsolunuzu veya bilgisayarınızı Ethernet kablosuyla modeme bağlayın.",
+      "Oynarken büyük indirmeleri, yüklemeleri ve 4K yayınları durdurun.",
+      "Kendi bölgenizdeki oyun sunucularını seçin.",
+      "Modeminizde varsa QoS veya oyun modunu etkinleştirin.",
+      "Modeminizi yeniden başlatın; birkaç yaşındaysa yenisiyle değiştirin.",
+      "Sizi daha yakın bir sunucuya yönlendirmiyorsa VPN'i kapatın.",
+    ],
+  },
+  faqHeading: "Ping ve gecikme hakkında sık sorulan sorular",
+  faqs: [
+    {
+      q: "Ping değerimi nasıl test ederim?",
+      a: "Yukarıdaki GO düğmesine basın. Test, ping ve jitter değerlerinizi birkaç saniye içinde milisaniye olarak ölçer.",
+    },
+    {
+      q: "Oyun için iyi bir ping ne kadardır?",
+      a: "Çevrimiçi oyunlar için 20 ms altı mükemmel, 20–50 ms iyidir. 100 ms üzerinde gecikme fark edebilirsiniz; 150 ms üzerinde ise hızlı tempolu oyunlar tepkisiz hissettirir.",
+    },
+    {
+      q: "Yüksek ping ve jitter'a ne sebep olur?",
+      a: "Wi-Fi parazitleri, sunucuya uzak mesafe, ağ yoğunluğu, eski modemler ve arka plandaki indirmeler ping ve jitter'ı artırır. En etkili çözüm kablolu bağlantıdır.",
+    },
+    {
+      q: "Ping ile gecikme aynı şey mi?",
+      a: "Günlük kullanımda evet. Gecikme, verinin ağ üzerinden iletilirken yaşadığı beklemedir; ping ise bunu kontrol etmek için kullanılan araç ve ölçümdür, genellikle milisaniye cinsinden gidiş-dönüş süresi olarak verilir.",
+    },
+    {
+      q: "Daha hızlı bir internet paketi ping'imi düşürür mü?",
+      a: "Her zaman değil. Hattınız yoğunsa daha fazla bant genişliği işe yarar, ancak ping esas olarak bağlantı türüne, sunucuya olan mesafeye ve ev ağınıza bağlıdır. Wi-Fi'dan kabloya geçmek çoğu zaman paket yükseltmekten daha fazla fayda sağlar.",
+    },
+  ],
+};
+
+const trWifi: ToolPageMessages = {
+  meta: {
+    title: "WiFi Hız Testi: Kablosuz İnternet Hızınızı Ölçün",
+    description:
+      "Ücretsiz WiFi hız testi. Her cihazda ve her odada kablosuz indirme, yükleme hızınızı ve ping'inizi ölçün. Zayıf noktaları bulun ve Wi-Fi'nızın yeterli olup olmadığını görün.",
+    keywords: [
+      "wifi hız testi",
+      "kablosuz hız testi",
+      "wifi hızı ölçme",
+      "wifi testi",
+      "internet hız testi",
+      "kablosuz internet testi",
+    ],
+  },
+  badge: "Ücretsiz WiFi hız testi",
+  titleLead: "WiFi",
+  titleHighlight: "Hız Testi",
+  intro:
+    "Kablosuz internet hızınızı saniyeler içinde test edin. Testi başlatarak Wi-Fi indirme hızınızı, yükleme hızınızı ve ping'inizi ölçün; ardından diğer odalarda tekrarlayarak zayıf noktaları ve modeminiz için en iyi yeri bulun.",
+  sectionsHeading: "WiFi hızı hakkında",
+  sectionsIntro: "Kablosuz ağınızı doğru şekilde test etmenin ve ondan daha fazla hız almanın yolları.",
+  sections: [
+    {
+      title: "WiFi hızınızı nasıl test edersiniz?",
+      text: "Wi-Fi ağınıza bağlanın, GO'ya basın ve sonucu not edin. Ardından testi farklı odalarda tekrarlayarak sinyal gücünü karşılaştırın ve evinizdeki zayıf noktaları bulun.",
+    },
+    {
+      title: "WiFi'ım neden paketimden yavaş?",
+      text: "Wi-Fi; mesafe, duvarlar, diğer cihazlardan gelen parazit ve eski modemler nedeniyle hız kaybeder. Cihazınızdaki hız, çoğu zaman modeminize ulaşan hızdan düşüktür.",
+    },
+    {
+      title: "WiFi mi kablolu mu?",
+      text: "Kablolu Ethernet bağlantısı Wi-Fi'dan daha hızlı ve kararlıdır. Wi-Fi sonucunuz kablolu sonucunuzdan çok düşükse darboğaz servis sağlayıcınızda değil, kablosuz kurulumunuzdadır.",
+    },
+    {
+      title: "WiFi hızı nasıl artırılır?",
+      text: "Modeme yaklaşın, 5 GHz bandını kullanın, parazitleri azaltın, yazılımı güncelleyin veya büyük evler ve zayıf noktalar için mesh sistem ya da sinyal güçlendirici ekleyin.",
+    },
+  ],
+  table: {
+    title: "Bir bakışta WiFi bantları ve standartları",
+    intro: "Gerçek hızlar, kutunun üzerinde yazan teorik maksimum değerlerden düşüktür ve mesafe ile duvarlarla birlikte azalır.",
+    head: ["Bant veya standart", "En uygun kullanım"],
+    rows: [
+      ["2,4 GHz bandı", "Uzun menzil ve duvarlar için, ancak daha yavaş ve daha kalabalık"],
+      ["5 GHz bandı", "Kısa ve orta mesafede çok daha hızlı"],
+      ["6 GHz bandı (WiFi 6E / 7)", "Çok hızlı, az parazit, en kısa menzil"],
+      ["WiFi 5 (802.11ac)", "Birkaç yüz Mbps'ye kadar paketler için iyi"],
+      ["WiFi 6 / 6E (802.11ax)", "Çok cihazlı kalabalık evler, gigabit paketler"],
+      ["WiFi 7 (802.11be)", "Multi-gigabit paketler ve en yeni cihazlar"],
+    ],
+  },
+  guide: {
+    title: "WiFi'ınızdan en iyi verimi almak",
+    paragraphs: [
+      "İnternet paketiniz evinize ulaşan maksimum hızı belirler, ancak bunun ne kadarının her cihaza ulaşacağına Wi-Fi karar verir. Duvarlar, zeminler, aynalar, akvaryumlar ve hatta mikrodalga fırınlar sinyali zayıflatır; modemden uzaklaştığınız her metre hız kaybettirir.",
+      "Bu testi önce modemin hemen yanında, ardından interneti en çok kullandığınız odalarda yapın. Bazı odalarda hız ciddi şekilde düşüyorsa modemi merkezi, yüksek ve açık bir yere taşıyın veya her odada güçlü sinyal olması için bir mesh sistem ekleyin.",
+      "Eski telefonlar ve dizüstü bilgisayarlar yalnızca eski Wi-Fi standartlarını destekleyebilir ve modern bir modemin hızlarına ulaşamaz. Aynı yerde bir cihaz diğerlerinden çok daha yavaşsa sınır bağlantınızda değil, cihazdadır.",
+    ],
+  },
+  tips: {
+    title: "Yavaş WiFi için hızlı çözümler",
+    items: [
+      "Modemi merkezi, açık ve yüksek bir konuma yerleştirin.",
+      "Modeme yakınken 5 GHz veya 6 GHz ağına bağlanın.",
+      "Yakında çok sayıda komşu ağı varsa Wi-Fi kanalını değiştirin.",
+      "Modem yazılımını güncelleyin ve ara sıra yeniden başlatın.",
+      "Büyük evlerde mesh sistem veya kablolu erişim noktası kullanın.",
+      "Mümkünse televizyon, konsol ve masaüstü bilgisayarları kabloyla bağlayın.",
+    ],
+  },
+  faqHeading: "WiFi hızı hakkında sık sorulan sorular",
+  faqs: [
+    {
+      q: "WiFi hızımı nasıl test ederim?",
+      a: "Cihazınızı Wi-Fi'a bağlayın ve yukarıdaki GO düğmesine basın. Test, kablosuz indirme, yükleme ve ping değerlerinizi ölçer. Kapsama alanınızı görmek için farklı odalarda tekrarlayın.",
+    },
+    {
+      q: "İyi bir WiFi hızı ne kadardır?",
+      a: "Paketinize bağlıdır, ancak çoğu ev için Wi-Fi üzerinden 25–100 Mbps iyidir. Wi-Fi sonucunuz paketinizin veya kablolu hızınızın çok altındaysa darboğaz kablosuz kurulumunuzdur.",
+    },
+    {
+      q: "WiFi'ımı nasıl hızlandırabilirim?",
+      a: "Modeme yaklaşın, 5 GHz bandına geçin, diğer cihazlardan gelen parazitleri azaltın, modem yazılımını güncelleyin veya zayıf noktaları kapsamak için mesh ağ ya da sinyal güçlendirici ekleyin.",
+    },
+    {
+      q: "WiFi'ım neden bir cihazda hızlı, diğerinde yavaş?",
+      a: "Cihazlar farklı Wi-Fi standartlarını ve antenleri destekler. Eski bir telefon veya dizüstü bilgisayar, aynı yerde bile yeni bir cihazdan çok daha düşük hızlarla sınırlı kalabilir. Arka plandaki uygulamalar ve pil tasarrufu modları da tek bir cihazı yavaşlatabilir.",
+    },
+    {
+      q: "2,4 GHz mi 5 GHz mi daha iyi?",
+      a: "5 GHz daha hızlı ve daha az kalabalıktır; bu yüzden aynı odada veya yakında daha iyi bir seçimdir. 2,4 GHz daha uzağa ulaşır ve duvarları daha kolay geçer, bu nedenle modemden uzakta daha güvenilir olabilir.",
+    },
+  ],
+};
+
+const tr: ToolsMessages = {
+  ui: {
+    highlights: ["Anlık ve doğru sonuçlar", "Uygulama gerekmez", "Her cihazda çalışır"],
+    learnKicker: "Öğrenin",
+    tipsKicker: "İpuçları",
+    faqKicker: "SSS",
+    fullTest: "Tam internet hız testini başlat",
+    guideLink: "İyi bir internet hızı ne kadardır?",
+    otherTitle: "Diğer ücretsiz araçlar",
+    otherIntro: "Bağlantınızın başka bir yönünü test edin veya IP adresinizi kontrol edin.",
+    open: "Aracı aç",
+  },
+  directory: {
+    full: { title: "İnternet Hız Testi", text: "İndirme, yükleme, ping ve jitter tek testte." },
+    download: { title: "İndirme Hızı Testi", text: "Ne kadar hızlı veri aldığınız, Mbps olarak." },
+    upload: { title: "Yükleme Hızı Testi", text: "Görüşme ve yedekleme için ne kadar hızlı veri gönderdiğiniz." },
+    ping: { title: "Ping ve Gecikme Testi", text: "Milisaniye cinsinden tepki süresi ve jitter." },
+    wifi: { title: "WiFi Hız Testi", text: "Kablosuz hızı oda oda kontrol edin." },
+    myIp: { title: "IP Adresim Nedir", text: "Genel IP adresiniz, servis sağlayıcınız ve konumunuz." },
+    ipRisk: { title: "IP Risk Puanı", text: "Bir IP'nin VPN, proxy veya işaretli olup olmadığını kontrol edin." },
+  },
+  pages: { download: trDownload, upload: trUpload, ping: trPing, wifi: trWifi },
+};
+
+// ---------------------------------------------------------------------------
 // العربية
 // ---------------------------------------------------------------------------
 
@@ -2070,4 +2892,4 @@ const ru: ToolsMessages = {
   pages: { download: ruDownload, upload: ruUpload, ping: ruPing, wifi: ruWifi },
 };
 
-export const toolsMessages: Record<Locale, ToolsMessages> = { en, fr, es, ar, ru };
+export const toolsMessages: Record<Locale, ToolsMessages> = { en, fr, es, de, tr, ar, ru };

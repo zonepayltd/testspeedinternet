@@ -312,6 +312,212 @@ const es: HowItWorksMessages = {
   },
 };
 
+const de: HowItWorksMessages = {
+  meta: {
+    title: "So funktioniert unser Internet Speedtest",
+    description:
+      "Erfahren Sie, wie unser Internet Speedtest funktioniert: So messen wir Download, Upload, Ping und Jitter mit globalen Servern und parallelen Verbindungen.",
+    keywords: [
+      "wie funktioniert ein speedtest",
+      "internetgeschwindigkeit messen",
+      "wie wird internetgeschwindigkeit gemessen",
+      "download upload ping erklärt",
+      "speedtest methodik",
+    ],
+  },
+  hero: {
+    eyebrow: "So funktioniert's",
+    titleLead: "So misst unser Speedtest",
+    titleHighlight: "Ihre Verbindung",
+    intro:
+      "Ein einfacher, transparenter Ablauf, der Download, Upload, Ping und Jitter in weniger als einer Minute direkt in Ihrem Browser prüft.",
+  },
+  stepsTitle: "Was passiert, wenn Sie auf GO drücken",
+  stepsIntro: "Der Test läuft in fünf Phasen ab. Jede misst einen anderen Aspekt Ihrer Verbindung.",
+  stepLabel: "Schritt",
+  steps: [
+    {
+      title: "Sie drücken auf GO",
+      text: "Der Test startet sofort in Ihrem Browser. Sie müssen nichts installieren und kein Konto anlegen.",
+    },
+    {
+      title: "Wir messen Ping und Jitter",
+      text: "Zuerst senden wir eine Reihe kleiner Anfragen an einen Server in Ihrer Nähe. Die schnellste Antwortzeit ist Ihr Ping, die Schwankung zwischen den Anfragen Ihr Jitter – beides in Millisekunden.",
+    },
+    {
+      title: "Wir testen die Download-Geschwindigkeit",
+      text: "Wir öffnen mehrere parallele Verbindungen und laden einige Sekunden lang Daten herunter. Dabei messen wir, wie schnell Ihre Verbindung Daten empfängt – in Mbit/s.",
+    },
+    {
+      title: "Wir testen die Upload-Geschwindigkeit",
+      text: "Anschließend senden wir Daten in die andere Richtung, um zu messen, wie schnell Ihre Verbindung hochladen kann – ebenfalls über mehrere parallele Datenströme.",
+    },
+    {
+      title: "Sie erhalten Ihre Ergebnisse",
+      text: "Wir berechnen Ihren tatsächlichen Datendurchsatz und zeigen Download, Upload, Ping und Jitter zusammen mit Ihrem Anbieter und Ihrem ungefähren Standort an.",
+    },
+  ],
+  detailsTitle: "Für genaue Ergebnisse entwickelt",
+  detailsIntro: "Dieselben Verfahren, auf die professionelle Speedtests setzen – ohne Geheimnisse.",
+  details: [
+    {
+      title: "Globales Servernetz",
+      text: "Die Tests laufen über ein weltweites Edge-Netzwerk mit Servern in Hunderten von Städten. Ihre Daten reisen also über das echte Internet zu einem Standort in Ihrer Nähe.",
+    },
+    {
+      title: "Parallele Verbindungen",
+      text: "Mehrere gleichzeitige Verbindungen lasten Ihre Leitung voll aus und zeigen so Ihre tatsächliche Höchstgeschwindigkeit statt der Grenze einer einzelnen Verbindung.",
+    },
+    {
+      title: "Live-Messung",
+      text: "Die Geschwindigkeit wird während der Datenübertragung laufend erfasst und in Echtzeit auf der Anzeige dargestellt. Die ersten Momente jeder Übertragung gelten als Aufwärmphase und werden nicht gewertet, damit der Verbindungsaufbau Ihr Ergebnis nicht verfälscht.",
+    },
+    {
+      title: "Datenschutz von Anfang an",
+      text: "Der Test überträgt ausschließlich Zufallsdaten. Wir lesen Ihren Datenverkehr nicht mit, fragen keine persönlichen Daten ab und Sie brauchen kein Konto.",
+    },
+  ],
+  accuracy: {
+    title: "So erhalten Sie das genaueste Ergebnis",
+    intro: "Ihr Ergebnis spiegelt den gesamten Weg von Ihrem Gerät bis zum Server wider. Mit diesen Tipps vermeiden Sie die häufigsten Fehlerquellen.",
+    items: [
+      "Nutzen Sie eine kabelgebundene Ethernet-Verbindung, um die Geschwindigkeit Ihres Anbieters zu messen.",
+      "Pausieren Sie Downloads, Streaming, Cloud-Backups und Spiele-Updates auf anderen Geräten.",
+      "Trennen Sie Ihr VPN, es sei denn, Sie möchten gezielt das VPN messen.",
+      "Schließen Sie andere Browser-Tabs und lassen Sie diesen Tab während des Tests im Vordergrund.",
+      "Führen Sie zwei oder drei Tests zu verschiedenen Tageszeiten durch und vergleichen Sie die Werte.",
+    ],
+  },
+  faqTitle: "FAQ zur Messmethode",
+  faqs: [
+    {
+      q: "Warum zeigen verschiedene Speedtests unterschiedliche Ergebnisse?",
+      a: "Jeder Dienst nutzt andere Server, Standorte und Messverfahren, und Ihre Verbindung verändert sich von Sekunde zu Sekunde. Kleine Abweichungen sind normal. Am aussagekräftigsten ist es, Ergebnisse desselben Tools über einen längeren Zeitraum zu vergleichen.",
+    },
+    {
+      q: "Warum nutzt der Test mehrere Verbindungen gleichzeitig?",
+      a: "Eine einzelne Verbindung kann eine schnelle Leitung oft nicht allein auslasten. Mehrere parallele Datenströme sind die übliche Methode, um die volle Kapazität Ihrer Verbindung zu messen – und entsprechen der Art, wie Browser und Apps heute Daten herunterladen.",
+    },
+    {
+      q: "Speichert der Test meine persönlichen Daten?",
+      a: "Sie benötigen kein Konto und der Test überträgt nur Zufallsdaten. Ihre IP-Adresse wird verwendet, um Ihren Anbieter und Ihren ungefähren Standort anzuzeigen, wie in unserer Datenschutzerklärung beschrieben.",
+    },
+    {
+      q: "Warum ist mein Ping in Spielen höher als im Test?",
+      a: "Der Test misst die Latenz zu einem Server in Ihrer Nähe. Spieleserver sind oft weiter entfernt, und Spiele benötigen zusätzliche Verarbeitungszeit. Deshalb ist der Ping im Spiel meist höher.",
+    },
+  ],
+  howToName: "So testen Sie Ihre Internetgeschwindigkeit",
+  cta: {
+    title: "Probieren Sie es selbst aus",
+    text: "Starten Sie jetzt einen kostenlosen Test. Er dauert weniger als eine Minute.",
+    button: "Jetzt testen",
+  },
+};
+
+const tr: HowItWorksMessages = {
+  meta: {
+    title: "İnternet Hız Testimiz Nasıl Çalışır?",
+    description:
+      "İnternet hız testimizin nasıl çalıştığını öğrenin. İndirme, yükleme, ping ve jitter değerlerinizi küresel sunucular ve paralel bağlantılarla nasıl ölçtüğümüzü görün.",
+    keywords: [
+      "internet hız testi nasıl çalışır",
+      "hız testi nasıl ölçer",
+      "internet hızı nasıl ölçülür",
+      "indirme yükleme ping nedir",
+      "hız testi yöntemi",
+    ],
+  },
+  hero: {
+    eyebrow: "Nasıl çalışır?",
+    titleLead: "Hız testimiz",
+    titleHighlight: "bağlantınızı nasıl ölçer?",
+    intro:
+      "İndirme, yükleme, ping ve jitter değerlerinizi bir dakikadan kısa sürede, doğrudan tarayıcınızda ölçen basit ve şeffaf bir süreç.",
+  },
+  stepsTitle: "GO'ya bastığınızda neler olur?",
+  stepsIntro: "Test beş aşamada gerçekleşir. Her aşama bağlantınızın farklı bir yönünü ölçer.",
+  stepLabel: "Adım",
+  steps: [
+    {
+      title: "GO'ya basarsınız",
+      text: "Test, tarayıcınızda anında başlar. Herhangi bir şey yüklemeniz ya da hesap oluşturmanız gerekmez.",
+    },
+    {
+      title: "Ping ve jitter ölçülür",
+      text: "Önce yakındaki bir sunucuya bir dizi küçük istek göndeririz. En hızlı gidiş-dönüş süresi ping değerinizdir; istekler arasındaki değişkenlik ise jitter değerinizdir. Her ikisi de milisaniye cinsindendir.",
+    },
+    {
+      title: "İndirme hızı test edilir",
+      text: "Birkaç paralel bağlantı açar ve birkaç saniye boyunca veri indirerek bağlantınızın veriyi ne kadar hızlı aldığını Mbps cinsinden ölçeriz.",
+    },
+    {
+      title: "Yükleme hızı test edilir",
+      text: "Ardından, bağlantınızın ne kadar hızlı yükleme yapabildiğini ölçmek için veriyi ters yönde göndeririz; yine birden fazla paralel akış kullanılır.",
+    },
+    {
+      title: "Sonuçlarınızı görürsünüz",
+      text: "Gerçek veri aktarım hızınızı hesaplar; indirme, yükleme, ping ve jitter değerlerinizi servis sağlayıcınız ve yaklaşık konumunuzla birlikte gösteririz.",
+    },
+  ],
+  detailsTitle: "Doğru sonuçlar için tasarlandı",
+  detailsIntro: "Profesyonel hız testlerinin kullandığı tekniklerin aynısı, hiçbir şey gizlenmeden.",
+  details: [
+    {
+      title: "Küresel sunucu ağı",
+      text: "Testler, yüzlerce şehirde sunucusu bulunan dünya çapında bir uç (edge) ağ üzerinden yapılır. Böylece verileriniz gerçek internet üzerinden size yakın bir konuma ulaşır.",
+    },
+    {
+      title: "Paralel bağlantılar",
+      text: "Aynı anda açılan birden fazla bağlantı hattınızı tamamen doldurur ve tek bir bağlantının sınırı yerine gerçek maksimum hızınızı ortaya çıkarır.",
+    },
+    {
+      title: "Canlı ölçüm",
+      text: "Veri akarken hız sürekli ölçülür ve gösterge bunu gerçek zamanlı olarak gösterir. Her aktarımın ilk anları ısınma süresi sayılıp hesaba katılmaz; böylece bağlantı kurulumu sonucunuzu düşürmez.",
+    },
+    {
+      title: "Gizlilik odaklı tasarım",
+      text: "Test yalnızca rastgele veri aktarır. Trafiğinizi okumayız, kişisel bilgilerinizi istemeyiz ve hesap oluşturmanız gerekmez.",
+    },
+  ],
+  accuracy: {
+    title: "En doğru sonucu nasıl alırsınız?",
+    intro: "Sonucunuz, cihazınızdan sunucuya kadar olan tüm yolu yansıtır. Bu alışkanlıklar en yaygın hata kaynaklarını ortadan kaldırır.",
+    items: [
+      "Servis sağlayıcınızın sunduğu hızı ölçmek için kablolu Ethernet bağlantısı kullanın.",
+      "Diğer cihazlardaki indirmeleri, yayınları, bulut yedeklemelerini ve oyun güncellemelerini duraklatın.",
+      "VPN'in kendisini ölçmek istemiyorsanız VPN bağlantınızı kesin.",
+      "Diğer tarayıcı sekmelerini kapatın ve test sırasında bu sekmeyi açık tutun.",
+      "Günün farklı saatlerinde iki üç test yapıp sonuçları karşılaştırın.",
+    ],
+  },
+  faqTitle: "Yöntemle ilgili SSS",
+  faqs: [
+    {
+      q: "Farklı hız testleri neden farklı sonuçlar gösteriyor?",
+      a: "Her hizmet farklı sunucular, konumlar ve ölçüm yöntemleri kullanır; bağlantınız da saniyeden saniyeye değişir. Küçük farklar normaldir. En anlamlı tablo için aynı aracın sonuçlarını zaman içinde karşılaştırın.",
+    },
+    {
+      q: "Test neden aynı anda birden fazla bağlantı kullanıyor?",
+      a: "Tek bir bağlantı çoğu zaman hızlı bir hattı tek başına dolduramaz. Birden fazla paralel akış kullanmak, bağlantınızın tam kapasitesini ölçmenin standart yoludur ve günümüzde tarayıcıların ve uygulamaların veri indirme biçimiyle de örtüşür.",
+    },
+    {
+      q: "Test kişisel verilerimi saklıyor mu?",
+      a: "Hesap gerekmez ve test yalnızca rastgele veri aktarır. IP adresiniz, gizlilik politikamızda açıklandığı gibi servis sağlayıcınızı ve yaklaşık konumunuzu göstermek için kullanılır.",
+    },
+    {
+      q: "Oyunlarda ping değerim neden testtekinden yüksek?",
+      a: "Test, yakındaki bir sunucuya olan gecikmeyi ölçer. Oyun sunucuları genellikle daha uzaktadır ve oyunlar kendi işlem sürelerini de ekler; bu yüzden oyun içi ping genelde daha yüksektir.",
+    },
+  ],
+  howToName: "İnternet hızınızı nasıl test edersiniz?",
+  cta: {
+    title: "Kendiniz görün",
+    text: "Hemen ücretsiz bir test yapın. Bir dakikadan kısa sürer.",
+    button: "Şimdi dene",
+  },
+};
+
 const ar: HowItWorksMessages = {
   meta: {
     title: "كيف يعمل اختبار سرعة الإنترنت لدينا",
@@ -518,4 +724,4 @@ const ru: HowItWorksMessages = {
   },
 };
 
-export const howItWorksMessages: Record<Locale, HowItWorksMessages> = { en, fr, es, ar, ru };
+export const howItWorksMessages: Record<Locale, HowItWorksMessages> = { en, fr, es, de, tr, ar, ru };

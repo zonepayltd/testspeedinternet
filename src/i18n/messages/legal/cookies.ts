@@ -176,6 +176,120 @@ const es: LegalDoc = {
   ],
 };
 
+const de: LegalDoc = {
+  meta: {
+    title: "Cookie-Richtlinie",
+    description:
+      "Welche Cookies und ähnlichen Technologien TestSpeedInternet nutzt, einschließlich Google AdSense und Google Analytics, und wie Sie Ihre Einwilligung steuern oder widerrufen.",
+  },
+  badge: "Rechtliches",
+  title: "Cookie-Richtlinie",
+  intro:
+    "Diese Cookie-Richtlinie erläutert, wie {brand}, betrieben von {company}, Cookies und ähnliche Technologien verwendet und welche Wahlmöglichkeiten Sie haben.",
+  sections: [
+    {
+      id: "what-cookies-are",
+      heading: "Was Cookies sind",
+      body: [
+        "Cookies sind kleine Textdateien, die Ihr Browser auf Ihrem Gerät speichert. Zu den ähnlichen Technologien gehören lokaler Speicher (Local Storage) und Pixel. Sie ermöglichen es einer Website, Informationen wie Ihre Einstellungen zu speichern, und helfen dabei, den Dienst zu messen und zu finanzieren.",
+      ],
+    },
+    {
+      id: "essential-storage",
+      heading: "Notwendige Speicherung",
+      body: [
+        "Wir speichern in Ihrem Browser eine kleine Anzahl von Werten, die für den Betrieb der Website erforderlich sind, zum Beispiel Ihre Cookie-Einwilligungsentscheidung und eine anonyme Besucher-ID, mit der Besuche gezählt und Missbrauch verhindert werden. Diese Werte identifizieren Sie nicht persönlich.",
+      ],
+    },
+    {
+      id: "analytics",
+      heading: "Analyse",
+      body: [
+        "Sofern aktiviert, verwenden wir Google Analytics, um in zusammengefasster Form zu verstehen, wie Besucher die Website nutzen (zum Beispiel welche Seiten beliebt sind). Google Analytics setzt Cookies wie _ga. Sie können dies mit dem [Browser-Add-on zur Deaktivierung von Google Analytics](https://tools.google.com/dlpage/gaoptout) ablehnen.",
+      ],
+    },
+    {
+      id: "advertising-cookies",
+      heading: "Werbe-Cookies (Google AdSense)",
+      body: [
+        "Wir zeigen Werbung über Google AdSense an. Google und seine Partner verwenden Cookies, um Anzeigen auf Grundlage Ihrer früheren Besuche dieser und anderer Websites auszuliefern, um zu begrenzen, wie oft Sie eine Anzeige sehen, und um die Leistung von Anzeigen zu messen.",
+        "Sie können personalisierte Werbung in den [Anzeigeneinstellungen](https://adssettings.google.com) von Google oder unter [www.aboutads.info](https://www.aboutads.info) deaktivieren. Weitere Informationen finden Sie unter [„Wie Google Informationen von Websites oder Apps verwendet, die unsere Dienste nutzen“](https://policies.google.com/technologies/partner-sites).",
+        "Im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz bitten wir um Ihre Einwilligung, bevor Cookies für personalisierte Werbung verwendet werden. Wenn Sie ablehnen, kann Google weiterhin nicht personalisierte Anzeigen ausliefern, die Cookies nur für Zwecke wie die Begrenzung der Anzeigenhäufigkeit und die Betrugsprävention verwenden.",
+      ],
+    },
+    {
+      id: "managing-cookies",
+      heading: "Cookies verwalten",
+      body: [
+        "Sie können Ihre Entscheidung jederzeit ändern oder widerrufen, indem Sie die Daten dieser Website in Ihrem Browser löschen; daraufhin wird das Einwilligungsbanner erneut angezeigt. Die meisten Browser ermöglichen es zudem, Cookies in den Einstellungen zu blockieren oder zu löschen. Das Blockieren bestimmter Cookies kann die Funktionsweise der Website beeinträchtigen.",
+        "Weitere Informationen zu unserem allgemeinen Umgang mit Daten finden Sie in unserer [Datenschutzerklärung](/privacy).",
+      ],
+    },
+    {
+      id: "contact",
+      heading: "Kontakt",
+      body: ["Fragen zu dieser Richtlinie? Kontaktieren Sie uns unter {email} oder über unsere [Kontaktseite](/contact)."],
+    },
+  ],
+};
+
+const tr: LegalDoc = {
+  meta: {
+    title: "Çerez Politikası",
+    description:
+      "TestSpeedInternet'in Google AdSense ve Google Analytics dahil hangi çerezleri ve benzer teknolojileri kullandığı ve onayınızı nasıl yönetip geri çekebileceğiniz.",
+  },
+  badge: "Yasal",
+  title: "Çerez Politikası",
+  intro:
+    "Bu Çerez Politikası, {company} tarafından işletilen {brand} hizmetinin çerezleri ve benzer teknolojileri nasıl kullandığını ve sahip olduğunuz seçenekleri açıklar.",
+  sections: [
+    {
+      id: "what-cookies-are",
+      heading: "Çerezler nedir",
+      body: [
+        "Çerezler, tarayıcınız tarafından cihazınızda saklanan küçük metin dosyalarıdır. Benzer teknolojiler arasında yerel depolama (local storage) ve pikseller bulunur. Bunlar, bir web sitesinin tercihleriniz gibi bilgileri hatırlamasını sağlar ve hizmetin ölçülmesine ve finanse edilmesine yardımcı olur.",
+      ],
+    },
+    {
+      id: "essential-storage",
+      heading: "Zorunlu depolama",
+      body: [
+        "Tarayıcınızda, sitenin çalışması için gerekli olan az sayıda değer saklarız; örneğin çerez onayı tercihiniz ve ziyaretleri saymak ve kötüye kullanımı önlemek için kullanılan anonim bir ziyaretçi kimliği. Bunlar sizi kişisel olarak tanımlamaz.",
+      ],
+    },
+    {
+      id: "analytics",
+      heading: "Analiz",
+      body: [
+        "Etkinleştirilmişse, ziyaretçilerin siteyi toplu olarak nasıl kullandığını (örneğin hangi sayfaların popüler olduğunu) anlamak için Google Analytics kullanırız. Google Analytics, _ga gibi çerezler yerleştirir. [Google Analytics devre dışı bırakma tarayıcı eklentisi](https://tools.google.com/dlpage/gaoptout) ile bunu reddedebilirsiniz.",
+      ],
+    },
+    {
+      id: "advertising-cookies",
+      heading: "Reklam çerezleri (Google AdSense)",
+      body: [
+        "Google AdSense aracılığıyla reklam gösteririz. Google ve iş ortakları, bu siteye ve diğer web sitelerine yaptığınız önceki ziyaretlere dayalı reklamlar sunmak, bir reklamı ne sıklıkla gördüğünüzü sınırlamak ve reklam performansını ölçmek için çerezler kullanır.",
+        "Kişiselleştirilmiş reklamları Google'ın [Reklam Ayarları](https://adssettings.google.com) sayfasından veya [www.aboutads.info](https://www.aboutads.info) adresinden devre dışı bırakabilirsiniz. Daha fazla bilgi için [“Google, hizmetlerimizi kullanan sitelerden veya uygulamalardan gelen bilgileri nasıl kullanır”](https://policies.google.com/technologies/partner-sites) sayfasına bakın.",
+        "Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de, kişiselleştirilmiş reklam çerezleri kullanılmadan önce onayınızı isteriz. Reddetmeniz durumunda Google, çerezleri yalnızca gösterim sıklığı sınırlaması ve dolandırıcılığın önlenmesi gibi amaçlarla kullanan kişiselleştirilmemiş reklamlar sunmaya devam edebilir.",
+      ],
+    },
+    {
+      id: "managing-cookies",
+      heading: "Çerezleri yönetme",
+      body: [
+        "Tarayıcınızda bu sitenin verilerini temizleyerek tercihinizi istediğiniz zaman değiştirebilir veya geri çekebilirsiniz; bu durumda onay bandı yeniden gösterilir. Çoğu tarayıcı, ayarlarından çerezleri engellemenize veya silmenize de olanak tanır. Bazı çerezlerin engellenmesi sitenin çalışma şeklini etkileyebilir.",
+        "Verileri genel olarak nasıl işlediğimiz hakkında daha fazla bilgi için [Gizlilik Politikamıza](/privacy) bakın.",
+      ],
+    },
+    {
+      id: "contact",
+      heading: "İletişim",
+      body: ["Bu politika hakkında sorularınız mı var? Bize {email} adresinden veya [iletişim sayfamız](/contact) üzerinden ulaşın."],
+    },
+  ],
+};
+
 const ar: LegalDoc = {
   meta: {
     title: "سياسة ملفات تعريف الارتباط",
@@ -294,4 +408,4 @@ const ru: LegalDoc = {
   ],
 };
 
-export const cookiesMessages: Record<Locale, LegalDoc> = { en, fr, es, ar, ru };
+export const cookiesMessages: Record<Locale, LegalDoc> = { en, fr, es, de, tr, ar, ru };

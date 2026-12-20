@@ -24,7 +24,7 @@ type Row = {
   lastView: number;
 };
 type Range = "7" | "30" | "90" | "all";
-const LANG: Record<string, string> = { en: "English", fr: "French", es: "Spanish", ar: "Arabic", ru: "Russian" };
+const LANG: Record<string, string> = { en: "English", fr: "French", es: "Spanish", de: "German", tr: "Turkish", ar: "Arabic", ru: "Russian" };
 
 const days = (range: Range): string[] | null => {
   if (range === "all") return null;

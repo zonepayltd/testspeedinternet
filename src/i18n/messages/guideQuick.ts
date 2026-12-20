@@ -149,4 +149,64 @@ const ru: GuideQuickMessages = {
   ],
 };
 
-export const guideQuickMessages: Record<Locale, GuideQuickMessages> = { en, fr, es, ar, ru };
+// TRANSLATIONS:de
+const de: GuideQuickMessages = {
+  toc: "Ist meine Geschwindigkeit gut?",
+  eyebrow: "Schnelle Antworten",
+  title: "Ist meine Internetgeschwindigkeit gut?",
+  intro: "Geben Sie Ihre Download-Geschwindigkeit ein und erhalten Sie sofort eine Antwort – oder finden Sie Ihren Wert unten.",
+  inputLabel: "Ihre Download-Geschwindigkeit",
+  check: "Prüfen",
+  question: "Sind {n} Mbit/s gut?",
+  verdict: "Fazit",
+  testCta: "Geschwindigkeit testen",
+  speeds: [
+    { mbps: 5, a: "Nur für leichte Nutzung. 5 Mbit/s reichen für E-Mails, Surfen und ein SD-Video für eine Person, aber HD-Videos, Videoanrufe und mehrere Geräte stoßen schnell an Grenzen." },
+    { mbps: 10, a: "Das ist die Grundversorgung. 10 Mbit/s reichen für eine Person zum Surfen, Musikhören und für einen HD-Stream, sind aber zu langsam für 4K, große Downloads oder einen vollen Haushalt." },
+    { mbps: 25, a: "Ja, für 1 bis 2 Personen. 25 Mbit/s schaffen HD-Streaming, Videoanrufe und Surfen gleichzeitig oder einen einzelnen 4K-Stream." },
+    { mbps: 50, a: "Ja. 50 Mbit/s sind gut für einen kleinen Haushalt: zwei HD-Streams oder ein 4K-Stream, Videoanrufe und Online-Gaming ohne Puffern." },
+    { mbps: 100, a: "Ja, 100 Mbit/s sind für die meisten Haushalte schnell. Damit laufen mehrere 4K-Streams, Gaming und Homeoffice-Anrufe für eine Familie mit 3 bis 4 Personen problemlos." },
+    { mbps: 200, a: "Sehr gut. 200 Mbit/s reichen für einen vollen Haushalt mit 4 bis 6 Personen, mehreren 4K-Fernsehern, Gaming, Cloud-Backups und schnellen Spiele-Downloads." },
+    { mbps: 300, a: "Ja, das ist schnell. 300 Mbit/s eignen sich für große Haushalte und Vielnutzer: viele 4K-Streams gleichzeitig und große Downloads in wenigen Minuten." },
+    { mbps: 500, a: "Sehr schnell. 500 Mbit/s sind mehr, als die meisten Haushalte brauchen – ideal für Content-Creator, große Familien und das schnelle Herunterladen riesiger Spiele." },
+    { mbps: 1000, a: "Das ist die Spitzenklasse für Privathaushalte. Mit Gigabit-Glasfaser laden Sie ein 100-GB-Spiel in etwa 15 Minuten herunter; den Unterschied merken Sie nur bei vielen Nutzern oder sehr großen Dateien." },
+  ],
+  more: [
+    { q: "Was ist eine gute WLAN-Geschwindigkeit?", a: "Im WLAN sind 50 bis 100 Mbit/s an Ihrem üblichen Platz für die meisten Haushalte gut. WLAN ist oft 30 bis 50 % langsamer als eine Kabelverbindung, testen Sie also in den Räumen, die Sie am meisten nutzen." },
+    { q: "Welcher Ping ist gut fürs Gaming?", a: "Unter 20 ms ist hervorragend, 20 bis 50 ms gut, 50 bis 100 ms reichen für Gelegenheitsspiele, und über 100 ms bemerken Sie Lag." },
+    { q: "Welche Download-Geschwindigkeit ist gut fürs Gaming?", a: "25 Mbit/s reichen zum Online-Spielen; mit 50 bis 100 Mbit/s gehen Spiele-Downloads und Updates schnell. Ein niedriger, stabiler Ping ist wichtiger als die reine Geschwindigkeit." },
+    { q: "Wie viel Mbit/s brauche ich?", a: "Zählen Sie zusammen, was Ihr Haushalt gleichzeitig nutzt: etwa 25 Mbit/s pro 4K-Stream, 5 bis 8 pro HD-Stream, 4 pro Videoanruf, plus 25 % Reserve. Die meisten Familien landen zwischen 50 und 200 Mbit/s." },
+  ],
+};
+
+// TRANSLATIONS:tr
+const tr: GuideQuickMessages = {
+  toc: "Hızım iyi mi?",
+  eyebrow: "Hızlı yanıtlar",
+  title: "İnternet hızım iyi mi?",
+  intro: "Anında yanıt almak için indirme hızınızı yazın veya hızınızı aşağıda bulun.",
+  inputLabel: "İndirme hızınız",
+  check: "Kontrol et",
+  question: "{n} Mbps iyi mi?",
+  verdict: "Sonuç",
+  testCta: "Hızımı test et",
+  speeds: [
+    { mbps: 5, a: "Yalnızca hafif kullanım için. 5 Mbps tek kişi için e-posta, gezinme ve bir SD videoyu kaldırır; ancak HD video, görüntülü aramalar ve birden fazla cihaz zorlanır." },
+    { mbps: 10, a: "Temel seviyede. 10 Mbps tek kişinin gezinmesi, müzik dinlemesi ve bir HD yayın için yeterlidir; ancak 4K, büyük indirmeler veya kalabalık bir ev için yavaştır." },
+    { mbps: 25, a: "Evet, 1-2 kişi için. 25 Mbps aynı anda HD yayın, görüntülü arama ve gezinmeyi ya da tek başına bir 4K yayını kaldırır." },
+    { mbps: 50, a: "Evet. 50 Mbps küçük bir hane için iyidir: iki HD yayın veya bir 4K yayın, görüntülü aramalar ve takılmadan online oyun." },
+    { mbps: 100, a: "Evet, 100 Mbps çoğu ev için hızlıdır. 3-4 kişilik bir aile için birden fazla 4K yayını, oyunu ve evden çalışma aramalarını rahatça kaldırır." },
+    { mbps: 200, a: "Çok iyi. 200 Mbps; birkaç 4K televizyon, oyun, bulut yedekleme ve hızlı oyun indirmeleriyle 4-6 kişilik kalabalık bir evi rahatça idare eder." },
+    { mbps: 300, a: "Evet, hızlı. 300 Mbps büyük haneler ve yoğun kullanıcılar için uygundur: aynı anda çok sayıda 4K yayın ve dakikalar içinde büyük indirmeler." },
+    { mbps: 500, a: "Çok hızlı. 500 Mbps çoğu evin ihtiyacından fazladır; içerik üreticileri, kalabalık aileler ve büyük oyunları hızla indirmek için idealdir." },
+    { mbps: 1000, a: "Ev kullanımı için en üst seviye. Gigabit fiber ile 100 GB'lık bir oyunu yaklaşık 15 dakikada indirirsiniz; farkı yalnızca çok sayıda kullanıcıda veya çok büyük dosyalarda hissedersiniz." },
+  ],
+  more: [
+    { q: "İyi bir WiFi hızı ne kadardır?", a: "WiFi'de genellikle oturduğunuz yerde 50-100 Mbps çoğu ev için iyidir. WiFi çoğu zaman kablolu bağlantıdan %30-50 daha yavaştır, bu yüzden en çok kullandığınız odalarda test edin." },
+    { q: "Oyun için iyi ping kaç olmalı?", a: "20 ms altı mükemmel, 20-50 ms iyi, 50-100 ms sıradan oyunlar için yeterlidir; 100 ms üzerinde gecikmeyi (lag) hissedersiniz." },
+    { q: "Oyun için iyi bir indirme hızı ne kadardır?", a: "Online oynamak için 25 Mbps yeterlidir; 50-100 Mbps oyun indirmelerini ve güncellemeleri hızlandırır. Düşük ve stabil ping, ham hızdan daha önemlidir." },
+    { q: "Kaç Mbps'ye ihtiyacım var?", a: "Evinizde aynı anda yapılanları toplayın: 4K yayın başına yaklaşık 25 Mbps, HD yayın başına 5-8, görüntülü arama başına 4, üzerine %25 pay. Çoğu aile 50 ile 200 Mbps arasında bir yere denk gelir." },
+  ],
+};
+
+export const guideQuickMessages: Record<Locale, GuideQuickMessages> = { en, fr, es, de, tr, ar, ru };

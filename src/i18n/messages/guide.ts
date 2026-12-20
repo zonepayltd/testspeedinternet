@@ -377,6 +377,258 @@ const es: GuideMessages = {
   },
 };
 
+const de: GuideMessages = {
+  meta: {
+    title: "Gute Internetgeschwindigkeit: Wie viel Mbit/s? (2026)",
+    description:
+      "Was ist eine gute Internetgeschwindigkeit? Empfohlene Download- und Upload-Werte in Mbit/s für Streaming, Gaming, Videocalls und Familien, plus gratis Speedtest.",
+    keywords: [
+      "gute internetgeschwindigkeit",
+      "wie viel mbit brauche ich",
+      "welche internetgeschwindigkeit brauche ich",
+      "gute downloadgeschwindigkeit",
+      "gute uploadgeschwindigkeit",
+      "internetgeschwindigkeit streaming",
+      "internetgeschwindigkeit gaming",
+      "speedtest",
+    ],
+  },
+  hero: {
+    eyebrow: "Geschwindigkeits-Ratgeber",
+    titleLead: "Was ist eine gute",
+    titleHighlight: "Internetgeschwindigkeit?",
+    intro:
+      "Die passende Geschwindigkeit hängt davon ab, was Sie online machen und wie viele Geräte sich Ihren Anschluss teilen. So viele Mbit/s brauchen Sie wirklich.",
+    cta: "Jetzt Speedtest starten",
+    secondary: "Zur Tabelle",
+  },
+  summary: {
+    title: "Die kurze Antwort",
+    text: "Für die meisten Haushalte sind 25–100 Mbit/s im Download und 5–20 Mbit/s im Upload gut. Ein oder zwei Personen mit leichter Nutzung kommen mit 10–25 Mbit/s aus, während Haushalte mit 4K-Streaming, Gaming und Homeoffice mit 100–500 Mbit/s am besten versorgt sind. Ein niedriger, stabiler Ping unter 50 ms ist genauso wichtig wie die reine Geschwindigkeit.",
+  },
+  tiers: {
+    title: "Internetgeschwindigkeiten im Überblick",
+    intro: "Wie sich ein Download-Ergebnis im Alltag typischerweise anfühlt.",
+    items: [
+      { range: "Unter 10 Mbit/s", label: "Langsam", text: "Einfaches Surfen und E-Mail. Videos können puffern, mehrere Nutzer stoßen schnell an Grenzen." },
+      { range: "10–50 Mbit/s", label: "Basis", text: "HD-Streaming und Videocalls für ein bis drei Personen." },
+      { range: "50–200 Mbit/s", label: "Gut", text: "4K-Streaming, Gaming und Homeoffice für eine typische Familie." },
+      { range: "200–500 Mbit/s", label: "Schnell", text: "Viele gleichzeitige 4K-Streams, große Downloads und Smart Homes." },
+      { range: "500+ Mbit/s", label: "Sehr schnell", text: "Gigabit-Glasfaser: für intensive Haushalte, Content Creator und riesige Dateien." },
+    ],
+  },
+  uses: {
+    title: "Wie viel Geschwindigkeit brauchen Sie?",
+    intro: "Empfohlene Download-Geschwindigkeiten nach Nutzung.",
+    items: [
+      { title: "Surfen und E-Mail", speed: "5–10 Mbit/s", text: "Webseiten, E-Mail, soziale Netzwerke und Musikstreaming für ein bis zwei Personen." },
+      { title: "Videocalls", speed: "5–15 Mbit/s", text: "Flüssige HD-Videocalls mit Zoom, Meet oder Teams, inklusive Upload." },
+      { title: "HD- und 4K-Streaming", speed: "25–50 Mbit/s", text: "Netflix, YouTube und Disney+ in HD oder 4K ohne Puffern." },
+      { title: "Online-Gaming", speed: "25–100 Mbit/s", text: "Gaming ohne Lag. Hier zählt ein niedriger, stabiler Ping mehr als die Geschwindigkeit." },
+      { title: "Volle Haushalte", speed: "100–500 Mbit/s", text: "Mehrere Personen streamen, spielen und arbeiten gleichzeitig online." },
+      { title: "Creator und Vielnutzer", speed: "500–1.000+ Mbit/s", text: "Große Uploads, Cloud-Backups und 4K-Streaming auf vielen Geräten gleichzeitig." },
+    ],
+  },
+  table: {
+    title: "Empfohlene Geschwindigkeit nach Haushalt",
+    intro: "Download- und Upload-Werte, die Sie anstreben sollten – je nachdem, wer bei Ihnen wohnt und was online gemacht wird.",
+    cols: ["Haushalt", "Download", "Upload"],
+    rows: [
+      { use: "1–2 Personen, Surfen und SD-Video", down: "10–25 Mbit/s", up: "3–5 Mbit/s" },
+      { use: "HD-Streaming und Videocalls", down: "25–50 Mbit/s", up: "5–10 Mbit/s" },
+      { use: "4K-Streaming und Gaming", down: "50–100 Mbit/s", up: "10–20 Mbit/s" },
+      { use: "Familie mit 3–5 Personen, viele Geräte", down: "100–300 Mbit/s", up: "20–50 Mbit/s" },
+      { use: "Power-User und Creator", down: "500–1.000+ Mbit/s", up: "50–200 Mbit/s" },
+    ],
+  },
+  factors: {
+    title: "Was bestimmt, wie viel Geschwindigkeit Sie brauchen",
+    items: [
+      {
+        title: "Anzahl der Personen und Geräte",
+        text: "Die Bandbreite wird geteilt. Wenn zwei Personen in 4K streamen und eine dritte im Videocall ist, brauchen Sie die Summe aller drei – plus Reserve für Smartphones und Smart-Home-Geräte, die im Hintergrund Updates laden.",
+      },
+      {
+        title: "Upload, nicht nur Download",
+        text: "Videocalls, Cloud-Backups, Online-Gaming und Livestreaming senden Daten. Wenn Sie im Homeoffice arbeiten oder Inhalte erstellen, achten Sie auch auf die Upload-Geschwindigkeit eines Tarifs, nicht nur auf den beworbenen Download-Wert.",
+      },
+      {
+        title: "Ping und Stabilität",
+        text: "Spiele und Anrufe reagieren empfindlicher auf Latenz und Jitter als auf Bandbreite. Eine stabile Verbindung mit einem Ping unter 50 ms fühlt sich oft besser an als eine schnellere, aber schwankende.",
+      },
+      {
+        title: "Ihr Heimnetzwerk",
+        text: "Ein schneller Tarif hilft wenig, wenn Ihr WLAN schwach ist. Der Standort des Routers, der WLAN-Standard Ihrer Geräte und die Anzahl der Wände zwischen Ihnen und dem Router können die Geschwindigkeit stark verringern.",
+      },
+    ],
+  },
+  units: {
+    title: "Mbit/s, MB/s und Gbit/s erklärt",
+    paragraphs: [
+      "Internetgeschwindigkeiten werden in Megabit pro Sekunde (Mbit/s) gemessen, Dateigrößen dagegen in Megabyte (MB). Da ein Byte aus acht Bit besteht, teilen Sie die Geschwindigkeit in Mbit/s durch acht, um die maximalen Megabyte pro Sekunde zu erhalten: 100 Mbit/s entsprechen etwa 12,5 MB/s.",
+      "1 Gbit/s (Gigabit pro Sekunde) entspricht 1.000 Mbit/s. Gigabit-Tarife sind bei Glasfaser immer häufiger, diese Werte erreichen Sie aber nur per Kabel oder mit einem aktuellen Router und Gerät mit WiFi 6, 6E oder 7.",
+    ],
+  },
+  faqTitle: "FAQ zur guten Internetgeschwindigkeit",
+  faqs: [
+    {
+      q: "Was ist eine gute Internetgeschwindigkeit?",
+      a: "Für die meisten Haushalte ist eine Download-Geschwindigkeit von 25–100 Mbit/s gut. Damit klappen HD- und 4K-Streaming, Videocalls und mehrere verbundene Geräte problemlos. Wer wenig nutzt, kommt mit 10–25 Mbit/s aus, große oder intensiv nutzende Haushalte profitieren von 100–500 Mbit/s.",
+    },
+    {
+      q: "Sind 100 Mbit/s schnell?",
+      a: "Ja. 100 Mbit/s reichen für 4K-Streaming, Online-Gaming und einen vollen Haushalt mit mehreren Geräten gleichzeitig online. Für die meisten Familien ist das ein sehr gutes Ziel.",
+    },
+    {
+      q: "Was ist eine gute Upload-Geschwindigkeit?",
+      a: "5–10 Mbit/s reichen für die meisten Menschen und für Videocalls. Wenn Sie große Dateien hochladen, Cloud-Backups machen oder livestreamen, sollten Sie 20 Mbit/s oder mehr anpeilen – das bieten Glasfaseranschlüsse in der Regel.",
+    },
+    {
+      q: "Lohnt sich 1 Gbit/s?",
+      a: "Gigabit-Internet lohnt sich für große Haushalte, Creator, die große Dateien bewegen, und Haushalte mit vielen 4K-Bildschirmen. Für ein bis zwei Personen, die vor allem surfen und streamen, fühlen sich 100–300 Mbit/s im Alltag meist genauso an.",
+    },
+    {
+      q: "Welche Internetgeschwindigkeit brauche ich fürs Homeoffice?",
+      a: "Planen Sie pro Person im Homeoffice mindestens 25 Mbit/s Download und 10 Mbit/s Upload ein, bei einem Ping unter 50 ms. Bei regelmäßigen Videocalls und großen Dateiübertragungen hilft mehr Upload.",
+    },
+    {
+      q: "Bedeutet mehr Geschwindigkeit immer besseres Internet?",
+      a: "Nicht immer. Über das hinaus, was Ihre Nutzung erfordert, bringt zusätzliche Geschwindigkeit wenig. Ein niedriger, stabiler Ping, gute WLAN-Abdeckung und Zuverlässigkeit sind im Alltag oft wichtiger als eine sehr hohe Mbit/s-Zahl.",
+    },
+  ],
+  cta: {
+    title: "Wie schnell ist Ihre Verbindung?",
+    text: "Machen Sie einen kostenlosen Speedtest und vergleichen Sie Ihr Ergebnis mit den Empfehlungen oben.",
+    button: "Speedtest starten",
+  },
+};
+
+const tr: GuideMessages = {
+  meta: {
+    title: "İyi İnternet Hızı Nedir? Kaç Mbps Gerekir? (2026)",
+    description:
+      "İyi internet hızı nedir? Film izleme, oyun, görüntülü görüşme ve kalabalık evler için önerilen indirme ve yükleme hızlarını Mbps olarak görün, hızınızı test edin.",
+    keywords: [
+      "iyi internet hızı",
+      "iyi internet hızı nedir",
+      "kaç mbps internet gerekir",
+      "ideal internet hızı",
+      "iyi indirme hızı",
+      "iyi yükleme hızı",
+      "oyun için internet hızı",
+      "internet hız testi",
+    ],
+  },
+  hero: {
+    eyebrow: "Hız rehberi",
+    titleLead: "İyi bir",
+    titleHighlight: "internet hızı nedir?",
+    intro:
+      "Doğru hız, internette ne yaptığınıza ve bağlantınızı kaç cihazın paylaştığına bağlıdır. İşte gerçekten ihtiyacınız olan Mbps.",
+    cta: "Hızınızı şimdi test edin",
+    secondary: "Tabloyu görün",
+  },
+  summary: {
+    title: "Kısa cevap",
+    text: "Çoğu ev için 25–100 Mbps indirme ve 5–20 Mbps yükleme hızı iyidir. Hafif kullanan bir veya iki kişi 10–25 Mbps ile idare edebilir; 4K yayın, oyun ve uzaktan çalışmanın olduğu kalabalık evler için ise 100–500 Mbps en iyisidir. 50 ms altında düşük ve kararlı bir ping, ham hız kadar önemlidir.",
+  },
+  tiers: {
+    title: "Bir bakışta internet hızı seviyeleri",
+    intro: "Bir indirme hızı sonucunun günlük kullanımda genellikle nasıl hissettirdiği.",
+    items: [
+      { range: "10 Mbps altı", label: "Yavaş", text: "Temel gezinme ve e-posta. Videolar takılabilir, birden fazla kullanıcı zorlanır." },
+      { range: "10–50 Mbps", label: "Temel", text: "Bir ila üç kişi için HD yayın ve görüntülü görüşme." },
+      { range: "50–200 Mbps", label: "İyi", text: "Ortalama bir aile için 4K yayın, oyun ve uzaktan çalışma." },
+      { range: "200–500 Mbps", label: "Hızlı", text: "Aynı anda birçok 4K yayın, büyük indirmeler ve akıllı evler." },
+      { range: "500+ Mbps", label: "Çok hızlı", text: "Gigabit fiber seviyesi: yoğun kullanılan evler, içerik üreticileri ve dev dosyalar." },
+    ],
+  },
+  uses: {
+    title: "Ne kadar hıza ihtiyacınız var?",
+    intro: "Kullanıma göre önerilen indirme hızları.",
+    items: [
+      { title: "Gezinme ve e-posta", speed: "5–10 Mbps", text: "Bir veya iki kişi için web sayfaları, e-posta, sosyal medya ve müzik dinleme." },
+      { title: "Görüntülü görüşme", speed: "5–15 Mbps", text: "Zoom, Meet veya Teams'te yükleme dahil akıcı HD görüntülü görüşmeler." },
+      { title: "HD ve 4K yayın", speed: "25–50 Mbps", text: "Netflix, YouTube ve Disney+ içeriklerini HD veya 4K'da takılmadan izleme." },
+      { title: "Online oyun", speed: "25–100 Mbps", text: "Gecikmesiz oyun. Burada hızdan çok düşük ve kararlı bir ping önemlidir." },
+      { title: "Kalabalık evler", speed: "100–500 Mbps", text: "Aynı anda birkaç kişinin yayın izlediği, oyun oynadığı ve çalıştığı evler." },
+      { title: "İçerik üreticileri ve yoğun kullanım", speed: "500–1000+ Mbps", text: "Büyük yüklemeler, bulut yedeklemeleri ve aynı anda birçok cihazda 4K yayın." },
+    ],
+  },
+  table: {
+    title: "Haneye göre önerilen hız",
+    intro: "Evde kimin yaşadığına ve ne yaptığına göre hedeflemeniz gereken indirme ve yükleme hızları.",
+    cols: ["Hane", "İndirme", "Yükleme"],
+    rows: [
+      { use: "1–2 kişi, gezinme ve SD video", down: "10–25 Mbps", up: "3–5 Mbps" },
+      { use: "HD yayın ve görüntülü görüşme", down: "25–50 Mbps", up: "5–10 Mbps" },
+      { use: "4K yayın ve oyun", down: "50–100 Mbps", up: "10–20 Mbps" },
+      { use: "3–5 kişilik aile, çok sayıda cihaz", down: "100–300 Mbps", up: "20–50 Mbps" },
+      { use: "Yoğun kullanıcılar ve içerik üreticileri", down: "500–1000+ Mbps", up: "50–200 Mbps" },
+    ],
+  },
+  factors: {
+    title: "İhtiyacınız olan hızı ne belirler?",
+    items: [
+      {
+        title: "Kişi ve cihaz sayısı",
+        text: "Hız paylaşılır. İki kişi 4K izlerken üçüncü kişi görüntülü görüşmedeyse üçünün toplamına, ayrıca arka planda güncelleme yapan telefonlar ve akıllı cihazlar için pay bırakmaya ihtiyacınız vardır.",
+      },
+      {
+        title: "Sadece indirme değil, yükleme de",
+        text: "Görüntülü görüşmeler, bulut yedeklemeleri, online oyunlar ve canlı yayınlar veri gönderir. Evden çalışıyor veya içerik üretiyorsanız bir paketin yalnızca indirme hızına değil, yükleme hızına da bakın.",
+      },
+      {
+        title: "Ping ve kararlılık",
+        text: "Oyunlar ve aramalar bant genişliğinden çok gecikme ve jitter'a duyarlıdır. 50 ms altında ping'e sahip kararlı bir bağlantı, daha hızlı ama dalgalı bir bağlantıdan genellikle daha iyi hissettirir.",
+      },
+      {
+        title: "Ev ağınız",
+        text: "WiFi'niz zayıfsa hızlı bir paket işe yaramaz. Modemin konumu, cihazlarınızın WiFi standardı ve sizinle modem arasındaki duvar sayısı hızı ciddi şekilde düşürebilir.",
+      },
+    ],
+  },
+  units: {
+    title: "Mbps, MB/s ve Gbps nedir?",
+    paragraphs: [
+      "İnternet hızları saniyede megabit (Mbps) ile, dosya boyutları ise megabayt (MB) ile ölçülür. Bir bayt sekiz bit olduğundan, saniyedeki maksimum megabaytı bulmak için Mbps değerini sekize bölün: 100 Mbps yaklaşık 12,5 MB/s eder.",
+      "1 Gbps (saniyede gigabit) 1000 Mbps'e eşittir. Gigabit paketler fiberde giderek yaygınlaşıyor, ancak bu hızları yalnızca kablolu bağlantıda ya da yeni bir WiFi 6, 6E veya 7 modem ve cihazla görürsünüz.",
+    ],
+  },
+  faqTitle: "İyi internet hızı hakkında SSS",
+  faqs: [
+    {
+      q: "İyi bir internet hızı nedir?",
+      a: "Çoğu ev için 25–100 Mbps indirme hızı iyidir. HD ve 4K yayın, görüntülü görüşmeler ve birden fazla bağlı cihaz rahatça kaldırılır. Hafif kullanıcılar için 10–25 Mbps yeterliyken kalabalık veya yoğun kullanılan evler 100–500 Mbps'ten faydalanır.",
+    },
+    {
+      q: "100 Mbps hızlı mı?",
+      a: "Evet. 100 Mbps; 4K yayın, online oyun ve aynı anda birçok cihazın bağlı olduğu kalabalık bir ev için yeterince hızlıdır. Çoğu aile için harika bir hedeftir.",
+    },
+    {
+      q: "İyi bir yükleme hızı nedir?",
+      a: "Çoğu kişi ve görüntülü görüşmeler için 5–10 Mbps yeterlidir. Büyük dosyalar yüklüyor, buluta yedekleme yapıyor veya canlı yayın yapıyorsanız 20 Mbps veya üzerini hedefleyin; fiber bağlantılar bunu genellikle sağlar.",
+    },
+    {
+      q: "1 Gbps'e değer mi?",
+      a: "Gigabit internet; kalabalık evler, büyük dosyalarla çalışan içerik üreticileri ve çok sayıda 4K ekranı olan evler için değerlidir. Çoğunlukla gezinen ve video izleyen bir iki kişi için 100–300 Mbps günlük kullanımda genellikle aynı hissettirir.",
+    },
+    {
+      q: "Evden çalışmak için ne kadar internet hızı gerekir?",
+      a: "Evden çalışan kişi başına en az 25 Mbps indirme ve 10 Mbps yükleme hızı ile 50 ms altında ping hedefleyin. Sık görüntülü görüşme ve büyük dosya aktarımları için daha yüksek yükleme hızı faydalıdır.",
+    },
+    {
+      q: "Daha yüksek hız her zaman daha iyi internet demek mi?",
+      a: "Her zaman değil. Kullanımınızın gerektirdiğinin ötesinde ek hız çok az fark yaratır. Düşük ve kararlı ping, iyi WiFi kapsaması ve güvenilirlik, günlük deneyimde çok yüksek bir Mbps değerinden genellikle daha önemlidir.",
+    },
+  ],
+  cta: {
+    title: "Bağlantınız ne kadar hızlı?",
+    text: "Ücretsiz bir hız testi yapın ve sonucunuzu yukarıdaki önerilerle karşılaştırın.",
+    button: "Hız testini başlat",
+  },
+};
+
 const ar: GuideMessages = {
   meta: {
     title: "ما هي سرعة الإنترنت الجيدة؟ دليل Mbps (2026)",
@@ -627,4 +879,4 @@ const ru: GuideMessages = {
   },
 };
 
-export const guideMessages: Record<Locale, GuideMessages> = { en, fr, es, ar, ru };
+export const guideMessages: Record<Locale, GuideMessages> = { en, fr, es, de, tr, ar, ru };

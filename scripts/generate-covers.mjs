@@ -96,6 +96,8 @@ const ART = {
 const CAT_LABELS = {
   fr: { "Speed Testing": "Test de débit", "WiFi & Routers": "WiFi et routeurs", "Gaming & Latency": "Jeux et latence", Streaming: "Streaming", "Connection Types": "Types de connexion", Troubleshooting: "Dépannage", "Privacy & Security": "Confidentialité et sécurité", "Remote Work": "Télétravail" },
   es: { "Speed Testing": "Test de velocidad", "WiFi & Routers": "WiFi y routers", "Gaming & Latency": "Gaming y latencia", Streaming: "Streaming", "Connection Types": "Tipos de conexión", Troubleshooting: "Solución de problemas", "Privacy & Security": "Privacidad y seguridad", "Remote Work": "Teletrabajo" },
+  de: { "Speed Testing": "Speedtest", "WiFi & Routers": "WLAN und Router", "Gaming & Latency": "Gaming und Latenz", Streaming: "Streaming", "Connection Types": "Anschlussarten", Troubleshooting: "Fehlerbehebung", "Privacy & Security": "Datenschutz und Sicherheit", "Remote Work": "Homeoffice" },
+  tr: { "Speed Testing": "Hız testi", "WiFi & Routers": "Wi-Fi ve modemler", "Gaming & Latency": "Oyun ve gecikme", Streaming: "Yayın izleme", "Connection Types": "Bağlantı türleri", Troubleshooting: "Sorun giderme", "Privacy & Security": "Gizlilik ve güvenlik", "Remote Work": "Uzaktan çalışma" },
   ar: { "Speed Testing": "اختبار السرعة", "WiFi & Routers": "الواي فاي والراوتر", "Gaming & Latency": "الألعاب وزمن الاستجابة", Streaming: "البث", "Connection Types": "أنواع الاتصال", Troubleshooting: "حل المشكلات", "Privacy & Security": "الخصوصية والأمان", "Remote Work": "العمل عن بُعد" },
   ru: { "Speed Testing": "Тест скорости", "WiFi & Routers": "Wi-Fi и роутеры", "Gaming & Latency": "Игры и задержка", Streaming: "Стриминг", "Connection Types": "Типы подключения", Troubleshooting: "Решение проблем", "Privacy & Security": "Приватность и безопасность", "Remote Work": "Удалённая работа" },
 };
@@ -113,7 +115,7 @@ function svgFor({ title, category, locale = "en" }) {
   const text = lines
     .map((l, i) => `<text x="${x}" y="${startY + i * fs * 1.2}"${anchor} font-size="${fs}" font-weight="800" fill="#fff">${esc(l)}</text>`)
     .join("");
-  const upper = locale === "ar" ? label : label.toUpperCase();
+  const upper = locale === "ar" ? label : label.toLocaleUpperCase(locale);
   const pillW = Math.round(upper.length * (rtl ? 13 : 14) + 48);
   const pillX = rtl ? 1128 - pillW : 72;
   const family = rtl

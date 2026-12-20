@@ -92,7 +92,7 @@ export function csv(rows: (string | number | null | undefined)[][], filename: st
   });
 }
 
-export const LANGS = ["fr", "es", "ar", "ru"] as const;
+export const LANGS = ["fr", "es", "de", "tr", "ar", "ru"] as const;
 /** Split "/fr/blog/x" → { lang: "fr", path: "/blog/x" }; English has no prefix. */
 export function splitLang(path: string) {
   const m = /^\/(fr|es|ar|ru)(?=\/|$)/.exec(path || "/");

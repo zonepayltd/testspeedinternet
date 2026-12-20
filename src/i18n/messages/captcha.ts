@@ -91,4 +91,40 @@ const ru: CaptchaMessages = {
   privacy: "Встроенная проверка без сторонних трекеров",
 };
 
-export const captchaMessages: Record<Locale, CaptchaMessages> = { en, fr, es, ar, ru };
+const de: CaptchaMessages = {
+  verify: "Bestätigen Sie, dass Sie ein Mensch sind",
+  verifyHint: "Zum Bestätigen klicken",
+  verified: "Bestätigt",
+  title: "Lösen Sie das Puzzle",
+  subtitle: "Ziehen Sie den Schieberegler, um das Teil in die Lücke einzusetzen.",
+  slide: "Schieben, um das Bild zu vervollständigen",
+  refresh: "Neues Puzzle",
+  close: "Schließen",
+  checking: "Wird geprüft…",
+  success: "Fertig! Sie sind bestätigt.",
+  fail: "Nicht ganz, versuchen Sie es erneut.",
+  expired: "Das Puzzle ist abgelaufen. Hier ist ein neues.",
+  error: "Das Puzzle konnte nicht geladen werden. Bitte erneut versuchen.",
+  keyboard: "Bewegen Sie das Teil mit den Pfeiltasten und bestätigen Sie mit Enter.",
+  privacy: "Integrierte Prüfung, kein Tracking durch Dritte",
+};
+
+const tr: CaptchaMessages = {
+  verify: "İnsan olduğunuzu doğrulayın",
+  verifyHint: "Doğrulamak için tıklayın",
+  verified: "Doğrulandı",
+  title: "Yapbozu tamamlayın",
+  subtitle: "Parçayı boşluğa yerleştirmek için kaydırıcıyı sürükleyin.",
+  slide: "Resmi tamamlamak için kaydırın",
+  refresh: "Yeni yapboz",
+  close: "Kapat",
+  checking: "Kontrol ediliyor…",
+  success: "Tamam! Doğrulandınız.",
+  fail: "Tam olmadı, tekrar deneyin.",
+  expired: "Yapbozun süresi doldu. İşte yenisi.",
+  error: "Yapboz yüklenemedi. Tekrar deneyin.",
+  keyboard: "Parçayı ok tuşlarıyla hareket ettirin, onaylamak için Enter'a basın.",
+  privacy: "Yerleşik doğrulama, üçüncü taraf izleme yok",
+};
+
+export const captchaMessages: Record<Locale, CaptchaMessages> = { en, fr, es, de, tr, ar, ru };

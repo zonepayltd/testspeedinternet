@@ -46,6 +46,16 @@ const SITE_META: Record<Locale, { title: string; description: string }> = {
     description:
       "Mide gratis tu velocidad de internet en segundos: descarga, subida, ping y latencia en cualquier dispositivo. Test de velocidad preciso y sin instalar nada.",
   },
+  de: {
+    title: "Speedtest: Internetgeschwindigkeit kostenlos testen",
+    description:
+      "Kostenloser Speedtest: Internetgeschwindigkeit testen in 20 Sekunden – Download, Upload, Ping und Jitter. Genauer WLAN- und DSL-Speedtest auf jedem Gerät, ohne App.",
+  },
+  tr: {
+    title: "İnternet Hız Testi: WiFi ve İnternet Hızınızı Ücretsiz Ölçün",
+    description:
+      "Ücretsiz internet hız testi: indirme ve yükleme hızınızı, ping ve jitter değerlerinizi yaklaşık 20 saniyede ölçün. Her cihazda doğru WiFi hız testi, uygulama gerekmez.",
+  },
   ar: {
     title: "اختبار سرعة الإنترنت مجانًا: التنزيل والرفع والـ Ping",
     description:
@@ -128,7 +138,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
         name: "Test Speed Internet",
         description: SITE_META.en.description,
         publisher: { "@id": `${SITE_URL}/#organization` },
-        inLanguage: ["en", "fr", "es", "ar", "ru"],
+        inLanguage: ["en", "fr", "es", "de", "tr", "ar", "ru"],
       },
     ],
   };

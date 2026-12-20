@@ -174,6 +174,120 @@ const es: BlogMessages = {
   ogFallbackTitle: "Velocidad de internet: consejos y guías",
 };
 
+const de: BlogMessages = {
+  meta: {
+    title: "Blog: Ratgeber zu Internetgeschwindigkeit & WLAN",
+    description:
+      "Praktische Ratgeber zu Internetgeschwindigkeit, WLAN, Ping, Streaming und langsamen Verbindungen. Klare, geprüfte Tipps vom Redaktionsteam von TestSpeedInternet.",
+  },
+  index: {
+    eyebrow: "Blog & Ratgeber",
+    titleStart: "Internetgeschwindigkeit:",
+    titleHighlight: "Tipps & Ratgeber",
+    lead: "Klare, praktische Tipps, um Ihre Internetverbindung und Ihr WLAN zu Hause zu testen, zu verstehen und zu beschleunigen.",
+    all: "Alle Artikel",
+    categoriesLabel: "Kategorien",
+    featured: "Empfohlen",
+    latest: "Neueste Artikel",
+    readArticle: "Artikel lesen",
+    empty: "In dieser Kategorie gibt es noch keine Artikel. Schauen Sie bald wieder vorbei.",
+    emptyCta: "Geschwindigkeit testen",
+    viewAll: "Alle Artikel ansehen",
+  },
+  post: {
+    notFound: "Artikel nicht gefunden",
+    editorialTeam: "Redaktionsteam von TestSpeedInternet",
+    published: "Veröffentlicht",
+    updated: "Aktualisiert",
+    inThisArticle: "In diesem Artikel",
+    tocLabel: "Inhaltsverzeichnis",
+    faqHeading: "Häufig gestellte Fragen",
+    tagsLabel: "Tags",
+    authorBioStart:
+      "Wir schreiben praxisnahe, leicht verständliche Ratgeber zu Internetgeschwindigkeit, WLAN und Heimnetzwerken und prüfen jeden Artikel auf Richtigkeit. Lesen Sie unsere",
+    authorBioPolicy: "redaktionellen Richtlinien",
+    authorBioOr: "oder",
+    authorBioCorrection: "senden Sie uns eine Korrektur",
+    ctaTitle: "Prüfen Sie Ihre eigene Verbindung",
+    ctaText: "Messen Sie Download, Upload, Ping und Jitter in etwa 30 Sekunden. Kostenlos, ohne App.",
+    ctaButton: "Speedtest starten",
+    sideTitle: "Kostenloser Speedtest",
+    sideText: "Sehen Sie jetzt Ihren echten Download, Upload und Ping.",
+    sideCta: "Test starten",
+    keepReading: "Weiterlesen",
+    allArticles: "Alle Artikel",
+  },
+  categories: {
+    "Speed Testing": "Speedtests",
+    "WiFi & Routers": "WLAN & Router",
+    "Gaming & Latency": "Gaming & Latenz",
+    Streaming: "Streaming",
+    "Connection Types": "Anschlussarten",
+    Troubleshooting: "Fehlerbehebung",
+    "Privacy & Security": "Datenschutz & Sicherheit",
+    "Remote Work": "Homeoffice",
+  } as Record<string, string>,
+  minRead: "{n} Min. Lesezeit",
+  ogFallbackTitle: "Internetgeschwindigkeit: Tipps & Ratgeber",
+};
+
+const tr: BlogMessages = {
+  meta: {
+    title: "Blog: İnternet Hızı ve WiFi Rehberleri",
+    description:
+      "İnternet hızı, WiFi, ping, yayın ve yavaş bağlantıları düzeltme üzerine pratik rehberler. TestSpeedInternet editör ekibinden net ve denenmiş öneriler.",
+  },
+  index: {
+    eyebrow: "Blog ve Rehberler",
+    titleStart: "İnternet hızı",
+    titleHighlight: "ipuçları ve rehberler",
+    lead: "İnternet bağlantınızı ve ev WiFi ağınızı test etmek, anlamak ve hızlandırmak için net, pratik öneriler.",
+    all: "Tüm yazılar",
+    categoriesLabel: "Kategoriler",
+    featured: "Öne çıkan",
+    latest: "Son yazılar",
+    readArticle: "Yazıyı oku",
+    empty: "Bu kategoride henüz yazı yok. Yakında tekrar göz atın.",
+    emptyCta: "Hızınızı test edin",
+    viewAll: "Tüm yazıları gör",
+  },
+  post: {
+    notFound: "Yazı bulunamadı",
+    editorialTeam: "TestSpeedInternet Editör Ekibi",
+    published: "Yayınlanma",
+    updated: "Güncellenme",
+    inThisArticle: "Bu yazıda",
+    tocLabel: "İçindekiler",
+    faqHeading: "Sıkça sorulan sorular",
+    tagsLabel: "Etiketler",
+    authorBioStart:
+      "İnternet hızı, WiFi ve ev ağları hakkında pratik ve anlaşılır rehberler yazıyor, her yazının doğruluğunu kontrol ediyoruz. Göz atın:",
+    authorBioPolicy: "yayın ilkelerimiz",
+    authorBioOr: "veya",
+    authorBioCorrection: "bize bir düzeltme gönderin",
+    ctaTitle: "Kendi bağlantınızı kontrol edin",
+    ctaText: "İndirme, yükleme, ping ve jitter değerlerinizi yaklaşık 30 saniyede ölçün. Ücretsiz, uygulama gerekmez.",
+    ctaButton: "Hız testi yap",
+    sideTitle: "Ücretsiz hız testi",
+    sideText: "Gerçek indirme, yükleme ve ping değerlerinizi hemen görün.",
+    sideCta: "Testi başlat",
+    keepReading: "Okumaya devam edin",
+    allArticles: "Tüm yazılar",
+  },
+  categories: {
+    "Speed Testing": "Hız Testi",
+    "WiFi & Routers": "WiFi ve Modemler",
+    "Gaming & Latency": "Oyun ve Gecikme",
+    Streaming: "Yayın",
+    "Connection Types": "Bağlantı Türleri",
+    Troubleshooting: "Sorun Giderme",
+    "Privacy & Security": "Gizlilik ve Güvenlik",
+    "Remote Work": "Uzaktan Çalışma",
+  } as Record<string, string>,
+  minRead: "{n} dk okuma",
+  ogFallbackTitle: "İnternet hızı ipuçları ve rehberleri",
+};
+
 const ar: BlogMessages = {
   meta: {
     title: "المدونة: أدلة سرعة الإنترنت والواي فاي",
@@ -288,7 +402,7 @@ const ru: BlogMessages = {
   ogFallbackTitle: "Скорость интернета: советы и руководства",
 };
 
-export const blogMessages: Record<Locale, BlogMessages> = { en, fr, es, ar, ru };
+export const blogMessages: Record<Locale, BlogMessages> = { en, fr, es, de, tr, ar, ru };
 
 /** Translated label for a post category (stored as the English key); falls back to the raw value. */
 export function categoryLabel(category: string, locale: Locale): string {

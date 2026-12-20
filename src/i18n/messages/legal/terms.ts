@@ -250,6 +250,168 @@ const es: LegalDoc = {
   ],
 };
 
+const de: LegalDoc = {
+  meta: {
+    title: "Nutzungsbedingungen",
+    description:
+      "Die Bedingungen für Ihre Nutzung von TestSpeedInternet, einer kostenlosen Website für Speedtests und IP-Tools, betrieben von ZONEPAY LTD. Bitte lesen Sie sie sorgfältig.",
+  },
+  badge: "Rechtliches",
+  title: "Nutzungsbedingungen",
+  intro: "Diese Bedingungen regeln Ihre Nutzung von {brand}, betrieben von {company}. Durch die Nutzung der Website stimmen Sie ihnen zu.",
+  sections: [
+    {
+      id: "acceptance",
+      heading: "Annahme der Bedingungen",
+      body: [
+        "Durch den Zugriff auf oder die Nutzung von {brand} (der „Dienst“) erklären Sie sich mit diesen Nutzungsbedingungen einverstanden. Wenn Sie nicht einverstanden sind, nutzen Sie den Dienst bitte nicht.",
+      ],
+    },
+    {
+      id: "use-of-the-service",
+      heading: "Nutzung des Dienstes",
+      body: [
+        "Der Dienst wird kostenlos bereitgestellt, um Ihnen zu helfen, Ihre Internetverbindung zu messen und Informationen über Ihre IP-Adresse anzuzeigen. Sie dürfen ihn ausschließlich für persönliche und rechtmäßige Zwecke nutzen.",
+      ],
+    },
+    {
+      id: "accuracy",
+      heading: "Genauigkeit der Ergebnisse",
+      body: [
+        "Speedtest- und IP-Ergebnisse sind Schätzungen, die von Ihrem Gerät, Ihrem Netzwerk, Ihrem WLAN, Servern Dritter und den Bedingungen zum Zeitpunkt des Tests abhängen. Wir stellen sie nach bestem Bemühen bereit und garantieren weder ihre Genauigkeit noch, dass sie mit den Angaben Ihres Internetanbieters übereinstimmen.",
+      ],
+    },
+    {
+      id: "acceptable-use",
+      heading: "Zulässige Nutzung",
+      body: [
+        "Sie verpflichten sich, den Dienst nicht zu missbrauchen. Dazu gehören insbesondere Versuche, ihn zu stören, ihn mit automatisierten Anfragen zu überlasten, ihn zurückzuentwickeln (Reverse Engineering) oder ihn zu nutzen, um die Rechte anderer oder geltendes Recht zu verletzen.",
+      ],
+    },
+    {
+      id: "intellectual-property",
+      heading: "Geistiges Eigentum",
+      body: [
+        "Der Name {brand}, das Design, die Inhalte und die Software sind Eigentum von {company} und durch geltende Gesetze geschützt. Angezeigte Marken und Logos Dritter (wie Anbieterlogos) gehören ihren jeweiligen Inhabern. Um eine Rechtsverletzung zu melden, lesen Sie unsere [DMCA- und Urheberrechtsrichtlinie](/dmca).",
+      ],
+    },
+    {
+      id: "third-party-services",
+      heading: "Dienste Dritter",
+      body: [
+        "Der Dienst stützt sich auf Drittanbieter (darunter Cloudflare, ip-api.com, proxycheck.io, Logo.dev, flagcdn.com und OpenStreetMap). Wir sind nicht verantwortlich für die Verfügbarkeit, die Inhalte oder die Richtlinien dieser Dritten. Unsere [Datenschutzerklärung](/privacy) erläutert, welche Daten sie erhalten können.",
+      ],
+    },
+    {
+      id: "disclaimer",
+      heading: "Gewährleistungsausschluss",
+      body: [
+        "Der Dienst wird „wie besehen“ und „wie verfügbar“ ohne jegliche ausdrückliche oder stillschweigende Gewährleistung bereitgestellt, einschließlich der Eignung für einen bestimmten Zweck und der ununterbrochenen Verfügbarkeit.",
+      ],
+    },
+    {
+      id: "limitation-of-liability",
+      heading: "Haftungsbeschränkung",
+      body: [
+        "Soweit gesetzlich zulässig, haftet {company} nicht für indirekte, zufällige oder Folgeschäden, die sich aus Ihrer Nutzung des Dienstes oder der Unmöglichkeit seiner Nutzung ergeben.",
+      ],
+    },
+    {
+      id: "changes",
+      heading: "Änderungen dieser Bedingungen",
+      body: [
+        "Wir können diese Bedingungen von Zeit zu Zeit aktualisieren. Die fortgesetzte Nutzung des Dienstes nach Änderungen bedeutet, dass Sie die aktualisierten Bedingungen akzeptieren. Das Datum „Zuletzt aktualisiert“ gibt die neueste Fassung an.",
+      ],
+    },
+    {
+      id: "contact",
+      heading: "Kontakt",
+      body: ["Fragen zu diesen Bedingungen können Sie an {company} unter {email} oder über unsere [Kontaktseite](/contact) richten."],
+    },
+  ],
+};
+
+const tr: LegalDoc = {
+  meta: {
+    title: "Hizmet Koşulları",
+    description:
+      "ZONEPAY LTD tarafından işletilen ücretsiz internet hız testi ve IP araçları sitesi TestSpeedInternet'in kullanımını düzenleyen koşullar. Lütfen dikkatle okuyun.",
+  },
+  badge: "Yasal",
+  title: "Hizmet Koşulları",
+  intro: "Bu Koşullar, {company} tarafından işletilen {brand} hizmetini kullanımınızı düzenler. Siteyi kullanarak bu Koşulları kabul etmiş olursunuz.",
+  sections: [
+    {
+      id: "acceptance",
+      heading: "Koşulların kabulü",
+      body: [
+        "{brand} hizmetine (“hizmet”) erişerek veya hizmeti kullanarak bu Hizmet Koşulları ile bağlı olmayı kabul edersiniz. Kabul etmiyorsanız lütfen hizmeti kullanmayın.",
+      ],
+    },
+    {
+      id: "use-of-the-service",
+      heading: "Hizmetin kullanımı",
+      body: [
+        "Hizmet, internet bağlantınızı ölçmenize ve IP adresinizle ilgili bilgileri görüntülemenize yardımcı olmak amacıyla ücretsiz olarak sunulmaktadır. Hizmeti yalnızca kişisel ve yasal amaçlarla kullanabilirsiniz.",
+      ],
+    },
+    {
+      id: "accuracy",
+      heading: "Sonuçların doğruluğu",
+      body: [
+        "Hız testi ve IP sonuçları; cihazınıza, ağınıza, WiFi bağlantınıza, üçüncü taraf sunuculara ve test anındaki koşullara bağlı tahminlerdir. Bunları elimizden gelen en iyi şekilde sunarız; ancak doğruluklarını veya internet sağlayıcınızın verdiği değerlerle örtüştüklerini garanti etmeyiz.",
+      ],
+    },
+    {
+      id: "acceptable-use",
+      heading: "Kabul edilebilir kullanım",
+      body: [
+        "Hizmeti kötüye kullanmamayı kabul edersiniz; buna hizmeti aksatmaya çalışmak, otomatik isteklerle aşırı yüklemek, tersine mühendislik uygulamak veya başkalarının haklarını ya da yürürlükteki herhangi bir yasayı ihlal etmek için kullanmak dahildir.",
+      ],
+    },
+    {
+      id: "intellectual-property",
+      heading: "Fikri mülkiyet",
+      body: [
+        "{brand} adı, tasarımı, içeriği ve yazılımı {company} şirketine aittir ve yürürlükteki yasalarla korunmaktadır. Gösterilen üçüncü taraf ticari markaları ve logoları (sağlayıcı logoları gibi) ilgili sahiplerine aittir. Bir ihlali bildirmek için [DMCA ve Telif Hakkı Politikamıza](/dmca) bakın.",
+      ],
+    },
+    {
+      id: "third-party-services",
+      heading: "Üçüncü taraf hizmetleri",
+      body: [
+        "Hizmet, üçüncü taraf sağlayıcılara (Cloudflare, ip-api.com, proxycheck.io, Logo.dev, flagcdn.com ve OpenStreetMap dahil) dayanır. Bu üçüncü tarafların erişilebilirliğinden, içeriğinden veya politikalarından sorumlu değiliz. [Gizlilik Politikamız](/privacy), bu tarafların hangi verileri alabileceğini açıklar.",
+      ],
+    },
+    {
+      id: "disclaimer",
+      heading: "Garanti reddi",
+      body: [
+        "Hizmet, belirli bir amaca uygunluk ve kesintisiz erişilebilirlik dahil olmak üzere, açık veya zımni hiçbir garanti verilmeksizin “olduğu gibi” ve “mevcut olduğu şekliyle” sunulmaktadır.",
+      ],
+    },
+    {
+      id: "limitation-of-liability",
+      heading: "Sorumluluğun sınırlandırılması",
+      body: [
+        "Yasaların izin verdiği azami ölçüde, {company}, hizmeti kullanmanızdan veya kullanamamanızdan doğan dolaylı, arızi veya sonuç olarak ortaya çıkan zararlardan sorumlu tutulamaz.",
+      ],
+    },
+    {
+      id: "changes",
+      heading: "Bu koşullardaki değişiklikler",
+      body: [
+        "Bu Koşulları zaman zaman güncelleyebiliriz. Değişikliklerden sonra hizmeti kullanmaya devam etmeniz, güncellenmiş Koşulları kabul ettiğiniz anlamına gelir. “Son güncelleme” tarihi en son sürümü gösterir.",
+      ],
+    },
+    {
+      id: "contact",
+      heading: "İletişim",
+      body: ["Bu Koşullarla ilgili sorularınızı {email} adresinden veya [iletişim sayfamız](/contact) üzerinden {company} şirketine iletebilirsiniz."],
+    },
+  ],
+};
+
 const ar: LegalDoc = {
   meta: {
     title: "شروط الخدمة",
@@ -417,4 +579,4 @@ const ru: LegalDoc = {
   ],
 };
 
-export const termsMessages: Record<Locale, LegalDoc> = { en, fr, es, ar, ru };
+export const termsMessages: Record<Locale, LegalDoc> = { en, fr, es, de, tr, ar, ru };

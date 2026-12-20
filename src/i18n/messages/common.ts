@@ -201,6 +201,138 @@ const es: CommonMessages = {
   },
 };
 
+const de: CommonMessages = {
+  brandTagline: "Kostenloser Internet Speedtest",
+  skipToContent: "Zum Inhalt springen",
+  nav: {
+    speedTest: "Speedtest",
+    myIp: "Wie ist meine IP?",
+    ipRisk: "IP-Risiko-Score",
+    guide: "Speed-Ratgeber",
+    blog: "Blog",
+    contact: "Kontakt",
+    tools: "Tools",
+    resources: "Ressourcen",
+  },
+  runTest: "Speedtest starten",
+  openMenu: "Menü öffnen",
+  closeMenu: "Menü schließen",
+  theme: { label: "Design", light: "Hell", dark: "Dunkel", system: "System" },
+  language: "Sprache",
+  footer: {
+    about:
+      "Der schnellste Weg, Ihre Internetgeschwindigkeit zu testen. Messen Sie Download, Upload, Ping und Latenz kostenlos – ohne App, ohne Anmeldung, auf jedem Gerät.",
+    speedTests: "Speedtests",
+    resources: "Ressourcen",
+    company: "Unternehmen",
+    links: {
+      internet: "Internet Speedtest",
+      download: "Download-Speedtest",
+      upload: "Upload-Speedtest",
+      ping: "Ping- & Latenztest",
+      wifi: "WLAN-Speedtest",
+      myIp: "Wie ist meine IP?",
+      ipRisk: "IP-Risiko-Score",
+      howItWorks: "So funktioniert's",
+      blog: "Blog",
+      faq: "FAQ",
+      goodSpeed: "Was ist eine gute Geschwindigkeit?",
+      about: "Über uns",
+      editorial: "Redaktionelle Richtlinien",
+      contact: "Kontakt",
+      privacy: "Datenschutzerklärung",
+      cookies: "Cookie-Richtlinie",
+      terms: "Nutzungsbedingungen",
+      dmca: "DMCA",
+      sitemap: "Sitemap",
+    },
+    seo:
+      "TestSpeedInternet ist ein kostenloser Internet Speedtest, der Download-Geschwindigkeit, Upload-Geschwindigkeit und Ping Ihres Breitbandanschlusses in Echtzeit misst. Ob WLAN, Glasfaser, 5G oder Kabel: Mit einem schnellen Speedtest prüfen Sie, ob Sie die Bandbreite erhalten, für die Sie Ihren Internetanbieter bezahlen.",
+    rights: "Alle Rechte vorbehalten.",
+    operatedBy: "Betrieben von",
+  },
+  consent: {
+    text: "Wir verwenden Cookies für grundlegende Funktionen, Analysen und zur Anzeige von Werbung (Google AdSense). Sie können alle akzeptieren oder nicht notwendige ablehnen. Mehr dazu in unserer",
+    privacy: "Datenschutzerklärung",
+    decline: "Ablehnen",
+    accept: "Alle akzeptieren",
+  },
+  common: {
+    advertisement: "Anzeige",
+    readMore: "Weiterlesen",
+    minRead: "Min. Lesezeit",
+    home: "Startseite",
+    learnMore: "Mehr erfahren",
+    backHome: "Zur Startseite",
+  },
+};
+
+const tr: CommonMessages = {
+  brandTagline: "Ücretsiz İnternet Hız Testi",
+  skipToContent: "İçeriğe geç",
+  nav: {
+    speedTest: "Hız Testi",
+    myIp: "IP Adresim Nedir?",
+    ipRisk: "IP Risk Skoru",
+    guide: "Hız Rehberi",
+    blog: "Blog",
+    contact: "İletişim",
+    tools: "Araçlar",
+    resources: "Kaynaklar",
+  },
+  runTest: "Hız Testini Başlat",
+  openMenu: "Menüyü aç",
+  closeMenu: "Menüyü kapat",
+  theme: { label: "Tema", light: "Açık", dark: "Koyu", system: "Sistem" },
+  language: "Dil",
+  footer: {
+    about:
+      "İnternet hızınızı test etmenin en hızlı yolu. İndirme hızınızı, yükleme hızınızı, ping ve gecikme değerlerinizi ücretsiz ölçün. Uygulama yok, kayıt yok, her cihazda çalışır.",
+    speedTests: "Hız Testleri",
+    resources: "Kaynaklar",
+    company: "Şirket",
+    links: {
+      internet: "İnternet Hız Testi",
+      download: "İndirme Hızı Testi",
+      upload: "Yükleme Hızı Testi",
+      ping: "Ping ve Gecikme Testi",
+      wifi: "WiFi Hız Testi",
+      myIp: "IP Adresim Nedir?",
+      ipRisk: "IP Risk Skoru",
+      howItWorks: "Nasıl Çalışır?",
+      blog: "Blog",
+      faq: "SSS",
+      goodSpeed: "İyi İnternet Hızı Nedir?",
+      about: "Hakkımızda",
+      editorial: "Yayın İlkeleri",
+      contact: "İletişim",
+      privacy: "Gizlilik Politikası",
+      cookies: "Çerez Politikası",
+      terms: "Kullanım Koşulları",
+      dmca: "DMCA",
+      sitemap: "Site Haritası",
+    },
+    seo:
+      "TestSpeedInternet, geniş bant bağlantınızın indirme hızını, yükleme hızını ve ping değerini gerçek zamanlı ölçen ücretsiz bir internet hız testi aracıdır. WiFi, fiber, 5G veya kablo internet kullanıyor olun; internet servis sağlayıcınıza ödediğiniz bant genişliğini alıp almadığınızı hızlı bir hız testiyle kontrol edin.",
+    rights: "Tüm hakları saklıdır.",
+    operatedBy: "İşleten:",
+  },
+  consent: {
+    text: "Temel özellikler, analiz ve reklam gösterimi (Google AdSense) için çerezler kullanıyoruz. Tümünü kabul edebilir veya zorunlu olmayanları reddedebilirsiniz. Ayrıntılar için",
+    privacy: "Gizlilik Politikamıza bakın",
+    decline: "Reddet",
+    accept: "Tümünü kabul et",
+  },
+  common: {
+    advertisement: "Reklam",
+    readMore: "Devamını oku",
+    minRead: "dk okuma",
+    home: "Ana sayfa",
+    learnMore: "Daha fazla bilgi",
+    backHome: "Ana sayfaya dön",
+  },
+};
+
 const ar: CommonMessages = {
   brandTagline: "اختبار سرعة الإنترنت مجانًا",
   skipToContent: "الانتقال إلى المحتوى",
@@ -333,4 +465,4 @@ const ru: CommonMessages = {
   },
 };
 
-export const commonMessages: Record<Locale, CommonMessages> = { en, fr, es, ar, ru };
+export const commonMessages: Record<Locale, CommonMessages> = { en, fr, es, de, tr, ar, ru };

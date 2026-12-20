@@ -436,6 +436,296 @@ const es: IpMessages = {
   ],
 };
 
+const de: IpMessages = {
+  meta: {
+    title: "Wie ist meine IP? IP-Adresse, Anbieter & Standort",
+    description:
+      "Wie ist meine IP-Adresse? Sehen Sie sofort Ihre öffentliche IPv4- und IPv6-Adresse, Ihren Internetanbieter, den Standort auf der Karte und einen IP-Risiko-Check.",
+    keywords: [
+      "wie ist meine ip",
+      "meine ip adresse",
+      "ip adresse herausfinden",
+      "was ist meine ip",
+      "ip adresse anzeigen",
+      "öffentliche ip adresse",
+      "ip abfrage",
+      "ipv4 ipv6",
+      "mein internetanbieter",
+      "ip standort",
+    ],
+  },
+  breadcrumb: "Wie ist meine IP",
+  hero: {
+    eyebrow: "IP-Adresse abfragen",
+    titleA: "Wie ist meine",
+    titleB: "IP-Adresse?",
+    lead: "Ihre öffentliche IP-Adresse, ihr ungefährer Standort auf der Karte und Details zu Ihrem Internetanbieter. Kostenlos, sofort und privat.",
+  },
+  details: {
+    yourIp: "Ihre öffentliche IP-Adresse",
+    detecting: "IP-Adresse wird ermittelt…",
+    copy: "IP-Adresse kopieren",
+    copyShort: "Kopieren",
+    copied: "Kopiert",
+    copiedAnnounce: "IP-Adresse in die Zwischenablage kopiert",
+    errorTitle: "Wir konnten Ihre IP-Adresse nicht ermitteln",
+    errorText: "Der Abfragedienst hat nicht geantwortet. Prüfen Sie Ihre Verbindung, deaktivieren Sie Inhaltsblocker für diese Seite und versuchen Sie es erneut.",
+    retry: "Erneut versuchen",
+    mapTitle: "Ungefährer Standort Ihrer IP-Adresse",
+    mapUnavailable: "Für diese IP ist kein Standort verfügbar",
+    mapLoading: "Karte wird geladen…",
+    mapNote: "Der Standort ist ungefähr (auf Stadtebene) und basiert auf den Registrierungsdaten der IP, nicht auf GPS.",
+    detailsTitle: "Verbindungsdetails",
+    labels: {
+      isp: "Internetanbieter (ISP)",
+      asn: "ASN / Netzwerk",
+      org: "Organisation",
+      country: "Land",
+      city: "Stadt / Region",
+      postal: "Postleitzahl",
+      timezone: "Zeitzone",
+      localTime: "Ortszeit",
+      coords: "Koordinaten",
+      version: "IP-Version",
+    },
+    versionV4: "IPv4",
+    versionV6: "IPv6",
+  },
+  links: {
+    speed: "Internetgeschwindigkeit testen",
+    risk: "IP-Risikowert prüfen",
+  },
+  learn: {
+    kicker: "Wissen",
+    title: "Ihre IP-Adresse verstehen",
+    lead: "Alles Wichtige über IP-Adressen, verständlich erklärt.",
+    cards: [
+      {
+        title: "Was ist eine IP-Adresse?",
+        text: "Eine IP-Adresse (Internet Protocol) ist eine eindeutige Nummer, die Ihre Verbindung im Internet identifiziert. Websites nutzen sie, um Daten an Sie zurückzusenden – ähnlich wie eine Postanschrift für Ihr Netzwerk.",
+      },
+      {
+        title: "IPv4 vs. IPv6",
+        text: "IPv4 sieht aus wie 192.0.2.1 und ist noch immer das häufigste Format. IPv6 ist neuer und länger (zum Beispiel 2001:db8::1) und wurde eingeführt, weil die IPv4-Adressen weltweit ausgegangen sind.",
+      },
+      {
+        title: "Öffentliche vs. private IP",
+        text: "Ihre öffentliche IP sieht das Internet; sie wird von Ihrem Anbieter vergeben. Private IPs (wie 192.168.x.x oder 10.x.x.x) werden nur innerhalb Ihres Heim- oder Büronetzwerks hinter dem Router verwendet.",
+      },
+      {
+        title: "Dynamische vs. statische IP",
+        text: "Die meisten privaten Anschlüsse erhalten eine dynamische IP, die sich beim Neustart des Routers oder nach Ablauf der Zuteilung ändern kann. Eine statische IP ändert sich nie und wird meist Geschäftskunden angeboten, oft gegen Aufpreis.",
+      },
+      {
+        title: "Wer vergibt IP-Adressen?",
+        text: "Die IANA verteilt große Adressblöcke an fünf regionale Internet-Registrierungsstellen (ARIN, RIPE NCC, APNIC, LACNIC und AFRINIC). Diese teilen Bereiche den Internetanbietern zu, die dann Ihrer Verbindung eine Adresse zuweisen.",
+      },
+      {
+        title: "So verbergen Sie Ihre IP",
+        text: "Ein VPN oder Proxy leitet Ihren Datenverkehr über einen anderen Server, sodass Websites dessen IP statt Ihrer sehen. Das erhöht die Privatsphäre und lässt Sie an einem anderen Ort erscheinen.",
+      },
+    ],
+  },
+  reveals: {
+    title: "Was Ihre IP-Adresse verrät – und was nicht",
+    lead: "Jede Website, die Sie besuchen, sieht Ihre öffentliche IP. Das lässt sich daraus über Sie ableiten.",
+    canTitle: "Über Ihre IP sichtbar",
+    can: [
+      "Ihre ungefähre Stadt oder Region und Ihr Land",
+      "Ihr Internetanbieter (ISP) oder die Organisation, der die Adresse gehört",
+      "Das Netzwerk (ASN), aus dem Ihr Datenverkehr kommt",
+      "Ihre wahrscheinliche Zeitzone",
+      "Ob die Adresse zu einem VPN, Proxy oder Rechenzentrum gehört",
+    ],
+    cannotTitle: "Über Ihre IP nicht sichtbar",
+    cannot: [
+      "Ihr Name oder Ihre Identität",
+      "Ihre genaue Anschrift oder GPS-Position",
+      "Ihre E-Mail-Adresse, Telefonnummer oder Passwörter",
+      "Der Inhalt verschlüsselter (HTTPS-)Seiten, die Sie besuchen",
+      "Welches Gerät in Ihrem Heimnetzwerk gerade genutzt wird",
+    ],
+    note: "Nur Ihr Internetanbieter kann eine IP-Adresse einem bestimmten Kunden zuordnen, und er gibt diese Information normalerweise nur heraus, wenn er gesetzlich dazu verpflichtet ist.",
+  },
+  faqTitle: "FAQ zur IP-Adresse",
+  faqLead: "Kurze Antworten auf die häufigsten Fragen rund um IP-Adressen.",
+  faq: [
+    {
+      q: "Wie ist meine IP-Adresse?",
+      a: "Ihre IP-Adresse wird oben auf dieser Seite angezeigt. Es ist die öffentliche IP, die Ihr Internetanbieter Ihrer Verbindung zugewiesen hat. Darüber erkennen Websites und Onlinedienste Ihre Verbindung und senden Daten an Sie zurück.",
+    },
+    {
+      q: "Ist es gefährlich, meine IP-Adresse anzuzeigen?",
+      a: "Ihre öffentliche IP ist für jede Website sichtbar, die Sie besuchen. Sie hier zu sehen, ist also normal und unbedenklich. Sie verrät weder Ihren Namen noch Ihre genaue Anschrift, sondern nur Ihre ungefähre Stadt und Ihren Internetanbieter. Nutzen Sie ein VPN, wenn Sie sie verbergen möchten.",
+    },
+    {
+      q: "Warum ist mein Standort auf der Karte nicht genau?",
+      a: "Die IP-basierte Standortbestimmung ist nur ungefähr. Sie beruht darauf, wo Ihr Internetanbieter die IP-Adresse registriert hat – oft Ihre Stadt oder eine Stadt in der Nähe, nicht Ihre genaue Adresse. Mobilfunk- und VPN-Verbindungen können noch weiter entfernt erscheinen.",
+    },
+    {
+      q: "Wie kann ich meine IP-Adresse ändern oder verbergen?",
+      a: "Sie können Ihre IP ändern, indem Sie Ihren Router neu starten (bei einer dynamischen IP), Ihren Anbieter kontaktieren oder ein VPN bzw. einen Proxy-Server nutzen. Ein VPN ist der einfachste Weg, Ihre echte IP zu verbergen und an einem anderen Ort zu erscheinen.",
+    },
+    {
+      q: "Was ist der Unterschied zwischen IPv4 und IPv6?",
+      a: "IPv4 nutzt ein 32-Bit-Format (z. B. 192.0.2.1) mit rund 4,3 Milliarden Adressen. IPv6 nutzt ein 128-Bit-Format (z. B. 2001:db8::1) mit einem praktisch unbegrenzten Vorrat und wurde für die wachsende Zahl internetfähiger Geräte entwickelt.",
+    },
+    {
+      q: "Warum ändert sich meine IP-Adresse?",
+      a: "Die meisten Internetanbieter vergeben dynamische IP-Adressen. Ihre Adresse kann sich ändern, wenn sich Ihr Router neu verbindet, nach einem Stromausfall oder wenn der Anbieter seinen Adresspool erneuert. Brauchen Sie eine Adresse, die sich nie ändert, fragen Sie Ihren Anbieter nach einer statischen IP.",
+    },
+    {
+      q: "Warum unterscheidet sich die hier angezeigte IP von der in meinen Geräteeinstellungen?",
+      a: "Ihre Geräteeinstellungen zeigen meist eine private IP (z. B. 192.168.1.20), die Ihr Router vergibt. Diese Seite zeigt Ihre öffentliche IP – die eine Adresse, mit der Ihr Router stellvertretend für alle Geräte in Ihrem Zuhause mit dem Internet kommuniziert.",
+    },
+  ],
+};
+
+const tr: IpMessages = {
+  meta: {
+    title: "IP Adresim Ne? Genel IP, İnternet Sağlayıcı ve Konum",
+    description:
+      "IP adresim ne? Genel IPv4 ve IPv6 adresinizi, internet servis sağlayıcınızı, haritadaki konumunuzu ve IP risk kontrolünü anında görün. Ücretsiz, hızlı ve gizli.",
+    keywords: [
+      "ip adresim ne",
+      "ip adresim",
+      "ip adresi öğrenme",
+      "ip adresimi göster",
+      "ip sorgulama",
+      "ip adresi bulma",
+      "genel ip adresi",
+      "ipv4 ipv6",
+      "internet sağlayıcım",
+      "ip konum",
+    ],
+  },
+  breadcrumb: "IP Adresim Ne",
+  hero: {
+    eyebrow: "IP adresi sorgulama",
+    titleA: "IP adresim",
+    titleB: "ne?",
+    lead: "Genel IP adresiniz, haritadaki yaklaşık konumu ve internet sağlayıcınızla ilgili ayrıntılar. Ücretsiz, anında ve gizli.",
+  },
+  details: {
+    yourIp: "Genel IP adresiniz",
+    detecting: "IP adresiniz tespit ediliyor…",
+    copy: "IP adresini kopyala",
+    copyShort: "Kopyala",
+    copied: "Kopyalandı",
+    copiedAnnounce: "IP adresi panoya kopyalandı",
+    errorTitle: "IP adresinizi tespit edemedik",
+    errorText: "Sorgulama hizmeti yanıt vermedi. Bağlantınızı kontrol edin, bu sayfa için içerik engelleyicileri kapatın ve tekrar deneyin.",
+    retry: "Tekrar dene",
+    mapTitle: "IP adresinizin yaklaşık konumu",
+    mapUnavailable: "Bu IP için konum bilgisi yok",
+    mapLoading: "Harita yükleniyor…",
+    mapNote: "Konum yaklaşıktır (şehir düzeyinde) ve GPS'e değil, IP kayıt verilerine dayanır.",
+    detailsTitle: "Bağlantı ayrıntıları",
+    labels: {
+      isp: "İnternet sağlayıcı (ISP)",
+      asn: "ASN / Ağ",
+      org: "Kuruluş",
+      country: "Ülke",
+      city: "Şehir / Bölge",
+      postal: "Posta kodu",
+      timezone: "Saat dilimi",
+      localTime: "Yerel saat",
+      coords: "Koordinatlar",
+      version: "IP sürümü",
+    },
+    versionV4: "IPv4",
+    versionV6: "IPv6",
+  },
+  links: {
+    speed: "İnternet hızınızı test edin",
+    risk: "IP risk puanınızı kontrol edin",
+  },
+  learn: {
+    kicker: "Bilgi",
+    title: "IP adresinizi anlamak",
+    lead: "IP adresleri hakkında bilmeniz gereken her şey, sade bir dille.",
+    cards: [
+      {
+        title: "IP adresi nedir?",
+        text: "IP (İnternet Protokolü) adresi, bağlantınızı internette tanımlayan benzersiz bir numaradır. Web siteleri verileri size geri göndermek için bunu kullanır; tıpkı ağınızın posta adresi gibi.",
+      },
+      {
+        title: "IPv4 ve IPv6",
+        text: "IPv4, 192.0.2.1 gibi görünür ve hâlâ en yaygın biçimdir. IPv6 daha yeni ve daha uzundur (örneğin 2001:db8::1); dünyada IPv4 adresleri tükendiği için geliştirilmiştir.",
+      },
+      {
+        title: "Genel ve özel IP",
+        text: "Genel IP'niz internetin gördüğü adrestir ve internet sağlayıcınız tarafından atanır. Özel IP'ler (192.168.x.x veya 10.x.x.x gibi) yalnızca modeminizin arkasındaki ev veya ofis ağında kullanılır.",
+      },
+      {
+        title: "Dinamik ve statik IP",
+        text: "Çoğu ev bağlantısı, modem yeniden başladığında veya kiralama süresi dolduğunda değişebilen dinamik bir IP alır. Statik IP hiç değişmez ve genellikle işletmelere, çoğu zaman ek ücretle sunulur.",
+      },
+      {
+        title: "IP adreslerini kim atar?",
+        text: "IANA büyük adres bloklarını beş Bölgesel İnternet Kayıt Kuruluşuna (ARIN, RIPE NCC, APNIC, LACNIC ve AFRINIC) dağıtır. Bunlar adres aralıklarını internet sağlayıcılarına verir, sağlayıcılar da bağlantınıza bir adres atar.",
+      },
+      {
+        title: "IP adresinizi nasıl gizlersiniz?",
+        text: "VPN veya proxy, trafiğinizi başka bir sunucu üzerinden yönlendirir; böylece web siteleri sizin IP'niz yerine o sunucunun IP'sini görür. Bu gizliliği artırır ve farklı bir konumda görünmenizi sağlayabilir.",
+      },
+    ],
+  },
+  reveals: {
+    title: "IP adresiniz neyi gösterir, neyi göstermez?",
+    lead: "Ziyaret ettiğiniz her web sitesi genel IP'nizi görebilir. İşte bununla sizin hakkınızda neler öğrenilebileceği.",
+    canTitle: "IP'nizden görünenler",
+    can: [
+      "Yaklaşık şehriniz veya bölgeniz ve ülkeniz",
+      "İnternet sağlayıcınız (ISP) veya adresin sahibi olan kuruluş",
+      "Trafiğinizin geldiği ağ (ASN)",
+      "Muhtemel saat diliminiz",
+      "Adresin bir VPN'e, proxy'ye veya veri merkezine ait olup olmadığı",
+    ],
+    cannotTitle: "IP'nizden görünmeyenler",
+    cannot: [
+      "Adınız veya kimliğiniz",
+      "Tam açık adresiniz veya GPS konumunuz",
+      "E-posta adresiniz, telefon numaranız veya şifreleriniz",
+      "Ziyaret ettiğiniz şifreli (HTTPS) sayfaların içeriği",
+      "Ev ağınızda hangi cihazın kullanıldığı",
+    ],
+    note: "Bir IP adresini belirli bir aboneyle yalnızca internet sağlayıcınız eşleştirebilir ve bu bilgiyi normalde yalnızca yasal olarak zorunlu olduğunda paylaşır.",
+  },
+  faqTitle: "IP adresi hakkında SSS",
+  faqLead: "IP adresleriyle ilgili en sık sorulan sorulara kısa yanıtlar.",
+  faq: [
+    {
+      q: "IP adresim ne?",
+      a: "IP adresiniz bu sayfanın en üstünde gösterilir. Bu, internet servis sağlayıcınızın bağlantınıza atadığı genel IP'dir; web siteleri ve çevrimiçi hizmetler bağlantınızı bununla tanır ve verileri size geri gönderir.",
+    },
+    {
+      q: "IP adresimi görmek tehlikeli mi?",
+      a: "Genel IP'niz ziyaret ettiğiniz her web sitesine görünür, bu yüzden onu burada görmeniz normal ve güvenlidir. Adınızı veya tam ev adresinizi değil, yalnızca yaklaşık şehrinizi ve internet sağlayıcınızı ortaya koyar. Gizli tutmak istiyorsanız VPN kullanın.",
+    },
+    {
+      q: "Haritadaki konumum neden tam doğru değil?",
+      a: "IP tabanlı konum yaklaşıktır. İnternet sağlayıcınızın IP adresini nerede kaydettiğine dayanır; bu genellikle sizin şehriniz veya yakın bir şehirdir, tam sokak adresiniz değil. Mobil ve VPN bağlantıları daha da uzakta görünebilir.",
+    },
+    {
+      q: "IP adresimi nasıl değiştirebilir veya gizleyebilirim?",
+      a: "IP'nizi modeminizi yeniden başlatarak (dinamik IP için), internet sağlayıcınızla iletişime geçerek ya da bir VPN veya proxy sunucusu kullanarak değiştirebilirsiniz. Gerçek IP'nizi gizleyip başka bir konumda görünmenin en kolay yolu VPN'dir.",
+    },
+    {
+      q: "IPv4 ile IPv6 arasındaki fark nedir?",
+      a: "IPv4, yaklaşık 4,3 milyar adres sunan 32 bitlik bir biçim kullanır (ör. 192.0.2.1). IPv6 ise neredeyse sınırsız adres sunan 128 bitlik bir biçim kullanır (ör. 2001:db8::1) ve internete bağlı cihaz sayısındaki artışı karşılamak için geliştirilmiştir.",
+    },
+    {
+      q: "IP adresim neden değişiyor?",
+      a: "Çoğu internet sağlayıcı dinamik IP adresi atar. Adresiniz modeminiz yeniden bağlandığında, bir elektrik kesintisinden sonra veya sağlayıcı adres havuzunu yenilediğinde değişebilir. Hiç değişmeyen bir adrese ihtiyacınız varsa sağlayıcınızdan statik IP isteyin.",
+    },
+    {
+      q: "Burada görünen IP neden cihaz ayarlarımdakinden farklı?",
+      a: "Cihaz ayarlarınız genellikle modeminizin verdiği özel bir IP'yi (ör. 192.168.1.20) gösterir. Bu sayfa ise genel IP'nizi, yani modeminizin evinizdeki tüm cihazlar adına internetle iletişim kurmak için kullandığı tek adresi gösterir.",
+    },
+  ],
+};
+
 const ar: IpMessages = {
   meta: {
     title: "ما هو عنوان IP الخاص بي؟ عنوان IP العام والموقع ومزود الخدمة",
@@ -723,4 +1013,4 @@ const ru: IpMessages = {
   ],
 };
 
-export const ipMessages: Record<Locale, IpMessages> = { en, fr, es, ar, ru };
+export const ipMessages: Record<Locale, IpMessages> = { en, fr, es, de, tr, ar, ru };

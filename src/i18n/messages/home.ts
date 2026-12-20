@@ -588,6 +588,396 @@ const es: HomeMessages = {
   },
 };
 
+const de: HomeMessages = {
+  meta: {
+    title: "Speedtest: Internet Geschwindigkeit testen – WLAN & DSL",
+    description:
+      "Kostenloser Speedtest: Testen Sie Ihre Internet Geschwindigkeit – Download, Upload, Ping und Jitter in rund 20 Sekunden. Für WLAN, DSL und Glasfaser, ohne App.",
+    keywords: [
+      "speedtest",
+      "internet geschwindigkeit testen",
+      "internet speedtest",
+      "wlan speedtest",
+      "dsl speedtest",
+      "geschwindigkeitstest",
+      "bandbreite testen",
+      "ping test",
+    ],
+  },
+  hero: {
+    eyebrow: "Kostenlos · Ohne Anmeldung · Ergebnisse in Echtzeit",
+    titleLead: "Testen Sie Ihre Internet Geschwindigkeit",
+    titleHighlight: "in Sekunden",
+    intro:
+      "Messen Sie Download, Upload, Ping und Jitter auf jedem Gerät. Starten Sie den Test und finden Sie heraus, ob Sie die Geschwindigkeit bekommen, für die Sie bezahlen.",
+  },
+  trust: [
+    { title: "100 % kostenlos", text: "Unbegrenzte Tests, keine versteckten Kosten" },
+    { title: "Ohne Anmeldung", text: "Kein Konto, keine App nötig" },
+    { title: "Privat", text: "Wir verkaufen Ihre Testdaten niemals" },
+    { title: "Jedes Gerät", text: "Smartphone, Tablet, Laptop oder PC" },
+  ],
+  metrics: {
+    kicker: "Ergebnisse verstehen",
+    title: "Was Ihre Speedtest-Ergebnisse bedeuten",
+    intro:
+      "Ein Speedtest liefert Ihnen vier Werte. Hier erfahren Sie, was jeder davon misst und welcher Wert für einen typischen Heimanschluss gut ist.",
+    goodLabel: "Guter Wert",
+    items: [
+      {
+        name: "Download-Geschwindigkeit",
+        unit: "Mbit/s",
+        text: "Wie schnell Ihr Anschluss Daten aus dem Internet empfängt. Sie bestimmt Streaming-Qualität, Ladezeiten von Webseiten, App-Updates und Downloads.",
+        good: "25 Mbit/s oder mehr",
+      },
+      {
+        name: "Upload-Geschwindigkeit",
+        unit: "Mbit/s",
+        text: "Wie schnell Sie Daten senden können. Wichtig für Videoanrufe, das Hochladen von Fotos und Videos, Cloud-Backups und Livestreams.",
+        good: "10 Mbit/s oder mehr",
+      },
+      {
+        name: "Ping (Latenz)",
+        unit: "ms",
+        text: "Die Zeit, die ein kleines Datenpaket zu einem Server und zurück braucht. Je niedriger, desto besser: Spiele, Anrufe und Surfen reagieren dann schneller.",
+        good: "Unter 50 ms",
+      },
+      {
+        name: "Jitter",
+        unit: "ms",
+        text: "Wie stark Ihr Ping von Moment zu Moment schwankt. Ein niedriger Jitter bedeutet eine stabile Verbindung ohne Lag-Spitzen oder abgehackte Anrufe.",
+        good: "Unter 30 ms",
+      },
+    ],
+  },
+  features: {
+    kicker: "Warum TestSpeedInternet",
+    title: "Ein schneller, genauer und privater Speedtest",
+    intro: "Alles, was Sie zum Prüfen Ihrer Verbindung brauchen – und nichts darüber hinaus.",
+    items: [
+      {
+        title: "Sofort und genau",
+        text: "Präzise Werte für Download, Upload und Ping in Sekunden – dank mehrerer paralleler Verbindungen, die Ihre Leitung voll auslasten.",
+      },
+      {
+        title: "Kostenlos und privat",
+        text: "Keine Anmeldung, keine App und kein Verkauf persönlicher Daten. Seite öffnen, auf GO drücken, Ergebnis ablesen.",
+      },
+      {
+        title: "Auf jedem Gerät",
+        text: "Testen Sie auf Smartphone, Tablet, Laptop oder PC in jedem modernen Browser. Das Tool passt sich jedem Bildschirm an.",
+      },
+      {
+        title: "WLAN, Glasfaser, 5G und Kabel",
+        text: "Egal welche Anschlussart: Messen Sie die tatsächliche Bandbreite, die Ihr Internetanbieter liefert.",
+      },
+      {
+        title: "Globales Netzwerk",
+        text: "Die Tests laufen über ein weltweites Edge-Netzwerk, sodass Ihre Daten einen echten Internetweg zu einem nahen Server nehmen.",
+      },
+      {
+        title: "Klare, ehrliche Ergebnisse",
+        text: "Verständliche Erklärungen zu jedem Wert, damit Sie wissen, ob Ihre Verbindung zu Ihrer Nutzung passt.",
+      },
+    ],
+  },
+  steps: {
+    kicker: "So funktioniert's",
+    title: "In drei Schritten zur Messung Ihrer Verbindung",
+    intro: "Keine Downloads, keine Einrichtung. Der gesamte Test dauert weniger als eine Minute.",
+    items: [
+      { title: "GO drücken", text: "Starten Sie den Test mit einem Klick. Er läuft komplett in Ihrem Browser." },
+      {
+        title: "Wir messen Ihre Leitung",
+        text: "Wir tauschen Daten mit einem nahen Server aus, um Ping, Jitter, Download- und Upload-Geschwindigkeit zu messen.",
+      },
+      {
+        title: "Ergebnisse ablesen",
+        text: "Sehen Sie Ihre Geschwindigkeit in Mbit/s und vergleichen Sie sie mit Ihrem Tarif und dem, was Ihre Anwendungen brauchen.",
+      },
+    ],
+    cta: "So funktioniert der Test",
+  },
+  needs: {
+    kicker: "Geschwindigkeits-Ratgeber",
+    title: "Wie viel Internet Geschwindigkeit brauchen Sie?",
+    intro:
+      "Die nötige Geschwindigkeit hängt davon ab, was Sie online machen und wie viele Geräte sich Ihren Anschluss teilen. Vergleichen Sie Ihr Ergebnis mit dieser Tabelle.",
+    colUse: "Ihre Nutzung",
+    colSpeed: "Empfohlener Download",
+    rows: [
+      { use: "Surfen und E-Mail", speed: "5–10 Mbit/s" },
+      { use: "Streaming in HD", speed: "10–25 Mbit/s" },
+      { use: "4K-Streaming und Online-Gaming", speed: "25–100 Mbit/s" },
+      { use: "Mehrere Nutzer, 4K und Homeoffice", speed: "100–500 Mbit/s" },
+      { use: "Intensive Haushalte und Creator", speed: "500–1.000+ Mbit/s" },
+    ],
+    guideCta: "Zum vollständigen Ratgeber",
+    runCta: "Speedtest starten",
+  },
+  tools: {
+    kicker: "Kostenlose Tools",
+    title: "Weitere Möglichkeiten, Ihre Verbindung zu prüfen",
+    intro: "Gezielte Tests für jeden Teil Ihrer Verbindung sowie Tools zur Analyse Ihrer IP-Adresse.",
+  },
+  about: {
+    title: "Warum sollten Sie Ihre Internet Geschwindigkeit testen?",
+    paragraphs: [
+      "Internetanbieter werben mit Geschwindigkeiten „bis zu“ einer bestimmten Anzahl Megabit pro Sekunde. Die tatsächliche Geschwindigkeit hängt jedoch von der Tageszeit, Ihrem WLAN, Ihren Geräten und der Netzauslastung ab. Ein kurzer Speedtest zeigt Ihnen, welche Download- und Upload-Geschwindigkeit und welche Latenz gerade wirklich bei Ihrem Gerät ankommen.",
+      "Regelmäßige Tests helfen, Probleme früh zu erkennen: Wenn Streams puffern, Videoanrufe einfrieren oder Spiele laggen, zeigen Ihre Ergebnisse, ob es am Tarif, am WLAN oder an etwas anderem liegt. Die Werte sind auch nützlich, wenn Sie Ihren Anbieter kontaktieren oder vor einem Wechsel Angebote vergleichen.",
+      "Für das genaueste Ergebnis testen Sie per LAN-Kabel, pausieren andere Downloads und Streams und führen den Test zwei- bis dreimal zu verschiedenen Uhrzeiten durch. Der Vergleich von WLAN- und Kabelergebnis zeigt, wie viel Geschwindigkeit Ihr Funknetz kostet.",
+    ],
+  },
+  guides: {
+    kicker: "Ratgeber",
+    title: "Ratgeber für eine schnellere Verbindung",
+    intro: "Verständliche Hilfe zu WLAN, Ping, Streaming und langsamem Internet.",
+    all: "Alle Artikel",
+  },
+  faq: {
+    kicker: "FAQ",
+    title: "Häufig gestellte Fragen",
+    items: [
+      {
+        q: "Was ist eine gute Internet Geschwindigkeit?",
+        a: "Für die meisten Haushalte reichen 25–100 Mbit/s im Download für Streaming, Surfen und Videoanrufe. Größere Haushalte, 4K-Streaming oder Gaming profitieren von 100–500 Mbit/s. Die passende Geschwindigkeit hängt davon ab, wie viele Geräte gleichzeitig Ihren Anschluss nutzen.",
+      },
+      {
+        q: "Wie funktioniert dieser Speedtest?",
+        a: "Unser Speedtest misst Ihre Download-Geschwindigkeit (wie schnell Sie Daten empfangen), Ihre Upload-Geschwindigkeit (wie schnell Sie Daten senden) sowie Ping und Jitter (wie schnell und wie gleichmäßig Ihre Verbindung reagiert). Er öffnet mehrere Verbindungen zu einem nahen Server, überträgt einige Sekunden lang Daten und berechnet Ihren tatsächlichen Durchsatz in Mbit/s.",
+      },
+      {
+        q: "Warum ist mein Speedtest-Ergebnis niedriger als mein Tarif?",
+        a: "WLAN-Störungen, die Entfernung zum Router, das verwendete Gerät, Hintergrund-Downloads, VPNs und Auslastung zu Stoßzeiten können die gemessene Geschwindigkeit senken. Für das genaueste Ergebnis testen Sie per Kabel, während andere Geräte nicht aktiv sind.",
+      },
+      {
+        q: "Was bedeuten Download, Upload und Ping?",
+        a: "Die Download-Geschwindigkeit gibt an, wie schnell Sie Daten aus dem Internet laden (Streaming, Surfen). Die Upload-Geschwindigkeit zeigt, wie schnell Sie Daten senden (Videoanrufe, Backups). Der Ping ist die Reaktionszeit Ihrer Verbindung in Millisekunden – je niedriger, desto besser, besonders beim Gaming.",
+      },
+      {
+        q: "Was ist der Unterschied zwischen Mbit/s und MB/s?",
+        a: "Internetgeschwindigkeiten werden in Megabit pro Sekunde (Mbit/s) angegeben, Dateigrößen meist in Megabyte (MB). Ein Byte entspricht acht Bit, daher lädt ein Anschluss mit 100 Mbit/s höchstens etwa 12,5 MB pro Sekunde herunter.",
+      },
+      {
+        q: "Sollte ich per WLAN oder per Kabel testen?",
+        a: "Eine kabelgebundene LAN-Verbindung zeigt die tatsächliche Geschwindigkeit, die Ihr Anbieter liefert. Ein WLAN-Test zeigt, was Ihre Geräte im Alltag erleben. Wenn Sie beides testen, sehen Sie, ob ein schlechtes Ergebnis am Tarif oder an Ihrem WLAN liegt.",
+      },
+      {
+        q: "Wie viel Datenvolumen verbraucht ein Speedtest?",
+        a: "Das hängt von Ihrer Geschwindigkeit ab, da der Test eine feste Anzahl Sekunden läuft: Eine langsame Leitung verbraucht vielleicht nur einige Dutzend Megabyte, ein schneller Glasfaseranschluss dagegen mehrere hundert Megabyte oder mehr. Mit begrenztem mobilem Datenvolumen sollten Sie das vor wiederholten Tests bedenken.",
+      },
+      {
+        q: "Ist dieser Speedtest kostenlos?",
+        a: "Ja. TestSpeedInternet ist komplett kostenlos, ohne Anmeldung und ohne App-Download. Sie können auf jedem Gerät so viele Speedtests durchführen, wie Sie möchten.",
+      },
+    ],
+  },
+  cta: {
+    title: "Bereit, Ihre Internet Geschwindigkeit zu testen?",
+    text: "Kostenlos, schnell und auf jedem Gerät. Finden Sie jetzt Ihre tatsächliche Download- und Upload-Geschwindigkeit heraus.",
+    button: "Speedtest starten",
+  },
+  jsonLd: {
+    appDescription:
+      "Kostenloser Speedtest zur Messung von Download-Geschwindigkeit, Upload-Geschwindigkeit, Ping und Jitter auf jedem Gerät.",
+  },
+};
+
+const tr: HomeMessages = {
+  meta: {
+    title: "İnternet Hız Testi: WiFi ve İnternet Hızınızı Ölçün",
+    description:
+      "Ücretsiz internet hız testi: indirme ve yükleme hızınızı, ping ve jitter değerlerinizi yaklaşık 20 saniyede ölçün. Her cihazda doğru WiFi hız testi, uygulama gerekmez.",
+    keywords: [
+      "internet hız testi",
+      "hız testi",
+      "wifi hız testi",
+      "internet hızı ölçme",
+      "speed test",
+      "indirme hızı testi",
+      "yükleme hızı testi",
+      "ping testi",
+    ],
+  },
+  hero: {
+    eyebrow: "Ücretsiz · Kayıt gerekmez · Anlık sonuçlar",
+    titleLead: "İnternet hızınızı test edin,",
+    titleHighlight: "saniyeler içinde",
+    intro:
+      "Her cihazda indirme, yükleme, ping ve jitter değerlerinizi ölçün. Testi başlatın ve ödediğiniz hızı gerçekten alıp almadığınızı öğrenin.",
+  },
+  trust: [
+    { title: "%100 ücretsiz", text: "Sınırsız test, gizli ücret yok" },
+    { title: "Kayıt gerekmez", text: "Hesap yok, uygulama kurulumu yok" },
+    { title: "Gizli", text: "Test verilerinizi asla satmayız" },
+    { title: "Her cihazda", text: "Telefon, tablet, dizüstü veya masaüstü" },
+  ],
+  metrics: {
+    kicker: "Sonuçlarınızı anlayın",
+    title: "Hız testi sonuçlarınız ne anlama geliyor?",
+    intro:
+      "Hız testi size dört değer verir. Her birinin neyi ölçtüğünü ve tipik bir ev bağlantısı için iyi değerin ne olduğunu burada bulabilirsiniz.",
+    goodLabel: "İyi değer",
+    items: [
+      {
+        name: "İndirme hızı",
+        unit: "Mbps",
+        text: "Bağlantınızın internetten ne kadar hızlı veri aldığını gösterir. Yayın kalitesini, sayfa yüklenmesini, uygulama güncellemelerini ve dosya indirmelerini belirler.",
+        good: "25 Mbps veya üzeri",
+      },
+      {
+        name: "Yükleme hızı",
+        unit: "Mbps",
+        text: "Ne kadar hızlı veri gönderebildiğinizi gösterir. Görüntülü aramalar, fotoğraf ve video paylaşımı, bulut yedekleme ve canlı yayın için önemlidir.",
+        good: "10 Mbps veya üzeri",
+      },
+      {
+        name: "Ping (gecikme)",
+        unit: "ms",
+        text: "Küçük bir veri paketinin sunucuya gidip geri dönmesi için geçen süre. Ne kadar düşükse o kadar iyi: oyunlar, aramalar ve gezinme daha akıcı olur.",
+        good: "50 ms altı",
+      },
+      {
+        name: "Jitter",
+        unit: "ms",
+        text: "Ping değerinizin andan ana ne kadar değiştiğini gösterir. Düşük jitter, takılma ve kesik aramalar olmadan kararlı bir bağlantı demektir.",
+        good: "30 ms altı",
+      },
+    ],
+  },
+  features: {
+    kicker: "Neden TestSpeedInternet",
+    title: "Hızlı, doğru ve gizliliğe saygılı hız testi",
+    intro: "Bağlantınızı kontrol etmek için ihtiyacınız olan her şey, fazlası değil.",
+    items: [
+      {
+        title: "Anında ve doğru",
+        text: "Hattınızı tam kapasiteyle kullanan birden fazla paralel bağlantı sayesinde saniyeler içinde kesin indirme, yükleme ve ping sonuçları.",
+      },
+      {
+        title: "Ücretsiz ve gizli",
+        text: "Kayıt yok, uygulama yok, kişisel veri satışı yok. Sayfayı açın, GO'ya basın ve sonuçlarınızı görün.",
+      },
+      {
+        title: "Her cihazda çalışır",
+        text: "Telefon, tablet, dizüstü veya masaüstü bilgisayarda, tüm modern tarayıcılarda test edin. Araç her ekrana uyum sağlar.",
+      },
+      {
+        title: "WiFi, fiber, 5G ve kablo",
+        text: "Bağlantı türünüz ne olursa olsun, internet servis sağlayıcınızdan aldığınız gerçek bant genişliğini ölçün.",
+      },
+      {
+        title: "Küresel ağ",
+        text: "Testler dünya çapındaki bir edge ağı üzerinden yapılır; böylece verileriniz yakındaki bir sunucuya gerçek bir internet yolu izler.",
+      },
+      {
+        title: "Net ve dürüst sonuçlar",
+        text: "Her değerin anlaşılır açıklaması sayesinde bağlantınızın kullanımınıza uygun olup olmadığını bilirsiniz.",
+      },
+    ],
+  },
+  steps: {
+    kicker: "Nasıl çalışır",
+    title: "Bağlantınızı üç adımda ölçün",
+    intro: "İndirme yok, kurulum yok. Testin tamamı bir dakikadan kısa sürer.",
+    items: [
+      { title: "GO'ya basın", text: "Testi tek tıkla başlatın. Tamamen tarayıcınızda çalışır." },
+      {
+        title: "Hattınızı ölçeriz",
+        text: "Ping, jitter, indirme ve yükleme hızınızı ölçmek için yakındaki bir sunucuyla veri alışverişi yaparız.",
+      },
+      {
+        title: "Sonuçlarınızı okuyun",
+        text: "Hızınızı Mbps cinsinden görün; tarifenizle ve kullanımınızın gerektirdiği hızla karşılaştırın.",
+      },
+    ],
+    cta: "Testin nasıl çalıştığını öğrenin",
+  },
+  needs: {
+    kicker: "Hız rehberi",
+    title: "Ne kadar internet hızına ihtiyacınız var?",
+    intro:
+      "İhtiyacınız olan hız, internette ne yaptığınıza ve bağlantınızı kaç cihazın paylaştığına bağlıdır. Sonucunuzu bu tabloyla karşılaştırın.",
+    colUse: "Kullanım",
+    colSpeed: "Önerilen indirme hızı",
+    rows: [
+      { use: "Web'de gezinme ve e-posta", speed: "5–10 Mbps" },
+      { use: "HD video izleme", speed: "10–25 Mbps" },
+      { use: "4K yayın ve online oyun", speed: "25–100 Mbps" },
+      { use: "Birden fazla kullanıcı, 4K ve uzaktan çalışma", speed: "100–500 Mbps" },
+      { use: "Yoğun kullanan haneler ve içerik üreticileri", speed: "500–1000+ Mbps" },
+    ],
+    guideCta: "Hız rehberinin tamamını okuyun",
+    runCta: "Hız testini başlatın",
+  },
+  tools: {
+    kicker: "Ücretsiz araçlar",
+    title: "Bağlantınızı kontrol etmenin diğer yolları",
+    intro: "Bağlantınızın her bölümü için özel testler ve IP adresinizi incelemek için araçlar.",
+  },
+  about: {
+    title: "İnternet hızınızı neden test etmelisiniz?",
+    paragraphs: [
+      "İnternet sağlayıcıları belirli bir Mbps değerine “kadar” hız vaat eder; ancak gerçekte aldığınız hız günün saatine, WiFi kurulumunuza, cihazlarınıza ve ağ yoğunluğuna göre değişebilir. Kısa bir hız testi, şu anda cihazınıza ulaşan gerçek indirme hızını, yükleme hızını ve gecikmeyi gösterir.",
+      "Düzenli test yapmak sorunları erken fark etmenizi sağlar: Videolar takılıyorsa, görüntülü aramalar donuyorsa veya oyunlar kasıyorsa, sonuçlarınız sorunun tarifenizden mi, WiFi'nizden mi yoksa başka bir şeyden mi kaynaklandığını gösterir. Sonuçları internet sağlayıcınızla iletişime geçerken veya sağlayıcı değiştirmeden önce teklifleri karşılaştırırken de kullanabilirsiniz.",
+      "En doğru sonuç için kablolu Ethernet bağlantısıyla test yapın, diğer indirme ve yayınları duraklatın ve testi farklı saatlerde iki üç kez tekrarlayın. WiFi ve kablolu sonuçları karşılaştırmak, kablosuz ağınızın size ne kadar hız kaybettirdiğini gösterir.",
+    ],
+  },
+  guides: {
+    kicker: "Rehberler",
+    title: "Daha hızlı bir bağlantı için rehberler",
+    intro: "WiFi, ping, video izleme ve yavaş internet hakkında anlaşılır yardım.",
+    all: "Tüm yazılar",
+  },
+  faq: {
+    kicker: "SSS",
+    title: "Sıkça sorulan sorular",
+    items: [
+      {
+        q: "İyi bir internet hızı ne kadardır?",
+        a: "Çoğu hane için 25–100 Mbps indirme hızı; video izleme, gezinme ve görüntülü aramalar için yeterlidir. Kalabalık haneler, 4K yayın veya oyun için 100–500 Mbps daha iyi olur. Doğru hız, bağlantınızı aynı anda kaç cihazın kullandığına bağlıdır.",
+      },
+      {
+        q: "Bu internet hız testi nasıl çalışır?",
+        a: "Hız testimiz indirme hızınızı (veriyi ne kadar hızlı aldığınız), yükleme hızınızı (veriyi ne kadar hızlı gönderdiğiniz) ve ping ile jitter değerlerinizi (bağlantınızın ne kadar hızlı ve ne kadar tutarlı yanıt verdiği) ölçer. Yakındaki bir sunucuya birkaç bağlantı açar, birkaç saniye boyunca veri aktarır ve gerçek veri hızınızı Mbps cinsinden hesaplar.",
+      },
+      {
+        q: "Hız testi sonucum neden tarifemden düşük?",
+        a: "WiFi parazitleri, modeme olan mesafe, kullandığınız cihaz, arka plandaki indirmeler, VPN'ler ve yoğun saatlerdeki ağ trafiği ölçülen hızı düşürebilir. En doğru sonuç için diğer cihazlar boştayken kablolu bağlantıyla test yapın.",
+      },
+      {
+        q: "İndirme, yükleme ve ping ne anlama gelir?",
+        a: "İndirme hızı, internetten ne kadar hızlı veri çekebildiğinizdir (video izleme, gezinme). Yükleme hızı, ne kadar hızlı veri gönderebildiğinizdir (görüntülü aramalar, yedeklemeler). Ping ise bağlantınızın milisaniye cinsinden yanıt süresidir; ne kadar düşükse o kadar iyidir, özellikle oyunlarda.",
+      },
+      {
+        q: "Mbps ile MB/s arasındaki fark nedir?",
+        a: "İnternet hızları saniyede megabit (Mbps) ile ölçülürken dosya boyutları genellikle megabayt (MB) ile gösterilir. Bir bayt sekiz bittir; bu nedenle 100 Mbps'lik bir bağlantı saniyede en fazla yaklaşık 12,5 MB indirir.",
+      },
+      {
+        q: "WiFi ile mi yoksa kabloyla mı test etmek daha iyi?",
+        a: "Kablolu Ethernet bağlantısı, sağlayıcınızın verdiği gerçek hızı gösterir. WiFi testi ise cihazlarınızın gerçekte ne yaşadığını gösterir. İkisini de yapmak, düşük sonucun tarifenizden mi yoksa kablosuz ağınızdan mı kaynaklandığını anlamanızı sağlar.",
+      },
+      {
+        q: "Bir hız testi ne kadar veri kullanır?",
+        a: "Test belirli bir süre boyunca çalıştığı için bu, hızınıza bağlıdır: Yavaş bir hat yalnızca birkaç on megabayt kullanabilirken, hızlı bir fiber bağlantı birkaç yüz megabayt veya daha fazlasını kullanabilir. Sınırlı bir mobil veri paketiniz varsa, tekrar tekrar test yapmadan önce bunu göz önünde bulundurun.",
+      },
+      {
+        q: "Bu internet hız testi ücretsiz mi?",
+        a: "Evet. TestSpeedInternet tamamen ücretsizdir; kayıt veya uygulama indirmeniz gerekmez. Her cihazda istediğiniz kadar hız testi yapabilirsiniz.",
+      },
+    ],
+  },
+  cta: {
+    title: "İnternet hızınızı test etmeye hazır mısınız?",
+    text: "Ücretsiz, hızlı ve her cihazda çalışır. Gerçek indirme ve yükleme hızınızı hemen öğrenin.",
+    button: "Hız testini başlat",
+  },
+  jsonLd: {
+    appDescription:
+      "Her cihazda indirme hızı, yükleme hızı, ping ve jitter ölçen ücretsiz internet hız testi.",
+  },
+};
+
 const ar: HomeMessages = {
   meta: {
     title: "اختبار سرعة النت مجانًا | قياس سرعة الإنترنت بدقة",
@@ -978,4 +1368,4 @@ const ru: HomeMessages = {
   },
 };
 
-export const homeMessages: Record<Locale, HomeMessages> = { en, fr, es, ar, ru };
+export const homeMessages: Record<Locale, HomeMessages> = { en, fr, es, de, tr, ar, ru };

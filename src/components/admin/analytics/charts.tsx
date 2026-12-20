@@ -357,7 +357,7 @@ export function SourceBadge({ source }: { source: string }) {
   );
 }
 
-export const LANG_NAME: Record<string, string> = { en: "English", fr: "French", es: "Spanish", ar: "Arabic", ru: "Russian" };
+export const LANG_NAME: Record<string, string> = { en: "English", fr: "French", es: "Spanish", de: "German", tr: "Turkish", ar: "Arabic", ru: "Russian" };
 export function LangBadge({ lang }: { lang: string }) {
   return <span className="inline-flex h-[18px] items-center rounded px-1.5 text-[10px] font-semibold uppercase tracking-wide text-slate-500 ring-1 ring-inset ring-slate-200 dark:text-slate-400 dark:ring-white/10">{lang}</span>;
 }

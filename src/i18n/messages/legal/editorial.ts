@@ -181,6 +181,126 @@ const es: LegalDoc = {
   ],
 };
 
+const de: LegalDoc = {
+  meta: {
+    title: "Redaktionelle Richtlinien",
+    description:
+      "Wie die Redaktion von TestSpeedInternet ihre Ratgeber zu Internetgeschwindigkeit, WLAN und Heimnetzwerk recherchiert, prüft und aktualisiert – und warum Werbung sie nie beeinflusst.",
+  },
+  badge: "Unsere Standards",
+  title: "Redaktionelle Richtlinien",
+  intro:
+    "Unsere Ratgeber helfen Menschen, ihre Internetverbindung zu verstehen und zu verbessern. Diese Seite erläutert, wie die Redaktion von {brand} diese Inhalte erstellt, prüft und pflegt.",
+  sections: [
+    {
+      id: "who-writes",
+      heading: "Wer unsere Inhalte schreibt",
+      body: [
+        "Die Artikel auf {brand} werden von unserem hauseigenen Redaktionsteam bei {company} erstellt. Das Team konzentriert sich auf Heimnetzwerke, Breitband, WLAN und Online-Leistung und schreibt für alltägliche Nutzer statt für Netzwerktechniker.",
+      ],
+    },
+    {
+      id: "research",
+      heading: "Wie wir recherchieren",
+      body: [
+        "Unsere Ratgeber stützen sich auf offizielle Dokumentationen und Standards: Hilfeseiten von Internetanbietern und Streamingdiensten, Spezifikationen der Wi-Fi Alliance und des IEEE, Leitlinien von Regulierungsbehörden (wie der FCC und Ofcom) sowie Handbücher von Routern und Betriebssystemen.",
+        "Wenn ein Artikel Zahlen nennt, etwa die von einem Streamingdienst empfohlene Geschwindigkeit oder einen typischen Ping-Bereich, verwenden wir vorsichtige, breit dokumentierte Werte und bezeichnen sie als typisch statt als garantiert. Die tatsächlichen Ergebnisse hängen von Ihrem Anbieter, Ihrer Ausstattung und Ihrem Zuhause ab.",
+      ],
+    },
+    {
+      id: "fact-checking",
+      heading: "Genauigkeit und Faktenprüfung",
+      body: [
+        "Bevor ein Artikel veröffentlicht wird, wird er auf technische Richtigkeit, Verständlichkeit und Vollständigkeit geprüft. Schritte wie Einstellungen unter Windows oder macOS werden anhand der aktuellen Versionen dieser Systeme überprüft.",
+        "Wir veröffentlichen keine erfundenen Statistiken, gefälschten Bewertungen oder erfundenen Zitate.",
+      ],
+    },
+    {
+      id: "corrections",
+      heading: "Aktualisierungen und Korrekturen",
+      body: [
+        "Technologie entwickelt sich schnell. Wir überprüfen unsere Ratgeber regelmäßig und aktualisieren sie, wenn sich Standards, Dienstanforderungen oder bewährte Verfahren ändern. Wird ein Artikel wesentlich aktualisiert, ändert sich sein Datum „Aktualisiert“.",
+        "Wenn Ihnen ein Fehler auffällt, teilen Sie uns dies bitte über unsere [Kontaktseite](/contact) oder unter {email} mit. Wir prüfen jede Korrekturanfrage und beheben bestätigte Fehler umgehend.",
+      ],
+    },
+    {
+      id: "independence",
+      heading: "Unabhängigkeit und Werbung",
+      body: [
+        "Unsere Inhalte sind redaktionell unabhängig. Werbetreibende prüfen, genehmigen oder beeinflussen unsere Artikel nicht, und wir nehmen keine Zahlungen an, um unsere Empfehlungen zu ändern.",
+        "Die Website wird durch Werbung finanziert, einschließlich Google AdSense. Anzeigen sind stets klar von redaktionellen Inhalten getrennt und, wo erforderlich, gekennzeichnet. Gesponserte Links, sofern vorhanden, sind als gesponsert gekennzeichnet.",
+      ],
+    },
+    {
+      id: "our-tools",
+      heading: "Unsere Tools",
+      body: [
+        "Unser [Speedtest](/), unsere [IP-Abfrage](/what-is-my-ip) und unser [IP-Risiko](/ip-risk-score)-Tool werden vom selben Team entwickelt und gepflegt. Die Seite [So funktioniert es](/how-it-works) erklärt, wie der Speedtest Download, Upload, Ping und Jitter misst, damit Sie Ihre Ergebnisse verstehen und ihnen vertrauen können.",
+      ],
+    },
+  ],
+};
+
+const tr: LegalDoc = {
+  meta: {
+    title: "Editoryal Politika",
+    description:
+      "TestSpeedInternet editör ekibinin internet hızı, WiFi ve ev ağı rehberlerini nasıl araştırıp yazdığı, doğruladığı ve güncellediği ve reklamların bunları neden asla etkilemediği.",
+  },
+  badge: "Standartlarımız",
+  title: "Editoryal Politika",
+  intro:
+    "Rehberlerimiz, insanların internet bağlantılarını anlamalarına ve iyileştirmelerine yardımcı olur. Bu sayfa, {brand} editör ekibinin bu içerikleri nasıl oluşturduğunu, kontrol ettiğini ve güncel tuttuğunu açıklar.",
+  sections: [
+    {
+      id: "who-writes",
+      heading: "İçeriklerimizi kim yazıyor",
+      body: [
+        "{brand} üzerindeki makaleler, {company} bünyesindeki kendi editör ekibimiz tarafından hazırlanır. Ekip ev ağları, geniş bant, WiFi ve çevrimiçi performans konularına odaklanır ve ağ mühendisleri yerine günlük kullanıcılar için yazar.",
+      ],
+    },
+    {
+      id: "research",
+      heading: "Nasıl araştırıyoruz",
+      body: [
+        "Rehberlerimizi resmi belgelere ve standartlara dayandırırız: internet sağlayıcılarının ve yayın hizmetlerinin yardım sayfaları, Wi-Fi Alliance ve IEEE spesifikasyonları, düzenleyici kurum yönergeleri (FCC ve Ofcom gibi) ile modem/yönlendirici ve işletim sistemi kılavuzları.",
+        "Bir makalede rakamlar verildiğinde (örneğin bir yayın hizmetinin önerdiği hız veya tipik bir ping aralığı), ihtiyatlı ve yaygın olarak belgelenmiş değerler kullanır ve bunları garanti edilen değil, tipik değerler olarak sunarız. Gerçek sonuçlar sağlayıcınıza, ekipmanınıza ve evinize bağlıdır.",
+      ],
+    },
+    {
+      id: "fact-checking",
+      heading: "Doğruluk ve bilgi kontrolü",
+      body: [
+        "Bir makale yayınlanmadan önce teknik doğruluk, anlaşılırlık ve eksiksizlik açısından incelenir. Windows veya macOS ayarları gibi adımlar, bu sistemlerin güncel sürümlerine göre kontrol edilir.",
+        "Uydurma istatistikler, sahte yorumlar veya uydurma alıntılar yayınlamayız.",
+      ],
+    },
+    {
+      id: "corrections",
+      heading: "Güncellemeler ve düzeltmeler",
+      body: [
+        "Teknoloji hızla değişir. Rehberlerimizi düzenli olarak gözden geçirir ve standartlar, hizmet gereksinimleri veya en iyi uygulamalar değiştiğinde güncelleriz. Bir makale önemli ölçüde güncellendiğinde “Güncellendi” tarihi değişir.",
+        "Bir hata fark ederseniz, lütfen [iletişim sayfamız](/contact) üzerinden veya {email} adresinden bize bildirin. Her düzeltme talebini inceler ve doğrulanan hataları hızla düzeltiriz.",
+      ],
+    },
+    {
+      id: "independence",
+      heading: "Bağımsızlık ve reklam",
+      body: [
+        "İçeriklerimiz editoryal olarak bağımsızdır. Reklamverenler makalelerimizi incelemez, onaylamaz veya etkilemez ve önerilerimizi değiştirmek için ödeme kabul etmeyiz.",
+        "Site, Google AdSense dahil olmak üzere reklamlarla finanse edilmektedir. Reklamlar her zaman editoryal içerikten açıkça ayrılır ve gerektiğinde etiketlenir. Varsa sponsorlu bağlantılar sponsorlu olarak işaretlenir.",
+      ],
+    },
+    {
+      id: "our-tools",
+      heading: "Araçlarımız",
+      body: [
+        "[Hız testi](/), [IP sorgulama](/what-is-my-ip) ve [IP risk](/ip-risk-score) araçlarımız aynı ekip tarafından geliştirilir ve bakımı yapılır. [Nasıl Çalışır](/how-it-works) sayfası, sonuçlarınızı anlayabilmeniz ve onlara güvenebilmeniz için hız testinin indirme, yükleme, ping ve jitter değerlerini nasıl ölçtüğünü açıklar.",
+      ],
+    },
+  ],
+};
+
 const ar: LegalDoc = {
   meta: {
     title: "السياسة التحريرية",
@@ -301,4 +421,4 @@ const ru: LegalDoc = {
   ],
 };
 
-export const editorialMessages: Record<Locale, LegalDoc> = { en, fr, es, ar, ru };
+export const editorialMessages: Record<Locale, LegalDoc> = { en, fr, es, de, tr, ar, ru };

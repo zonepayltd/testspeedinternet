@@ -553,4 +553,225 @@ const ru: AppsMessages = {
   },
 };
 
-export const appsMessages: Record<Locale, AppsMessages> = { en, fr, es, ar, ru };
+
+const de: AppsMessages = {
+  hub: {
+    meta: {
+      title: "Kostenlose Speedtest Apps für Android und Windows",
+      description: "Laden Sie die kostenlosen TestSpeedInternet Apps für Android und Windows herunter: derselbe genaue Speedtest, Verlauf und IP-Tools wie auf der Website.",
+      keywords: ["speedtest app", "internet speedtest app", "speedtest für pc", "speedtest app android", "speedtest app windows", "wlan speedtest app"],
+    },
+    crumb: "Apps",
+    hero: {
+      eyebrow: "Kostenlose Apps",
+      title: "Testen Sie Ihre Geschwindigkeit auf",
+      highlight: "jedem Gerät",
+      subtitle: "Holen Sie sich TestSpeedInternet auf Ihr Android-Smartphone und Ihren Windows-PC: derselbe genaue Test wie auf der Website, Ihr Verlauf und IP-Tools, nur einen Tipp oder Klick entfernt.",
+    },
+    android: { name: "Android", tagline: "Für Smartphones und Tablets", desc: "Eine native App: schnell geöffnet, akkuschonend und mit Ihrem kompletten Testverlauf.", meta: "Android {min}+ · ca. {size} MB", download: "APK herunterladen", more: "Zur Android-App" },
+    windows: { name: "Windows", tagline: "Für PCs und Laptops", desc: "Eine Desktop-App mit Verknüpfung im Startmenü: Testen Sie Ihre Verbindung mit einem Klick.", meta: "Windows 10 und 11 · ca. {size} MB", download: "Für Windows herunterladen", more: "Zur Windows-App" },
+    why: {
+      title: "Warum eine App statt des Browsers?",
+      items: [
+        { title: "Nur einen Tipp entfernt", desc: "Öffnen Sie den Test vom Startbildschirm, Desktop oder Startmenü aus. Kein Tippen, keine Lesezeichen." },
+        { title: "Dieselben verlässlichen Ergebnisse", desc: "Die Apps nutzen dieselben Testserver und dieselbe Methode wie die Website, daher ist jedes Ergebnis vergleichbar." },
+        { title: "Ihr Verlauf, überall", desc: "Melden Sie sich an, um Ihre Ergebnisse auf Smartphone, PC und Website zusammenzuhalten." },
+      ],
+    },
+    faq: {
+      title: "Häufige Fragen zu den Apps",
+      items: [
+        { q: "Sind die TestSpeedInternet Apps kostenlos?", a: "Ja. Sowohl die Android- als auch die Windows-App sind kostenlos, ohne Abo und ohne Konto." },
+        { q: "Gibt es eine App für iPhone oder Mac?", a: "Noch nicht. Auf iPhone, iPad und Mac funktioniert die Website in jedem Browser mit genau demselben Test." },
+        { q: "Liefern die Apps dasselbe Ergebnis wie die Website?", a: "Ja. Sie nutzen dieselben Testserver und dieselbe Methode, sodass Sie Ergebnisse geräteübergreifend vergleichen können." },
+        { q: "Wo lade ich die Apps sicher herunter?", a: "Nur von testspeedinternet.com. Die Android-App ist eine signierte APK, und der Windows-Installer stammt von unserer offiziellen Release-Seite." },
+      ],
+    },
+  },
+  windows: {
+    meta: {
+      title: "Speedtest für Windows 10 und 11: kostenlose App",
+      description: "Laden Sie die kostenlose TestSpeedInternet App für Windows 10 und 11 herunter. Testen Sie Download, Upload, Ping und Jitter per Klick, mit Verlauf und IP-Check.",
+      keywords: ["speedtest für windows", "speedtest app windows", "internet speedtest pc", "speedtest windows 11", "speedtest windows 10", "wlan speedtest pc", "kostenlose speedtest software"],
+    },
+    crumb: "Windows",
+    hero: {
+      eyebrow: "Kostenlose Windows-App",
+      title: "Ihr Internet-Speedtest,",
+      highlight: "mit einem Klick vom Desktop",
+      subtitle: "Eine Desktop-App für Windows 10 und 11: Testen Sie Download, Upload, Ping und Jitter in Sekunden, speichern Sie Ihren Verlauf und prüfen Sie Ihre IP, ohne einen Browser zu öffnen.",
+      download: "Für Windows herunterladen",
+      meta: "Version {v} · ca. {size} MB · Windows {min} und 11, 64-Bit",
+      web: "Oder im Browser testen",
+      free: "Kostenlos, ohne Abo",
+    },
+    window: { status: "Download wird getestet", download: "Download", upload: "Upload", ping: "Ping", jitter: "Jitter", server: "Nächster Server", history: "Letzte Tests" },
+    features: {
+      title: "Gemacht für Ihren PC",
+      intro: "Alles, was Sie auf der Website nutzen, in einer schnellen Desktop-App, die immer nur einen Klick entfernt ist.",
+      items: [
+        { title: "Desktop und Startmenü", desc: "Der Installer legt Verknüpfungen an, sodass sich der Speedtest wie jede Windows-App mit einem Klick öffnet." },
+        { title: "Derselbe genaue Test", desc: "Download, Upload, Ping und Jitter, gemessen über mehrere parallele Verbindungen – genau wie auf der Website." },
+        { title: "Konto und Verlauf", desc: "Melden Sie sich an, um jedes Ergebnis zu speichern und WLAN, LAN, Tageszeiten und Anbieter zu vergleichen." },
+        { title: "IP- und Netzwerk-Tools", desc: "Sehen Sie Ihre öffentliche IP, Ihren Anbieter, Standort und IP Risk Score in Sekunden." },
+        { title: "Merkt sich Ihr Fenster", desc: "Größe und Position bleiben zwischen den Sitzungen erhalten, und Links zu anderen Websites öffnen sich in Ihrem gewohnten Browser." },
+        { title: "Update-Hinweise", desc: "Die App informiert Sie, wenn eine neue Version erscheint, damit Sie immer die neuesten Verbesserungen haben." },
+      ],
+    },
+    requirements: {
+      title: "Systemanforderungen",
+      items: [
+        { label: "Betriebssystem", value: "Windows 10 oder Windows 11, 64-Bit" },
+        { label: "Prozessor", value: "Jeder 64-Bit-PC (x64). Unter Windows 11 on ARM läuft die App per Emulation" },
+        { label: "Speicherplatz", value: "Ca. 320 MB nach der Installation" },
+        { label: "Administratorrechte", value: "Nicht nötig: Die App wird nur für Ihr Benutzerkonto installiert" },
+        { label: "Konto", value: "Optional, nur zum Speichern Ihres Verlaufs" },
+      ],
+    },
+    install: {
+      title: "So installieren Sie die App",
+      intro: "Es dauert weniger als eine Minute, ganz ohne Einrichtungsfragen.",
+      steps: [
+        { title: "Installer herunterladen", desc: "Klicken Sie auf „Für Windows herunterladen“. Die Datei TestSpeedInternet-Setup.exe ist ca. {size} MB groß." },
+        { title: "Datei öffnen", desc: "Öffnen Sie sie über die Downloads Ihres Browsers oder Ihren Ordner „Downloads“." },
+        { title: "Zulassen, falls Windows fragt", desc: "Wenn „Der Computer wurde durch Windows geschützt“ erscheint, klicken Sie auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“. Das wird bei neuen Apps angezeigt, die noch nicht oft heruntergeladen wurden." },
+        { title: "Mit einem Klick testen", desc: "Die App installiert sich und öffnet sich von selbst. Drücken Sie GO, um Ihren ersten Test zu starten." },
+      ],
+      note: "Zum Deinstallieren öffnen Sie Einstellungen, Apps, Installierte Apps und dann TestSpeedInternet.",
+    },
+    faq: {
+      title: "Häufige Fragen zur Windows-App",
+      items: [
+        { q: "Ist die TestSpeedInternet Windows-App kostenlos?", a: "Ja. Die App ist völlig kostenlos, ohne Abo, Testphase oder Konto." },
+        { q: "Warum zeigt Windows „Der Computer wurde durch Windows geschützt“ an?", a: "Microsoft SmartScreen zeigt diesen Hinweis bei neuen Apps an, bis sie von vielen Menschen heruntergeladen wurden. Der Installer wird von TestSpeedInternet erstellt und nur über unsere Website und unsere offizielle Release-Seite bereitgestellt. Klicken Sie auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“, um fortzufahren." },
+        { q: "Funktioniert sie unter Windows 10 und Windows 11?", a: "Ja, unter 64-Bit-Windows 10 und Windows 11. Windows-11-PCs mit ARM-Prozessoren führen sie über die integrierte Emulation von Windows aus." },
+        { q: "Sind die Ergebnisse dieselben wie auf der Website?", a: "Ja. Die App nutzt dieselben Testserver und dieselbe Methode wie die Website, daher sind die Ergebnisse direkt vergleichbar." },
+        { q: "Gibt es eine Version für Mac oder Linux?", a: "Noch nicht. Auf Mac und Linux bietet Ihnen die Website in jedem Browser genau denselben Test." },
+        { q: "Wie deinstalliere ich die App?", a: "Öffnen Sie Einstellungen, Apps, Installierte Apps, suchen Sie TestSpeedInternet und wählen Sie Deinstallieren. Ihre Einstellungen werden dabei mit entfernt." },
+      ],
+    },
+    cta: { title: "Bereit, vom Desktop aus zu testen?", text: "Holen Sie sich die kostenlose Windows-App und prüfen Sie Ihre Geschwindigkeit mit einem Klick." },
+    android: { text: "Auch auf Ihrem Smartphone:", link: "Android-App holen" },
+  },
+  footer: {
+    eyebrow: "Unsere Apps",
+    title: "TestSpeedInternet auf jedem Gerät",
+    text: "Kostenlose Apps für Smartphone und PC: derselbe genaue Test, Ihr Verlauf und IP-Tools, nur einen Tipp entfernt.",
+    android: { name: "Android", sub: "Smartphones und Tablets", get: "Herunterladen" },
+    windows: { name: "Windows", sub: "Windows 10 und 11", get: "Herunterladen" },
+    details: "Details",
+    all: "Alle Apps",
+  },
+};
+
+const tr: AppsMessages = {
+  hub: {
+    meta: {
+      title: "Android ve Windows için Ücretsiz Hız Testi Uygulaması",
+      description: "Android telefonlar ve Windows bilgisayarlar için ücretsiz TestSpeedInternet uygulamalarını indirin. Sitedeki doğru hız testi, geçmiş ve IP araçları her cihazda.",
+      keywords: ["hız testi uygulaması", "internet hız testi uygulaması", "bilgisayar için hız testi", "android hız testi uygulaması", "windows hız testi", "wifi hız testi uygulaması"],
+    },
+    crumb: "Uygulamalar",
+    hero: {
+      eyebrow: "Ücretsiz uygulamalar",
+      title: "Hızınızı test edin,",
+      highlight: "her cihazda",
+      subtitle: "TestSpeedInternet'i Android telefonunuza ve Windows bilgisayarınıza yükleyin: sitedekiyle aynı doğru test, geçmişiniz ve IP araçları tek dokunuş ya da tek tık uzağınızda.",
+    },
+    android: { name: "Android", tagline: "Telefonlar ve tabletler için", desc: "Yerel bir uygulama: hızlı açılır, pili yormaz ve tüm test geçmişinizi içerir.", meta: "Android {min}+ · yaklaşık {size} MB", download: "APK indir", more: "Android uygulamasını gör" },
+    windows: { name: "Windows", tagline: "Bilgisayarlar ve dizüstüler için", desc: "Başlat menüsü kısayoluna sahip bir masaüstü uygulaması: bağlantınızı tek tıkla test edin.", meta: "Windows 10 ve 11 · yaklaşık {size} MB", download: "Windows için indir", more: "Windows uygulamasını gör" },
+    why: {
+      title: "Neden tarayıcı yerine uygulama?",
+      items: [
+        { title: "Tek dokunuş uzağınızda", desc: "Testi ana ekranınızdan, masaüstünüzden veya Başlat menüsünden açın. Yazmak yok, yer imi yok." },
+        { title: "Aynı güvenilir sonuçlar", desc: "Uygulamalar siteyle aynı test sunucularını ve yöntemi kullanır, bu yüzden tüm sonuçlar karşılaştırılabilir." },
+        { title: "Geçmişiniz her yerde", desc: "Sonuçlarınızı telefonunuzda, bilgisayarınızda ve sitede bir arada tutmak için giriş yapın." },
+      ],
+    },
+    faq: {
+      title: "Uygulamalar hakkında SSS",
+      items: [
+        { q: "TestSpeedInternet uygulamaları ücretsiz mi?", a: "Evet. Hem Android hem Windows uygulaması ücretsizdir; abonelik ve hesap gerekmez." },
+        { q: "iPhone veya Mac için uygulama var mı?", a: "Henüz yok. iPhone, iPad ve Mac'te site, her tarayıcıda tamamen aynı testle çalışır." },
+        { q: "Uygulamalar siteyle aynı sonucu veriyor mu?", a: "Evet. Aynı test sunucularını ve yöntemi kullanırlar, böylece sonuçları cihazlar arasında karşılaştırabilirsiniz." },
+        { q: "Uygulamaları güvenli şekilde nereden indirebilirim?", a: "Yalnızca testspeedinternet.com adresinden. Android uygulaması imzalı bir APK'dır, Windows yükleyicisi ise resmi sürüm sayfamızdan gelir." },
+      ],
+    },
+  },
+  windows: {
+    meta: {
+      title: "Windows 10 ve 11 Hız Testi: Ücretsiz Uygulama",
+      description: "Windows 10 ve 11 için ücretsiz TestSpeedInternet uygulamasını indirin. Masaüstünüzden tek tıkla indirme, yükleme, ping ve jitter testi yapın, IP'nizi kontrol edin.",
+      keywords: ["windows hız testi", "bilgisayar internet hız testi", "windows 11 hız testi", "windows 10 hız testi", "pc wifi hız testi", "hız testi programı indir", "ücretsiz hız testi programı"],
+    },
+    crumb: "Windows",
+    hero: {
+      eyebrow: "Ücretsiz Windows uygulaması",
+      title: "İnternet hız testiniz,",
+      highlight: "masaüstünüzden tek tıkla",
+      subtitle: "Windows 10 ve 11 için bir masaüstü uygulaması: indirme, yükleme, ping ve jitter değerlerini saniyeler içinde test edin, geçmişinizi saklayın ve tarayıcı açmadan IP'nizi kontrol edin.",
+      download: "Windows için indir",
+      meta: "Sürüm {v} · yaklaşık {size} MB · Windows {min} ve 11, 64 bit",
+      web: "Ya da tarayıcınızda test edin",
+      free: "Ücretsiz, abonelik yok",
+    },
+    window: { status: "İndirme test ediliyor", download: "İndirme", upload: "Yükleme", ping: "Ping", jitter: "Jitter", server: "En yakın sunucu", history: "Son testler" },
+    features: {
+      title: "Bilgisayarınız için tasarlandı",
+      intro: "Sitede kullandığınız her şey, her zaman tek tık uzağınızdaki hızlı bir masaüstü uygulamasında.",
+      items: [
+        { title: "Masaüstü ve Başlat menüsü", desc: "Yükleyici kısayollar ekler; böylece hız testi her Windows uygulaması gibi tek tıkla açılır." },
+        { title: "Aynı doğru test", desc: "İndirme, yükleme, ping ve jitter, tıpkı sitedeki gibi birden fazla paralel bağlantıyla ölçülür." },
+        { title: "Hesap ve geçmiş", desc: "Her sonucu kaydetmek ve Wi-Fi, Ethernet, günün saatleri ve sağlayıcıları karşılaştırmak için giriş yapın." },
+        { title: "IP ve ağ araçları", desc: "Genel IP adresinizi, sağlayıcınızı, konumunuzu ve IP risk skorunuzu saniyeler içinde görün." },
+        { title: "Pencerenizi hatırlar", desc: "Boyut ve konum oturumlar arasında korunur; diğer sitelere giden bağlantılar her zamanki tarayıcınızda açılır." },
+        { title: "Güncelleme bildirimleri", desc: "Yeni bir sürüm çıktığında uygulama sizi bilgilendirir, böylece en son iyileştirmelere her zaman sahip olursunuz." },
+      ],
+    },
+    requirements: {
+      title: "Sistem gereksinimleri",
+      items: [
+        { label: "İşletim sistemi", value: "Windows 10 veya Windows 11, 64 bit" },
+        { label: "İşlemci", value: "Herhangi bir 64 bit (x64) bilgisayar. ARM üzerinde Windows 11 emülasyonla çalıştırır" },
+        { label: "Disk alanı", value: "Kurulumdan sonra yaklaşık 320 MB" },
+        { label: "Yönetici hakları", value: "Gerekmez: uygulama yalnızca sizin kullanıcı hesabınıza kurulur" },
+        { label: "Hesap", value: "İsteğe bağlı, yalnızca geçmişinizi saklamak için" },
+      ],
+    },
+    install: {
+      title: "Nasıl kurulur",
+      intro: "Kurulum soruları olmadan bir dakikadan kısa sürer.",
+      steps: [
+        { title: "Yükleyiciyi indirin", desc: "\"Windows için indir\" düğmesine tıklayın. TestSpeedInternet-Setup.exe dosyası yaklaşık {size} MB'tır." },
+        { title: "Dosyayı açın", desc: "Tarayıcınızın indirilenler listesinden veya İndirilenler klasörünüzden açın." },
+        { title: "Windows sorarsa izin verin", desc: "\"Windows bilgisayarınızı korudu\" uyarısını görürseniz Daha fazla bilgi'ye, ardından Yine de çalıştır'a tıklayın. Bu uyarı, henüz çok indirilmemiş yeni uygulamalarda görünür." },
+        { title: "Tek tıkla test edin", desc: "Uygulama kendiliğinden kurulur ve açılır. İlk testinizi başlatmak için GO'ya basın." },
+      ],
+      note: "Kaldırmak için Ayarlar, Uygulamalar, Yüklü uygulamalar'ı açıp TestSpeedInternet'i seçin.",
+    },
+    faq: {
+      title: "Windows uygulaması SSS",
+      items: [
+        { q: "TestSpeedInternet Windows uygulaması ücretsiz mi?", a: "Evet. Uygulama tamamen ücretsizdir; abonelik, deneme süresi veya hesap gerekmez." },
+        { q: "Windows neden \"Windows bilgisayarınızı korudu\" uyarısı gösteriyor?", a: "Microsoft SmartScreen, yeni uygulamalar çok sayıda kişi tarafından indirilene kadar bu uyarıyı gösterir. Yükleyici TestSpeedInternet tarafından hazırlanır ve yalnızca sitemizden ve resmi sürüm sayfamızdan sunulur. Devam etmek için Daha fazla bilgi'ye, ardından Yine de çalıştır'a tıklayın." },
+        { q: "Windows 10 ve Windows 11'de çalışıyor mu?", a: "Evet, 64 bit Windows 10 ve Windows 11'de çalışır. ARM işlemcili Windows 11 bilgisayarlar uygulamayı Windows'un yerleşik emülasyonuyla çalıştırır." },
+        { q: "Sonuçlar sitedekiyle aynı mı?", a: "Evet. Uygulama siteyle aynı test sunucularını ve yöntemi kullanır, bu yüzden sonuçlar doğrudan karşılaştırılabilir." },
+        { q: "Mac veya Linux sürümü var mı?", a: "Henüz yok. Mac ve Linux'ta site, her tarayıcıda size tamamen aynı testi sunar." },
+        { q: "Uygulamayı nasıl kaldırırım?", a: "Ayarlar, Uygulamalar, Yüklü uygulamalar'ı açın, TestSpeedInternet'i bulun ve Kaldır'ı seçin. Ayarlarınız da onunla birlikte silinir." },
+      ],
+    },
+    cta: { title: "Masaüstünüzden test etmeye hazır mısınız?", text: "Ücretsiz Windows uygulamasını edinin ve hızınızı tek tıkla kontrol edin." },
+    android: { text: "Telefonunuzda da:", link: "Android uygulamasını edinin" },
+  },
+  footer: {
+    eyebrow: "Uygulamalarımızı edinin",
+    title: "Her cihazda TestSpeedInternet",
+    text: "Telefonunuz ve bilgisayarınız için ücretsiz uygulamalar: aynı doğru test, geçmişiniz ve IP araçları tek dokunuş uzağınızda.",
+    android: { name: "Android", sub: "Telefonlar ve tabletler", get: "İndir" },
+    windows: { name: "Windows", sub: "Windows 10 ve 11", get: "İndir" },
+    details: "Ayrıntılar",
+    all: "Tüm uygulamalar",
+  },
+};
+
+export const appsMessages: Record<Locale, AppsMessages> = { en, fr, es, de, tr, ar, ru };

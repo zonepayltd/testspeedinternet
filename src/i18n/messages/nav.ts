@@ -46,7 +46,7 @@ const en = {
     contactUs: "Contact us",
     availableIn: "Available in",
     backToTop: "Back to top",
-    badges: { free: "100% free", noSignup: "No signup", private: "Private", languages: "5 languages" },
+    badges: { free: "100% free", noSignup: "No signup", private: "Private", languages: "7 languages" },
   },
 };
 
@@ -95,7 +95,7 @@ const fr: NavMessages = {
     contactUs: "Nous contacter",
     availableIn: "Disponible en",
     backToTop: "Haut de page",
-    badges: { free: "100 % gratuit", noSignup: "Sans inscription", private: "Confidentiel", languages: "5 langues" },
+    badges: { free: "100 % gratuit", noSignup: "Sans inscription", private: "Confidentiel", languages: "7 langues" },
   },
 };
 
@@ -142,7 +142,7 @@ const es: NavMessages = {
     contactUs: "Contáctanos",
     availableIn: "Disponible en",
     backToTop: "Volver arriba",
-    badges: { free: "100 % gratis", noSignup: "Sin registro", private: "Privado", languages: "5 idiomas" },
+    badges: { free: "100 % gratis", noSignup: "Sin registro", private: "Privado", languages: "7 idiomas" },
   },
 };
 
@@ -189,7 +189,7 @@ const ar: NavMessages = {
     contactUs: "تواصل معنا",
     availableIn: "متوفر باللغات",
     backToTop: "العودة للأعلى",
-    badges: { free: "مجاني 100%", noSignup: "بدون تسجيل", private: "خصوصية تامة", languages: "5 لغات" },
+    badges: { free: "مجاني 100%", noSignup: "بدون تسجيل", private: "خصوصية تامة", languages: "7 لغات" },
   },
 };
 
@@ -236,8 +236,102 @@ const ru: NavMessages = {
     contactUs: "Связаться с нами",
     availableIn: "Доступно на",
     backToTop: "Наверх",
-    badges: { free: "100% бесплатно", noSignup: "Без регистрации", private: "Конфиденциально", languages: "5 языков" },
+    badges: { free: "100% бесплатно", noSignup: "Без регистрации", private: "Конфиденциально", languages: "7 языков" },
   },
 };
 
-export const navMessages: Record<Locale, NavMessages> = { en, fr, es, ar, ru };
+const de: NavMessages = {
+  menus: { speed: "Speedtest", ip: "IP-Tools", learn: "Ratgeber", company: "Über uns" },
+  items: {
+    internet: { title: "Internet-Speedtest", desc: "Download, Upload, Ping und Jitter in einem Test" },
+    download: { title: "Download-Speedtest", desc: "Wie schnell Sie Daten empfangen" },
+    upload: { title: "Upload-Speedtest", desc: "Wie schnell Sie Daten senden" },
+    ping: { title: "Ping- & Latenztest", desc: "Reaktionszeit für Gaming und Anrufe" },
+    wifi: { title: "WLAN-Speedtest", desc: "Prüfen Sie Ihre WLAN-Verbindung" },
+    providers: { title: "Anbieter-Bewertungen", desc: "Bewertungen und Geschwindigkeiten echter Kunden" },
+    androidApp: { title: "Android-App", desc: "Speedtest-App für Ihr Smartphone" },
+    windowsApp: { title: "Windows-App", desc: "Speedtest-App für Ihren PC" },
+    myIp: { title: "Wie ist meine IP?", desc: "Ihre öffentliche IP, Ihr Standort und Anbieter" },
+    ipRisk: { title: "IP-Risikobewertung", desc: "VPN-, Proxy- und Reputationsprüfung" },
+    guide: { title: "Geschwindigkeits-Ratgeber", desc: "Welche Geschwindigkeit Sie brauchen, einfach erklärt" },
+    howItWorks: { title: "So funktioniert es", desc: "Wie wir Ihre Verbindung messen" },
+    blog: { title: "Blog", desc: "Ratgeber zu WLAN, Ping und Streaming" },
+    faq: { title: "FAQ", desc: "Antworten auf häufige Fragen" },
+    about: { title: "Über uns", desc: "Wer hinter TestSpeedInternet steht" },
+    editorial: { title: "Redaktionelle Richtlinien", desc: "Wie wir unsere Ratgeber recherchieren und prüfen" },
+    contact: { title: "Kontakt", desc: "Fragen, Feedback und Partnerschaften" },
+    advertise: { title: "Werbung", desc: "Mediadaten, Live-Besucherzahlen und Werbeplätze" },
+  },
+  featured: {
+    speedTitle: "Testen Sie jetzt Ihre Verbindung",
+    speedText: "Kostenlos, ohne Anmeldung und in etwa 20 Sekunden fertig – auf jedem Gerät.",
+    speedCta: "Test starten",
+    learnTitle: "Beliebte Ratgeber",
+    learnA: "Welcher Ping ist gut zum Zocken?",
+    learnB: "Warum ist mein Internet so langsam?",
+    learnC: "So verbessern Sie Ihr WLAN-Signal",
+    allArticles: "Alle Artikel",
+    ipTitle: "Datenschutz von Anfang an",
+    ipText: "Wir verkaufen Ihre Daten niemals. Abfragen laufen nur, wenn Sie ein Tool öffnen.",
+  },
+  footer: {
+    ctaTitle: "Ist Ihr Internet so schnell, wie Sie bezahlen?",
+    ctaText: "Kostenloser Speedtest in Sekunden. Keine App, keine Anmeldung.",
+    ctaButton: "Speedtest starten",
+    legal: "Rechtliches",
+    follow: "Folgen Sie uns",
+    contactUs: "Kontakt",
+    availableIn: "Verfügbar auf",
+    backToTop: "Nach oben",
+    badges: { free: "100 % kostenlos", noSignup: "Ohne Anmeldung", private: "Privat", languages: "7 Sprachen" },
+  },
+};
+
+const tr: NavMessages = {
+  menus: { speed: "Hız Testi", ip: "IP Araçları", learn: "Rehberler", company: "Şirket" },
+  items: {
+    internet: { title: "İnternet Hız Testi", desc: "İndirme, yükleme, ping ve jitter tek testte" },
+    download: { title: "İndirme Hızı Testi", desc: "Veriyi ne kadar hızlı aldığınız" },
+    upload: { title: "Yükleme Hızı Testi", desc: "Veriyi ne kadar hızlı gönderdiğiniz" },
+    ping: { title: "Ping ve Gecikme Testi", desc: "Oyun ve aramalar için tepki süresi" },
+    wifi: { title: "WiFi Hız Testi", desc: "Kablosuz bağlantınızı kontrol edin" },
+    providers: { title: "Sağlayıcı Yorumları", desc: "Gerçek müşterilerden puanlar ve hızlar" },
+    androidApp: { title: "Android Uygulaması", desc: "Telefonunuz için hız testi uygulaması" },
+    windowsApp: { title: "Windows Uygulaması", desc: "Bilgisayarınız için hız testi uygulaması" },
+    myIp: { title: "IP Adresim Nedir", desc: "Genel IP adresiniz, konumunuz ve sağlayıcınız" },
+    ipRisk: { title: "IP Risk Puanı", desc: "VPN, proxy ve itibar kontrolü" },
+    guide: { title: "Hız Rehberi", desc: "Ne kadar hıza ihtiyacınız var, sade bir dille" },
+    howItWorks: { title: "Nasıl Çalışır", desc: "Bağlantınızı nasıl ölçüyoruz" },
+    blog: { title: "Blog", desc: "WiFi, ping ve yayın akışı rehberleri" },
+    faq: { title: "SSS", desc: "Sık sorulan soruların yanıtları" },
+    about: { title: "Hakkımızda", desc: "TestSpeedInternet'i kimler yönetiyor" },
+    editorial: { title: "Yayın İlkeleri", desc: "Rehberlerimizi nasıl araştırıp kontrol ediyoruz" },
+    contact: { title: "İletişim", desc: "Sorular, geri bildirim ve iş birlikleri" },
+    advertise: { title: "Reklam Verin", desc: "Medya kiti, canlı ziyaretçi verileri ve reklam alanları" },
+  },
+  featured: {
+    speedTitle: "Bağlantınızı şimdi test edin",
+    speedText: "Ücretsiz, kayıt gerektirmez ve her cihazda yaklaşık 20 saniyede hazır.",
+    speedCta: "Testi başlat",
+    learnTitle: "Popüler rehberler",
+    learnA: "Oyun için iyi ping kaç olmalı?",
+    learnB: "İnternetim neden bu kadar yavaş?",
+    learnC: "WiFi sinyalinizi güçlendirmenin yolları",
+    allArticles: "Tüm yazılar",
+    ipTitle: "Gizlilik odaklı tasarım",
+    ipText: "Verilerinizi asla satmayız. Sorgular yalnızca bir aracı açtığınızda çalışır.",
+  },
+  footer: {
+    ctaTitle: "İnternetiniz ödediğiniz kadar hızlı mı?",
+    ctaText: "Saniyeler içinde ücretsiz hız testi yapın. Uygulama yok, kayıt yok.",
+    ctaButton: "Hız testini başlat",
+    legal: "Yasal",
+    follow: "Bizi takip edin",
+    contactUs: "Bize ulaşın",
+    availableIn: "Mevcut diller",
+    backToTop: "Başa dön",
+    badges: { free: "%100 ücretsiz", noSignup: "Kayıt yok", private: "Gizli", languages: "7 dil" },
+  },
+};
+
+export const navMessages: Record<Locale, NavMessages> = { en, fr, es, de, tr, ar, ru };

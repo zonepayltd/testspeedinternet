@@ -208,7 +208,7 @@ export default async function GoodSpeedPage({ params }: Props) {
         reviewed={x.meta.reviewed}
         cardTitle={x.meta.gauge}
         labels={{ download: x.yourSpeed.download, upload: x.yourSpeed.upload, ping: x.yourSpeed.ping }}
-        units={locale === "ru" ? { mbps: "Мбит/с", ms: "мс" } : { mbps: "Mbps", ms: "ms" }}
+        units={locale === "ru" ? { mbps: "Мбит/с", ms: "мс" } : locale === "de" ? { mbps: "Mbit/s", ms: "ms" } : { mbps: "Mbps", ms: "ms" }}
         goodFor={[t.uses.items[2].title, t.uses.items[3].title, t.uses.items[1].title]}
       />
 

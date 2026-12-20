@@ -214,6 +214,148 @@ const es: LegalDoc = {
   ],
 };
 
+const de: LegalDoc = {
+  meta: {
+    title: "DMCA- und Urheberrechtsrichtlinie",
+    description:
+      "DMCA- und Urheberrechtsrichtlinie von TestSpeedInternet, im Eigentum und Betrieb der ZONEPAY LTD: So reichen Sie eine Löschungsmitteilung oder Gegendarstellung ein.",
+  },
+  badge: "Rechtliches",
+  title: "DMCA- und Urheberrechtsrichtlinie",
+  intro:
+    "{brand} steht im Eigentum von {company} und wird von {company} betrieben. Wir respektieren geistige Eigentumsrechte und reagieren auf gültige Urheberrechtsmitteilungen.",
+  sections: [
+    {
+      id: "ownership",
+      heading: "Eigentum",
+      body: [
+        "Die Website {brand}, ihr Design, ihr Code, ihre Inhalte und ihr Markenauftritt sind Eigentum von {company} und durch das Urheberrecht und andere Gesetze geschützt. Auf der Website gezeigte Marken und Logos Dritter gehören ihren jeweiligen Inhabern.",
+      ],
+    },
+    {
+      id: "reporting-infringement",
+      heading: "Meldung von Urheberrechtsverletzungen",
+      body: [
+        "Wenn Sie der Ansicht sind, dass Inhalte auf {brand} Ihr Urheberrecht verletzen, senden Sie eine schriftliche Mitteilung (eine „DMCA-Mitteilung“) an {email} mit dem Betreff „DMCA Takedown“.",
+      ],
+    },
+    {
+      id: "notice-requirements",
+      heading: "Was Ihre Mitteilung enthalten muss",
+      body: [
+        {
+          ordered: true,
+          list: [
+            "Ihre physische oder elektronische Unterschrift.",
+            "Die Bezeichnung des urheberrechtlich geschützten Werks, dessen Verletzung Sie geltend machen.",
+            "Die genaue(n) URL(s) des Materials, dessen Entfernung Sie wünschen.",
+            "Ihren Namen, Ihre Anschrift, E-Mail-Adresse und Telefonnummer.",
+            "Eine Erklärung, dass Sie in gutem Glauben davon ausgehen, dass die Nutzung nicht genehmigt ist.",
+            "Eine Erklärung unter Strafandrohung wegen Meineids (under penalty of perjury), dass die Angaben zutreffend sind und dass Sie der Rechteinhaber oder berechtigt sind, im Namen des Rechteinhabers zu handeln.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "our-response",
+      heading: "Unsere Reaktion",
+      body: [
+        "Nach Eingang einer gültigen Mitteilung prüfen wir diese und entfernen das mutmaßlich rechtsverletzende Material innerhalb einer angemessenen Frist oder sperren den Zugang dazu; gegebenenfalls benachrichtigen wir die Partei, die es veröffentlicht hat.",
+      ],
+    },
+    {
+      id: "counter-notice",
+      heading: "Gegendarstellung",
+      body: [
+        "Wenn Sie der Ansicht sind, dass Ihre Inhalte versehentlich oder aufgrund einer Fehlidentifizierung entfernt wurden, können Sie eine Gegendarstellung an {email} senden. Diese muss Ihre Kontaktdaten, die Bezeichnung des entfernten Materials und seines Fundorts sowie eine Erklärung unter Strafandrohung wegen Meineids enthalten, dass Sie in gutem Glauben davon ausgehen, dass es irrtümlich entfernt wurde.",
+      ],
+    },
+    {
+      id: "repeat-infringers",
+      heading: "Wiederholte Rechtsverletzungen",
+      body: [
+        "{company} kann in geeigneten Fällen Inhalte und Zugänge von Parteien, die wiederholt Urheberrechte verletzen, einschränken oder entfernen.",
+      ],
+    },
+    {
+      id: "contact",
+      heading: "Kontakt",
+      body: ["Urheberrechtsangelegenheiten: {company}, {email}."],
+    },
+  ],
+};
+
+const tr: LegalDoc = {
+  meta: {
+    title: "DMCA ve Telif Hakkı Politikası",
+    description:
+      "ZONEPAY LTD'ye ait ve onun tarafından işletilen TestSpeedInternet'in DMCA ve telif hakkı politikası: kaldırma bildirimi veya karşı bildirim nasıl gönderilir?",
+  },
+  badge: "Yasal",
+  title: "DMCA ve Telif Hakkı Politikası",
+  intro:
+    "{brand}, {company} şirketinin mülkiyetindedir ve onun tarafından işletilir. Fikri mülkiyet haklarına saygı duyar ve geçerli telif hakkı bildirimlerine yanıt veririz.",
+  sections: [
+    {
+      id: "ownership",
+      heading: "Mülkiyet",
+      body: [
+        "{brand} web sitesi, tasarımı, kodu, içeriği ve marka unsurları {company} şirketinin mülkiyetindedir ve telif hakkı ile diğer yasalar kapsamında korunmaktadır. Sitede gösterilen üçüncü taraf ticari markaları ve logoları ilgili sahiplerine aittir.",
+      ],
+    },
+    {
+      id: "reporting-infringement",
+      heading: "Telif hakkı ihlalini bildirme",
+      body: [
+        "{brand} üzerindeki bir içeriğin telif hakkınızı ihlal ettiğini düşünüyorsanız, “DMCA Takedown” konu satırıyla {email} adresine yazılı bir bildirim (“DMCA bildirimi”) gönderin.",
+      ],
+    },
+    {
+      id: "notice-requirements",
+      heading: "Bildiriminizin içermesi gerekenler",
+      body: [
+        {
+          ordered: true,
+          list: [
+            "Fiziksel veya elektronik imzanız.",
+            "İhlal edildiğini iddia ettiğiniz telif hakkıyla korunan eserin tanımı.",
+            "Kaldırılmasını istediğiniz materyalin tam URL'si veya URL'leri.",
+            "Adınız, adresiniz, e-posta adresiniz ve telefon numaranız.",
+            "Kullanımın yetkisiz olduğuna iyi niyetle inandığınıza dair bir beyan.",
+            "Bilgilerin doğru olduğuna ve hak sahibi olduğunuza ya da hak sahibi adına hareket etmeye yetkili olduğunuza dair, yalan beyan halinde cezai yaptırımı kabul ederek (under penalty of perjury) verdiğiniz bir beyan.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "our-response",
+      heading: "Yanıtımız",
+      body: [
+        "Geçerli bir bildirim aldığımızda, bildirimi inceler ve ihlal ettiği iddia edilen materyali makul bir süre içinde kaldırır veya erişimi engelleriz; uygun olduğu durumlarda materyali yayınlayan tarafı bilgilendiririz.",
+      ],
+    },
+    {
+      id: "counter-notice",
+      heading: "Karşı bildirim",
+      body: [
+        "İçeriğinizin yanlışlıkla veya hatalı tanımlama nedeniyle kaldırıldığını düşünüyorsanız, {email} adresine bir karşı bildirim gönderebilirsiniz. Karşı bildirim; iletişim bilgilerinizi, kaldırılan materyalin tanımını ve konumunu ve materyalin hatayla kaldırıldığına iyi niyetle inandığınıza dair, yalan beyan halinde cezai yaptırımı kabul ederek verdiğiniz bir beyanı içermelidir.",
+      ],
+    },
+    {
+      id: "repeat-infringers",
+      heading: "Tekrarlayan ihlaller",
+      body: [
+        "{company}, uygun durumlarda, telif hakkını tekrar tekrar ihlal eden tarafların içeriklerini ve erişimlerini kısıtlayabilir veya kaldırabilir.",
+      ],
+    },
+    {
+      id: "contact",
+      heading: "İletişim",
+      body: ["Telif hakkı konuları: {company}, {email}."],
+    },
+  ],
+};
+
 const ar: LegalDoc = {
   meta: {
     title: "سياسة DMCA وحقوق النشر",
@@ -356,4 +498,4 @@ const ru: LegalDoc = {
   ],
 };
 
-export const dmcaMessages: Record<Locale, LegalDoc> = { en, fr, es, ar, ru };
+export const dmcaMessages: Record<Locale, LegalDoc> = { en, fr, es, de, tr, ar, ru };

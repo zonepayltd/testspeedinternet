@@ -103,7 +103,7 @@ export default function ReadyMadeAds({ onAdded }: { onAdded: () => void }) {
       className="mt-6"
       title="Ready-made ads"
       icon={Sparkles}
-      description="Polished, responsive house ads in one click, translated into all 5 languages, light & dark. They're added switched off; turn them on in the list."
+      description="Polished, responsive house ads in one click, translated into all site languages, light & dark. They're added switched off; turn them on in the list."
       actions={
         <button type="button" onClick={toggle} className="inline-flex items-center gap-1 text-xs font-medium text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white" aria-expanded={open}>
           {open ? "Hide" : "Show"}

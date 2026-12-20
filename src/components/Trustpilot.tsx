@@ -7,7 +7,7 @@ import { useLocale } from "@/i18n/client";
 import { pick } from "@/i18n/config";
 import { chromeMessages } from "@/i18n/messages/chrome";
 
-const TP_LOCALE: Record<string, string> = { en: "en-US", fr: "fr-FR", es: "es-ES", ar: "en-US", ru: "ru-RU" };
+const TP_LOCALE: Record<string, string> = { en: "en-US", fr: "fr-FR", es: "es-ES", de: "de-DE", tr: "tr-TR", ar: "en-US", ru: "ru-RU" };
 
 type Cfg = { trustpilotUrl?: string; trustpilotBusinessId?: string };
 

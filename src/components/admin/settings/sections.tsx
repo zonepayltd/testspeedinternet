@@ -443,7 +443,7 @@ export function CaptchaTab(_props: TabProps) {
         actions={<Badge tone="green">Active</Badge>}
       >
         <ul className="space-y-2 text-sm text-slate-600 dark:text-slate-300">
-          <li>• Protects the <b>contact form</b> (all 5 languages) and the <b>admin login</b>.</li>
+          <li>• Protects the <b>contact form</b> (all languages) and the <b>admin login</b>.</li>
           <li>• A new random picture every time; the correct position is encrypted on the server, so bots can&apos;t read it.</li>
           <li>• Checks that the slider was moved like a human, and each pass works only once (valid 3 minutes).</li>
           <li>• Works with mouse, touch and keyboard (arrow keys + Enter).</li>

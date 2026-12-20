@@ -198,4 +198,80 @@ const ru: AffiliateMessages = {
   },
 };
 
-export const affiliateMessages: Record<Locale, AffiliateMessages> = { en, fr, es, ar, ru };
+const de: AffiliateMessages = {
+  sponsored: "Gesponsert",
+  disclosure: "Anzeige · Wenn Sie über unseren Link kaufen, erhalten wir eine Provision – ohne Mehrkosten für Sie.",
+  popup: {
+    eyebrow: "Datenschutz-Check",
+    title: "Ihre IP-Adresse ist für jede besuchte Website sichtbar",
+    titleCountry: "Sie surfen aus {country}? Das sieht jede Website",
+    text: "Websites, Werbetreibende und Ihr Anbieter sehen die folgenden Angaben. Ein VPN verbirgt Ihre IP-Adresse und verschlüsselt Ihre Verbindung.",
+    ip: "IP-Adresse",
+    isp: "Anbieter",
+    location: "Standort",
+    visible: "Sichtbar",
+    headroom: "Ihre Verbindung mit {speed} Mbit/s hat genug Reserven für ein VPN.",
+    bullets: [
+      "Verbirgt Ihre IP und verschlüsselt Ihren Datenverkehr, auch im öffentlichen WLAN",
+      "Über 4.500 Server in 100 Ländern",
+      "Unbegrenzt viele Geräte mit einem Abo",
+      "30 Tage Geld-zurück-Garantie",
+    ],
+    cta: "Surfshark VPN holen",
+    later: "Jetzt nicht",
+    close: "Schließen",
+  },
+  card: {
+    title: "Schützen Sie jedes Gerät, das Sie testen",
+    text: "Surfshark vereint VPN, Virenschutz, Werbeblocker und Betrugsschutz.",
+    see: "Zum Angebot",
+  },
+  guide: { eyebrow: "Tempo + Datenschutz", title: "Schnelle Verbindung? Halten Sie sie privat und sicher", text: "Geschwindigkeit ist nur die halbe Miete. Schützen Sie, was über Ihre Verbindung läuft – auf jedem Gerät in Ihrem Zuhause." },
+  rail: { badge: "30 Tage Geld-zurück-Garantie", points: { vpn: ["Verbirgt Ihre IP-Adresse", "Verschlüsselt den Verkehr im öffentlichen WLAN", "Unbegrenzt viele Geräte"], antivirus: ["Malware-Scan in Echtzeit", "Windows, macOS und Android", "Von AV-TEST zertifiziert"], adblock: ["Blockiert Werbung und Tracker", "Entfernt Cookie-Banner", "Funktioniert in Ihrem Browser"], antiscam: ["Prüft verdächtige SMS und Anrufe", "Blockiert Betrugsseiten", "Prüft E-Mails auf Betrug"] } },
+  offers: {
+    vpn: { title: "Surfen Sie privat mit Surfshark VPN", text: "Verbergen Sie Ihre IP auf jedem Gerät. 30 Tage Geld-zurück-Garantie.", cta: "Surfshark VPN holen", short: "Privates, verschlüsseltes Surfen" },
+    antivirus: { title: "Virenschutz in Echtzeit von Surfshark", text: "Antivirus für Windows, macOS und Android, das im Hintergrund scannt.", cta: "Gerät schützen", short: "Malware-Schutz in Echtzeit" },
+    adblock: { title: "Surfen ohne Werbung und Tracker", text: "Der Werbeblocker von Surfshark entfernt Werbung, Tracker und Cookie-Banner.", cta: "Werbung blockieren", short: "Blockiert Werbung und Tracker" },
+    antiscam: { title: "Stoppen Sie Betrugs-SMS, -Anrufe und Fake-Seiten", text: "Surfshark Scam Protection warnt Sie, bevor Sie hereingelegt werden.", cta: "Jetzt schützen", short: "Erkennt Betrugs-SMS und -Seiten" },
+  },
+};
+
+const tr: AffiliateMessages = {
+  sponsored: "Sponsorlu",
+  disclosure: "Reklam · Bağlantımız üzerinden satın alırsanız size ek maliyet olmadan komisyon kazanırız.",
+  popup: {
+    eyebrow: "Gizlilik kontrolü",
+    title: "IP adresiniz ziyaret ettiğiniz her sitede görünür",
+    titleCountry: "{country} konumundan mı geziniyorsunuz? Her site bunu görebilir",
+    text: "Web siteleri, reklamverenler ve internet sağlayıcınız aşağıdaki bilgileri görebilir. VPN, IP adresinizi gizler ve bağlantınızı şifreler.",
+    ip: "IP adresi",
+    isp: "Sağlayıcı",
+    location: "Konum",
+    visible: "Görünür",
+    headroom: "{speed} Mbps bağlantınız bir VPN için fazlasıyla yeterli.",
+    bullets: [
+      "IP adresinizi gizler ve trafiğinizi şifreler, halka açık WiFi'de bile",
+      "100 ülkede 4.500+ sunucu",
+      "Tek abonelikle sınırsız cihaz",
+      "30 gün para iade garantisi",
+    ],
+    cta: "Surfshark VPN'i edinin",
+    later: "Şimdi değil",
+    close: "Kapat",
+  },
+  card: {
+    title: "Test ettiğiniz her cihazı koruyun",
+    text: "Surfshark; VPN, antivirüs, reklam engelleyici ve dolandırıcılık korumasını bir araya getirir.",
+    see: "Teklifi gör",
+  },
+  guide: { eyebrow: "Hız + gizlilik", title: "Bağlantınız hızlı mı? Onu gizli ve güvende tutun", text: "Hız, iyi bir bağlantının sadece yarısıdır. Evinizdeki her cihazda, bağlantınız üzerinden geçenleri koruyun." },
+  rail: { badge: "30 gün para iade garantisi", points: { vpn: ["IP adresinizi gizler", "Halka açık Wi-Fi'de trafiği şifreler", "Sınırsız cihaz"], antivirus: ["Gerçek zamanlı kötü amaçlı yazılım taraması", "Windows, macOS ve Android", "AV-TEST sertifikalı"], adblock: ["Reklamları ve izleyicileri engeller", "Çerez açılır pencerelerini kaldırır", "Tarayıcınızda çalışır"], antiscam: ["Şüpheli mesaj ve aramaları kontrol eder", "Dolandırıcı siteleri engeller", "E-posta dolandırıcılığı denetimi"] } },
+  offers: {
+    vpn: { title: "Surfshark VPN ile gizli gezinin", text: "Her cihazda IP adresinizi gizleyin. 30 gün para iade garantisi.", cta: "Surfshark VPN'i edinin", short: "Gizli, şifreli gezinme" },
+    antivirus: { title: "Surfshark'tan gerçek zamanlı virüs koruması", text: "Arka planda tarama yapan Windows, macOS ve Android antivirüsü.", cta: "Cihazımı koru", short: "Gerçek zamanlı kötü amaçlı yazılım koruması" },
+    adblock: { title: "Reklamsız ve izleyicisiz gezinin", text: "Surfshark reklam engelleyici; reklamları, izleyicileri ve çerez pencerelerini kaldırır.", cta: "Reklamları engelle", short: "Reklamları ve izleyicileri engeller" },
+    antiscam: { title: "Dolandırıcı mesajları, aramaları ve sahte siteleri durdurun", text: "Surfshark Scam Protection, kandırılmadan önce sizi uyarır.", cta: "Korunmaya başla", short: "Dolandırıcı mesaj ve siteleri işaretler" },
+  },
+};
+
+export const affiliateMessages: Record<Locale, AffiliateMessages> = { en, fr, es, de, tr, ar, ru };

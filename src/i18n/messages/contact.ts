@@ -244,6 +244,164 @@ const es: ContactMessages = {
   },
 };
 
+const de: ContactMessages = {
+  meta: {
+    title: "Kontakt",
+    description:
+      "Kontaktieren Sie TestSpeedInternet, betrieben von ZONEPAY LTD. Schreiben Sie uns per Formular oder E-Mail zu Support, Feedback, Partnerschaften, Werbung oder Presse.",
+  },
+  hero: {
+    badge: "Kontakt",
+    titleA: "Schreiben Sie",
+    titleB: "uns",
+    lead: "Wir freuen uns auf Ihre Nachricht. Schreiben Sie uns, und wir antworten Ihnen so schnell wie möglich per E-Mail.",
+  },
+  channels: [
+    { title: "Allgemeine Anfragen", text: "Fragen, Feedback oder Ideen für eine Partnerschaft: Wir lesen jede Nachricht." },
+    { title: "Support", text: "Probleme mit dem Speedtest oder einem Tool? Lassen Sie es uns wissen." },
+  ],
+  company: {
+    text: "{brand} wird von {company} betrieben.",
+  },
+  helpful: {
+    title: "Suchen Sie eine schnelle Antwort?",
+    faq: "Zu den FAQ",
+    howItWorks: "So funktioniert der Test",
+    privacy: "Datenschutzerklärung",
+  },
+  form: {
+    title: "Senden Sie uns eine Nachricht",
+    subtitle: "Alle Felder sind Pflichtfelder.",
+    labels: {
+      name: "Vollständiger Name",
+      email: "E-Mail",
+      phone: "Telefonnummer",
+      subject: "Betreff",
+      message: "Nachricht",
+    },
+    placeholders: {
+      name: "Max Mustermann",
+      email: "sie@beispiel.de",
+      phone: "600 000000",
+      subject: "Betreff auswählen",
+      message: "Wie können wir Ihnen helfen?",
+    },
+    subjects: {
+      "General enquiry": "Allgemeine Anfrage",
+      "Cooperation / Partnership": "Kooperation / Partnerschaft",
+      Support: "Support",
+      "Press / Media": "Presse / Medien",
+      Advertising: "Werbung",
+      Feedback: "Feedback",
+      Other: "Sonstiges",
+    },
+    detecting: "Ihr Land wird ermittelt…",
+    selectCountry: "Land auswählen",
+    searchCountry: "Land oder Vorwahl suchen",
+    noCountries: "Keine Länder gefunden",
+    international: "International",
+    errors: {
+      name: "Bitte geben Sie Ihren vollständigen Namen ein.",
+      email: "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+      phone: "Bitte geben Sie eine gültige Telefonnummer für das ausgewählte Land ein.",
+      subject: "Bitte wählen Sie einen Betreff.",
+      message: "Ihre Nachricht sollte mindestens 10 Zeichen lang sein.",
+      captcha: "Bitte lösen Sie das Captcha.",
+      captchaFailed: "Captcha-Überprüfung fehlgeschlagen. Bitte versuchen Sie es erneut.",
+      required: "Bitte füllen Sie alle Pflichtfelder aus.",
+      sendFailed: "Ihre Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es erneut.",
+      network: "Netzwerkfehler. Bitte versuchen Sie es erneut.",
+    },
+    sending: "Wird gesendet…",
+    send: "Nachricht senden",
+    privacyNote: "Wir verwenden Ihre Angaben nur, um auf Ihre Nachricht zu antworten. Siehe unsere [Datenschutzerklärung](/privacy).",
+    sentTitle: "Nachricht gesendet",
+    sentText: "Vielen Dank, {name}! Wir melden uns bald per E-Mail bei Ihnen.",
+    sentFallbackName: "lieber Gast",
+    sendAnother: "Weitere Nachricht senden",
+    captchaNotConfigured: "Captcha noch nicht eingerichtet (unter Admin → Einstellungen festlegen).",
+  },
+};
+
+const tr: ContactMessages = {
+  meta: {
+    title: "Bize Ulaşın",
+    description:
+      "ZONEPAY LTD tarafından işletilen TestSpeedInternet ile iletişime geçin. Destek, geri bildirim, iş birliği, reklam veya basın talepleri için form ya da e-posta ile yazın.",
+  },
+  hero: {
+    badge: "İletişim",
+    titleA: "Bizimle",
+    titleB: "iletişime geçin",
+    lead: "Sizden haber almak isteriz. Bize bir mesaj gönderin, en kısa sürede e-posta ile size dönüş yapalım.",
+  },
+  channels: [
+    { title: "Genel sorular", text: "Sorular, geri bildirimler veya iş birliği fikirleri: Her mesajı okuyoruz." },
+    { title: "Destek", text: "Hız testi veya bir araçla ilgili sorun mu yaşıyorsunuz? Bize bildirin." },
+  ],
+  company: {
+    text: "{brand}, {company} tarafından işletilmektedir.",
+  },
+  helpful: {
+    title: "Hızlı bir yanıt mı arıyorsunuz?",
+    faq: "SSS'yi okuyun",
+    howItWorks: "Test nasıl çalışır?",
+    privacy: "Gizlilik Politikası",
+  },
+  form: {
+    title: "Bize mesaj gönderin",
+    subtitle: "Tüm alanların doldurulması zorunludur.",
+    labels: {
+      name: "Ad soyad",
+      email: "E-posta",
+      phone: "Telefon numarası",
+      subject: "Konu",
+      message: "Mesaj",
+    },
+    placeholders: {
+      name: "Ahmet Yılmaz",
+      email: "siz@ornek.com",
+      phone: "600 000000",
+      subject: "Bir konu seçin",
+      message: "Size nasıl yardımcı olabiliriz?",
+    },
+    subjects: {
+      "General enquiry": "Genel soru",
+      "Cooperation / Partnership": "İş birliği / Ortaklık",
+      Support: "Destek",
+      "Press / Media": "Basın / Medya",
+      Advertising: "Reklam",
+      Feedback: "Geri bildirim",
+      Other: "Diğer",
+    },
+    detecting: "Ülkeniz algılanıyor…",
+    selectCountry: "Ülke seçin",
+    searchCountry: "Ülke veya kod arayın",
+    noCountries: "Ülke bulunamadı",
+    international: "Uluslararası",
+    errors: {
+      name: "Lütfen adınızı ve soyadınızı girin.",
+      email: "Lütfen geçerli bir e-posta adresi girin.",
+      phone: "Lütfen seçilen ülke için geçerli bir telefon numarası girin.",
+      subject: "Lütfen bir konu seçin.",
+      message: "Mesajınız en az 10 karakter olmalıdır.",
+      captcha: "Lütfen captcha doğrulamasını tamamlayın.",
+      captchaFailed: "Captcha doğrulaması başarısız oldu. Lütfen tekrar deneyin.",
+      required: "Lütfen tüm zorunlu alanları doldurun.",
+      sendFailed: "Mesajınız gönderilemedi. Lütfen tekrar deneyin.",
+      network: "Ağ hatası. Lütfen tekrar deneyin.",
+    },
+    sending: "Gönderiliyor…",
+    send: "Mesaj gönder",
+    privacyNote: "Bilgilerinizi yalnızca mesajınıza yanıt vermek için kullanırız. [Gizlilik Politikamıza](/privacy) göz atın.",
+    sentTitle: "Mesaj gönderildi",
+    sentText: "Teşekkürler {name}! En kısa sürede e-posta ile size dönüş yapacağız.",
+    sentFallbackName: "değerli ziyaretçimiz",
+    sendAnother: "Yeni bir mesaj gönder",
+    captchaNotConfigured: "Captcha henüz yapılandırılmadı (Admin → Ayarlar bölümünden ayarlayın).",
+  },
+};
+
 const ar: ContactMessages = {
   meta: {
     title: "اتصل بنا",
@@ -403,4 +561,4 @@ const ru: ContactMessages = {
   },
 };
 
-export const contactMessages: Record<Locale, ContactMessages> = { en, fr, es, ar, ru };
+export const contactMessages: Record<Locale, ContactMessages> = { en, fr, es, de, tr, ar, ru };

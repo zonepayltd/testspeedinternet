@@ -322,6 +322,220 @@ const es: LegalDoc = {
   ],
 };
 
+const de: LegalDoc = {
+  meta: {
+    title: "Datenschutzerklärung",
+    description:
+      "Wie TestSpeedInternet, betrieben von ZONEPAY LTD, Ihre Daten bei Speedtests und der Nutzung unserer IP-Tools verarbeitet, einschließlich Cookies und Google AdSense.",
+  },
+  badge: "Rechtliches",
+  title: "Datenschutzerklärung",
+  intro:
+    "Diese Datenschutzerklärung erläutert, wie {brand}, betrieben von {company}, mit Informationen umgeht, wenn Sie unsere Website und unsere Tools nutzen.",
+  sections: [
+    {
+      id: "who-we-are",
+      heading: "Wer wir sind",
+      body: [
+        "{brand} („wir“, „uns“) ist ein kostenloser Dienst für Internet-Speedtests und IP-Informationen, der von {company} betrieben wird. Sie erreichen uns unter {email}.",
+      ],
+    },
+    {
+      id: "information-we-process",
+      heading: "Welche Informationen wir verarbeiten",
+      body: [
+        "Wenn Sie einen Speedtest durchführen oder unsere IP-Tools nutzen, verarbeiten wir Ihre öffentliche IP-Adresse sowie technische Daten wie Ihren ungefähren Standort (Stadt und Land), Ihren Internetanbieter (ISP), Ihre Verbindungsart und Browserinformationen.",
+        "Wir verwenden diese Daten ausschließlich, um Ihre Ergebnisse anzuzeigen und Funktionen wie Standort, Anbieter und IP-Reputation bereitzustellen. Für einen Test ist niemals Ihr Name erforderlich, und wir verkaufen Ihre personenbezogenen Daten nicht.",
+      ],
+    },
+    {
+      id: "accounts-and-reviews",
+      heading: "Konten und Bewertungen",
+      body: [
+        "Die Erstellung eines Kontos ist freiwillig. Wenn Sie sich registrieren, speichern wir Ihren vollständigen Namen, Ihre E-Mail-Adresse, Telefonnummer, Ihr Land und ein sicher gehashtes Passwort (niemals das Passwort selbst) sowie die Speedtests, die Sie im angemeldeten Zustand durchführen, damit Sie Ihren Verlauf einsehen und Ergebnisse vergleichen können. Wir senden Ihnen eine E-Mail, um Ihre Adresse zu bestätigen, und auf Ihren Wunsch hin, um Ihr Passwort zurückzusetzen.",
+        "Wenn Sie eine Bewertung Ihres Internetanbieters schreiben, veröffentlichen wir Ihre Bewertung, Ihren Kommentar, Ihren Vornamen, Ihr Land und, wenn die Bewertung auf einen Test folgt, die gemessenen Geschwindigkeiten. Ihre E-Mail-Adresse wird niemals öffentlich angezeigt; wir verwenden sie nur zur Bestätigung der Bewertung. Sie können Ihr Profil jederzeit in Ihrem Dashboard bearbeiten, Ihre Daten exportieren oder Ihr Konto (und Ihre Bewertungen) löschen oder sich dazu an {email} wenden.",
+        "Wenn Sie unseren Newsletter abonnieren, speichern wir Ihre E-Mail-Adresse, Ihre Sprache und Ihr ungefähres Land, um Ihnen etwa zweimal im Monat neue Artikel zu senden. Jede E-Mail enthält einen Abmeldelink, und Sie können uns auch unter {email} bitten, Sie zu entfernen.",
+      ],
+    },
+    {
+      id: "third-party-services",
+      heading: "Dienste Dritter",
+      body: [
+        "Zur Bereitstellung des Dienstes greifen wir auf vertrauenswürdige Dritte zurück:",
+        {
+          list: [
+            "Cloudflare (Datenserver für den Speedtest)",
+            "ip-api.com (IP-Geolokalisierung)",
+            "proxycheck.io (IP-Reputation)",
+            "Logo.dev (Anbieterlogos)",
+            "flagcdn.com (Länderflaggen)",
+            "OpenStreetMap (Karten)",
+          ],
+        },
+        "Wenn eine Funktion geladen wird, kann Ihre IP-Adresse an den jeweiligen Anbieter übermittelt werden, um ein Ergebnis zu liefern.",
+      ],
+    },
+    {
+      id: "advertising",
+      heading: "Werbung (Google AdSense)",
+      body: [
+        "Wir können Anzeigen über Google AdSense und andere Partner einblenden. Drittanbieter, einschließlich Google, verwenden Cookies, um Anzeigen auf Grundlage Ihrer früheren Besuche dieser und anderer Websites auszuliefern. Durch die Verwendung von Werbe-Cookies können Google und seine Partner Anzeigen auf Grundlage Ihrer Besuche schalten.",
+        "Sie können personalisierte Werbung in den [Google-Anzeigeneinstellungen](https://adssettings.google.com) deaktivieren und Cookies über Ihren Browser verwalten. In Regionen, in denen dies vorgeschrieben ist (wie dem EWR und dem Vereinigten Königreich), bitten wir um Ihre Einwilligung, bevor nicht notwendige Cookies und Werbe-Cookies verwendet werden.",
+      ],
+    },
+    {
+      id: "cookies-and-analytics",
+      heading: "Cookies und Analyse",
+      body: [
+        "Wir verwenden eine kleine Anzahl von Cookies für notwendige Funktionen, optionale Analysen (wie Google Analytics) und, sofern aktiviert, für Werbung. Analysen helfen uns, die zusammengefasste, anonyme Nutzung zu verstehen, damit wir den Dienst verbessern können. Sie können Cookies jederzeit in Ihrem Browser löschen oder blockieren.",
+        "Unsere [Cookie-Richtlinie](/cookies) listet die von uns verwendeten Cookies auf und erklärt, wie Sie sie steuern können.",
+      ],
+    },
+    {
+      id: "data-retention",
+      heading: "Datenspeicherung",
+      body: [
+        "Speedtest-Messungen laufen in Ihrem Browser und werden Ihnen in Echtzeit angezeigt. Wir erstellen aus Ihren einzelnen Testergebnissen oder Ihrer IP-Adresse kein persönliches Profil.",
+      ],
+    },
+    {
+      id: "your-rights",
+      heading: "Ihre Rechte",
+      body: [
+        "Je nach Ihrem Wohnort haben Sie möglicherweise das Recht auf Auskunft über die personenbezogenen Daten, die wir über Sie gespeichert haben, sowie auf deren Berichtigung oder Löschung. Um eine Anfrage zu stellen, senden Sie eine E-Mail an {email}; wir antworten im Einklang mit dem geltenden Recht.",
+      ],
+    },
+    {
+      id: "childrens-privacy",
+      heading: "Datenschutz von Kindern",
+      body: [
+        "Unser Dienst richtet sich an ein allgemeines Publikum und nicht an Kinder unter 13 Jahren. Wir erheben wissentlich keine personenbezogenen Daten von Kindern.",
+      ],
+    },
+    {
+      id: "changes",
+      heading: "Änderungen dieser Erklärung",
+      body: [
+        "Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren. Wesentliche Änderungen werden durch das Datum „Zuletzt aktualisiert“ oben auf dieser Seite kenntlich gemacht.",
+      ],
+    },
+    {
+      id: "contact",
+      heading: "Kontakt",
+      body: [
+        "Bei Fragen zum Datenschutz wenden Sie sich an {company} unter {email} oder nutzen Sie unsere [Kontaktseite](/contact).",
+      ],
+    },
+  ],
+};
+
+const tr: LegalDoc = {
+  meta: {
+    title: "Gizlilik Politikası",
+    description:
+      "ZONEPAY LTD tarafından işletilen TestSpeedInternet'in, hız testi yaptığınızda veya IP araçlarımızı kullandığınızda çerezler ve Google AdSense dahil verilerinizi nasıl işlediği.",
+  },
+  badge: "Yasal",
+  title: "Gizlilik Politikası",
+  intro:
+    "Bu Gizlilik Politikası, {company} tarafından işletilen {brand} hizmetinin, web sitemizi ve araçlarımızı kullandığınızda bilgileri nasıl işlediğini açıklar.",
+  sections: [
+    {
+      id: "who-we-are",
+      heading: "Biz kimiz",
+      body: [
+        "{brand} (“biz”), {company} tarafından işletilen ücretsiz bir internet hız testi ve IP bilgi hizmetidir. Bize {email} adresinden ulaşabilirsiniz.",
+      ],
+    },
+    {
+      id: "information-we-process",
+      heading: "İşlediğimiz bilgiler",
+      body: [
+        "Bir hız testi yaptığınızda veya IP araçlarımızı kullandığınızda; genel IP adresinizi ve yaklaşık konum (şehir ve ülke), internet servis sağlayıcınız (ISS), bağlantı türünüz ve tarayıcı bilgileri gibi teknik verileri işleriz.",
+        "Bu verileri yalnızca sonuçlarınızı göstermek ve konum, sağlayıcı ve IP itibarı gibi özellikleri çalıştırmak için kullanırız. Test yapmak için adınız hiçbir zaman gerekmez ve kişisel verilerinizi satmayız.",
+      ],
+    },
+    {
+      id: "accounts-and-reviews",
+      heading: "Hesaplar ve yorumlar",
+      body: [
+        "Hesap oluşturmak isteğe bağlıdır. Kaydolursanız, geçmişinizi görebilmeniz ve sonuçları karşılaştırabilmeniz için adınızı ve soyadınızı, e-posta adresinizi, telefon numaranızı, ülkenizi ve güvenli şekilde hash'lenmiş bir parolayı (asla parolanın kendisini değil), oturum açıkken yaptığınız hız testleriyle birlikte saklarız. Adresinizi doğrulamak ve talep etmeniz halinde parolanızı sıfırlamak için size e-posta göndeririz.",
+        "İnternet sağlayıcınız hakkında bir yorum yazarsanız, puanınızı, yorumunuzu, adınızı, ülkenizi ve yorum bir testin ardından yapıldıysa ölçülen hızları yayınlarız. E-posta adresiniz hiçbir zaman herkese açık olarak gösterilmez; yalnızca yorumu doğrulamak için kullanılır. Profilinizi düzenleyebilir, verilerinizi dışa aktarabilir veya hesabınızı (ve yorumlarınızı) istediğiniz zaman kontrol panelinizden ya da {email} adresiyle iletişime geçerek silebilirsiniz.",
+        "Bültenimize abone olursanız, size ayda yaklaşık iki kez yeni makaleler göndermek için e-posta adresinizi, dilinizi ve yaklaşık ülkenizi saklarız. Her e-postada bir abonelikten çıkma bağlantısı bulunur; ayrıca {email} adresinden kaydınızın silinmesini de talep edebilirsiniz.",
+      ],
+    },
+    {
+      id: "third-party-services",
+      heading: "Üçüncü taraf hizmetleri",
+      body: [
+        "Hizmeti sunmak için güvenilir üçüncü taraflardan yararlanırız:",
+        {
+          list: [
+            "Cloudflare (hız testi veri sunucuları)",
+            "ip-api.com (IP coğrafi konumu)",
+            "proxycheck.io (IP itibarı)",
+            "Logo.dev (sağlayıcı logoları)",
+            "flagcdn.com (ülke bayrakları)",
+            "OpenStreetMap (haritalar)",
+          ],
+        },
+        "Bir özellik yüklendiğinde, sonuç döndürebilmek için IP adresiniz ilgili sağlayıcıyla paylaşılabilir.",
+      ],
+    },
+    {
+      id: "advertising",
+      heading: "Reklam (Google AdSense)",
+      body: [
+        "Google AdSense ve diğer iş ortakları aracılığıyla reklam gösterebiliriz. Google dahil üçüncü taraf satıcılar, bu siteye ve diğer web sitelerine yaptığınız önceki ziyaretlere dayalı reklamlar sunmak için çerezler kullanır. Google'ın reklam çerezlerini kullanması, Google'ın ve iş ortaklarının ziyaretlerinize dayalı reklamlar sunmasını sağlar.",
+        "[Google Reklam Ayarları](https://adssettings.google.com) sayfasını ziyaret ederek kişiselleştirilmiş reklamları devre dışı bırakabilir ve çerezleri tarayıcınız üzerinden yönetebilirsiniz. Gerekli olduğu bölgelerde (AEA ve Birleşik Krallık gibi), zorunlu olmayan çerezler ve reklam çerezleri kullanılmadan önce onayınızı isteriz.",
+      ],
+    },
+    {
+      id: "cookies-and-analytics",
+      heading: "Çerezler ve analiz",
+      body: [
+        "Zorunlu işlevler, isteğe bağlı analizler (Google Analytics gibi) ve etkinleştirildiği durumlarda reklam için az sayıda çerez kullanırız. Analizler, hizmeti iyileştirebilmemiz için toplu ve anonim kullanımı anlamamıza yardımcı olur. Çerezleri istediğiniz zaman tarayıcınızdan temizleyebilir veya engelleyebilirsiniz.",
+        "[Çerez Politikamız](/cookies), kullandığımız çerezleri ve bunları nasıl kontrol edebileceğinizi listeler.",
+      ],
+    },
+    {
+      id: "data-retention",
+      heading: "Verilerin saklanması",
+      body: [
+        "Hız testi ölçümleri tarayıcınızda çalışır ve size gerçek zamanlı olarak gösterilir. Bireysel test sonuçlarınızdan veya IP adresinizden kişisel bir profil oluşturmayız.",
+      ],
+    },
+    {
+      id: "your-rights",
+      heading: "Haklarınız",
+      body: [
+        "Yaşadığınız yere bağlı olarak, hakkınızda tuttuğumuz kişisel verilere erişme, bunları düzeltme veya silme haklarına sahip olabilirsiniz. Talepte bulunmak için {email} adresine e-posta gönderin; yürürlükteki yasalara uygun şekilde yanıt vereceğiz.",
+      ],
+    },
+    {
+      id: "childrens-privacy",
+      heading: "Çocukların gizliliği",
+      body: [
+        "Hizmetimiz genel kitleye yöneliktir ve 13 yaşından küçük çocuklara yönelik değildir. Çocuklardan bilerek kişisel veri toplamayız.",
+      ],
+    },
+    {
+      id: "changes",
+      heading: "Bu politikadaki değişiklikler",
+      body: [
+        "Bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Önemli değişiklikler, bu sayfanın üst kısmındaki “Son güncelleme” tarihine yansıtılır.",
+      ],
+    },
+    {
+      id: "contact",
+      heading: "İletişim",
+      body: [
+        "Gizlilikle ilgili her türlü sorunuz için {email} adresinden {company} ile iletişime geçin veya [iletişim sayfamızı](/contact) kullanın.",
+      ],
+    },
+  ],
+};
+
 const ar: LegalDoc = {
   meta: {
     title: "سياسة الخصوصية",
@@ -536,4 +750,4 @@ const ru: LegalDoc = {
   ],
 };
 
-export const privacyMessages: Record<Locale, LegalDoc> = { en, fr, es, ar, ru };
+export const privacyMessages: Record<Locale, LegalDoc> = { en, fr, es, de, tr, ar, ru };

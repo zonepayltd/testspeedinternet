@@ -33,7 +33,7 @@ const STATUS_TABS: { id: StatusFilter; label: string }[] = [
   { id: "disabled", label: "Disabled" },
 ];
 const REVIEW_TONE: Record<string, "green" | "amber" | "slate"> = { published: "green", pending: "amber", hidden: "slate" };
-const LANG = { en: "English", fr: "French", es: "Spanish", ar: "Arabic", ru: "Russian" } as Record<string, string>;
+const LANG = { en: "English", fr: "French", es: "Spanish", de: "German", tr: "Turkish", ar: "Arabic", ru: "Russian" } as Record<string, string>;
 
 export default function UsersPage() {
   const { confirm, toast } = useAdminUI();

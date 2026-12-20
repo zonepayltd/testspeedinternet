@@ -148,4 +148,62 @@ const ru: ErrorMessages = {
   },
 };
 
-export const errorMessages: Record<Locale, ErrorMessages> = { en, fr, es, ar, ru };
+const de: ErrorMessages = {
+  notFound: {
+    metaTitle: "Seite nicht gefunden (404)",
+    code: "Fehler 404",
+    title: "Diese Seite hat sich verlaufen",
+    text: "Die gesuchte Seite existiert nicht oder wurde verschoben. Wir bringen Sie zurück auf den richtigen Weg.",
+    home: "Zur Startseite",
+    contact: "Defekten Link melden",
+    popular: "Beliebte Seiten",
+    links: {
+      speedTest: { title: "Speedtest", text: "Download, Upload und Ping testen" },
+      myIp: { title: "Wie ist meine IP?", text: "Ihre öffentliche IP-Adresse anzeigen" },
+      ipRisk: { title: "IP-Risikobewertung", text: "Die Reputation einer IP prüfen" },
+      blog: { title: "Blog", text: "Ratgeber zu WLAN und Internetgeschwindigkeit" },
+      faq: { title: "FAQ", text: "Antworten auf häufige Fragen" },
+      contact: { title: "Kontakt", text: "Nehmen Sie Kontakt mit unserem Team auf" },
+    },
+  },
+  error: {
+    code: "Unerwarteter Fehler",
+    title: "Etwas ist schiefgelaufen",
+    text: "Beim Laden dieser Seite ist ein unerwarteter Fehler aufgetreten. Bitte versuchen Sie es erneut. Wenn das Problem weiterhin besteht, geben Sie uns Bescheid.",
+    retry: "Erneut versuchen",
+    home: "Zur Startseite",
+    contact: "Support kontaktieren",
+    reference: "Fehlerreferenz",
+  },
+};
+
+const tr: ErrorMessages = {
+  notFound: {
+    metaTitle: "Sayfa bulunamadı (404)",
+    code: "Hata 404",
+    title: "Bu sayfa yolunu kaybetti",
+    text: "Aradığınız sayfa mevcut değil veya taşınmış. Sizi doğru yola geri götürelim.",
+    home: "Ana sayfaya dön",
+    contact: "Bozuk bağlantıyı bildir",
+    popular: "Popüler sayfalar",
+    links: {
+      speedTest: { title: "Hız testi", text: "İndirme, yükleme ve ping testi" },
+      myIp: { title: "IP adresim nedir", text: "Genel IP adresinizi görün" },
+      ipRisk: { title: "IP risk puanı", text: "Bir IP'nin itibarını kontrol edin" },
+      blog: { title: "Blog", text: "WiFi ve internet hızı rehberleri" },
+      faq: { title: "SSS", text: "Sık sorulan soruların yanıtları" },
+      contact: { title: "İletişim", text: "Ekibimizle iletişime geçin" },
+    },
+  },
+  error: {
+    code: "Beklenmeyen hata",
+    title: "Bir şeyler ters gitti",
+    text: "Bu sayfa yüklenirken beklenmeyen bir hata oluştu. Lütfen tekrar deneyin. Sorun devam ederse bize bildirin.",
+    retry: "Tekrar dene",
+    home: "Ana sayfaya dön",
+    contact: "Destekle iletişime geç",
+    reference: "Hata referansı",
+  },
+};
+
+export const errorMessages: Record<Locale, ErrorMessages> = { en, fr, es, de, tr, ar, ru };

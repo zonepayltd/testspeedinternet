@@ -267,6 +267,182 @@ const es: FaqMessages = {
   },
 };
 
+const de: FaqMessages = {
+  meta: {
+    title: "Speedtest FAQ: Antworten auf Ihre Fragen",
+    description:
+      "Antworten auf häufige Fragen zum Internet Speedtest: Download, Upload, Ping, Jitter, Messgenauigkeit und wie Sie zu Hause schnelleres Internet bekommen.",
+    keywords: [
+      "internet speedtest faq",
+      "speedtest fragen",
+      "was ist eine gute internetgeschwindigkeit",
+      "warum ist mein internet langsam",
+      "download upload ping erklärt",
+    ],
+  },
+  hero: {
+    badge: "Hilfe-Center",
+    titleA: "Häufig gestellte",
+    titleB: "Fragen",
+    lead: "Alles, was Sie über das Testen Ihrer Internetgeschwindigkeit und das Verstehen Ihrer Ergebnisse wissen müssen.",
+  },
+  topics: "Themen",
+  groups: [
+    {
+      id: "using-the-test",
+      heading: "Den Speedtest nutzen",
+      faqs: [
+        {
+          q: "Wie teste ich meine Internetgeschwindigkeit?",
+          a: "Öffnen Sie die Startseite und drücken Sie auf GO. Der Test misst in wenigen Sekunden Ihre Download-Geschwindigkeit, Upload-Geschwindigkeit, Ihren Ping und Jitter. Sie brauchen weder App noch Anmeldung.",
+        },
+        {
+          q: "Ist der Speedtest kostenlos?",
+          a: "Ja, völlig kostenlos. Sie können auf jedem Gerät so viele Tests durchführen, wie Sie möchten – ohne Konto und ohne App-Download.",
+        },
+        {
+          q: "Wie genau ist der Test?",
+          a: "Wir messen über mehrere parallele Verbindungen gegen globale Cloudflare-Server – dieselbe Methode, die auch professionelle Tools nutzen. Am genauesten ist das Ergebnis über eine Kabelverbindung, während andere Geräte nicht aktiv sind.",
+        },
+        {
+          q: "Funktioniert der Test auch auf dem Smartphone?",
+          a: "Ja. Der Test ist vollständig responsiv und läuft in jedem modernen Browser auf Smartphones, Tablets, Laptops und Desktop-PCs.",
+        },
+      ],
+    },
+    {
+      id: "understanding-results",
+      heading: "Ihre Ergebnisse verstehen",
+      faqs: [
+        {
+          q: "Was bedeuten Download- und Upload-Geschwindigkeit?",
+          a: "Die Download-Geschwindigkeit gibt an, wie schnell Sie Daten empfangen (Streaming, Surfen). Die Upload-Geschwindigkeit gibt an, wie schnell Sie Daten senden (Videoanrufe, Backups). Beide werden in Megabit pro Sekunde (Mbit/s) gemessen.",
+        },
+        {
+          q: "Was sind Ping und Jitter?",
+          a: "Der Ping (Latenz) ist die Reaktionszeit Ihrer Verbindung in Millisekunden – je niedriger, desto besser. Der Jitter beschreibt, wie stark diese Reaktionszeit schwankt, was sich auf Gaming und Videoanrufe auswirkt.",
+        },
+        {
+          q: "Was ist eine gute Internetgeschwindigkeit?",
+          a: "Für die meisten Haushalte sind 25–100 Mbit/s gut. Zum einfachen Surfen reichen 5–10 Mbit/s, während 4K-Streaming, Gaming und Haushalte mit vielen Nutzern von 100 Mbit/s oder mehr profitieren.",
+        },
+      ],
+    },
+    {
+      id: "fixing-slow-internet",
+      heading: "Langsames Internet beheben",
+      faqs: [
+        {
+          q: "Warum ist meine Geschwindigkeit niedriger als in meinem Tarif?",
+          a: "WLAN-Störungen, die Entfernung zum Router, veraltete Hardware, VPNs, Downloads im Hintergrund und Überlastung zu Stoßzeiten können die gemessene Geschwindigkeit senken. Eine Kabelverbindung liefert in der Regel das beste Ergebnis.",
+        },
+        {
+          q: "Wie kann ich mein Internet schneller machen?",
+          a: "Starten Sie Ihren Router neu, gehen Sie näher heran oder nutzen Sie das 5-GHz-WLAN-Band, wechseln Sie zu einer Kabelverbindung, schließen Sie bandbreitenintensive Apps und wenden Sie sich an Ihren Internetanbieter, wenn die Werte dauerhaft deutlich unter Ihrem Tarif liegen.",
+        },
+      ],
+    },
+  ],
+  more: {
+    title: "Noch eine Frage?",
+    text: "Erfahren Sie, wie der Test Ihre Verbindung misst, oder schreiben Sie uns eine Nachricht – wir melden uns bei Ihnen.",
+    howItWorks: "So funktioniert's",
+    contact: "Kontakt",
+  },
+  cta: {
+    title: "Neugierig, wie schnell Ihre Verbindung ist?",
+    button: "Kostenlosen Speedtest starten",
+  },
+};
+
+const tr: FaqMessages = {
+  meta: {
+    title: "Hız Testi SSS: Sorularınızın Yanıtları",
+    description:
+      "İnternet hız testi hakkında sık sorulan sorular: indirme ve yükleme hızı, ping, jitter, ölçüm doğruluğu ve evde internetinizi nasıl hızlandırabileceğiniz.",
+    keywords: [
+      "internet hız testi sss",
+      "hız testi soruları",
+      "iyi internet hızı nedir",
+      "internetim neden yavaş",
+      "indirme yükleme ping nedir",
+    ],
+  },
+  hero: {
+    badge: "Yardım merkezi",
+    titleA: "Sıkça sorulan",
+    titleB: "sorular",
+    lead: "İnternet hızınızı test etmek ve sonuçlarınızı anlamak için bilmeniz gereken her şey.",
+  },
+  topics: "Konular",
+  groups: [
+    {
+      id: "using-the-test",
+      heading: "Hız testini kullanma",
+      faqs: [
+        {
+          q: "İnternet hızımı nasıl test ederim?",
+          a: "Ana sayfayı açın ve GO düğmesine basın. Test, birkaç saniye içinde indirme hızınızı, yükleme hızınızı, ping ve jitter değerlerinizi ölçer. Uygulama veya kayıt gerekmez.",
+        },
+        {
+          q: "Hız testi ücretsiz mi?",
+          a: "Evet, tamamen ücretsiz. Hesap açmadan ve uygulama indirmeden, istediğiniz cihazda dilediğiniz kadar test yapabilirsiniz.",
+        },
+        {
+          q: "Test ne kadar doğru?",
+          a: "Profesyonel araçların kullandığı yöntemle, birden fazla paralel bağlantı üzerinden küresel Cloudflare sunucularına karşı ölçüm yaparız. En doğru sonuç için diğer cihazlar boştayken kablolu bağlantıyla test edin.",
+        },
+        {
+          q: "Mobilde çalışıyor mu?",
+          a: "Evet. Test tamamen duyarlı tasarıma sahiptir; telefon, tablet, dizüstü ve masaüstü bilgisayarlarda tüm modern tarayıcılarda çalışır.",
+        },
+      ],
+    },
+    {
+      id: "understanding-results",
+      heading: "Sonuçlarınızı anlama",
+      faqs: [
+        {
+          q: "İndirme ve yükleme hızı ne anlama gelir?",
+          a: "İndirme hızı, veriyi ne kadar hızlı aldığınızdır (yayın izleme, gezinme). Yükleme hızı ise veriyi ne kadar hızlı gönderdiğinizdir (görüntülü görüşme, yedekleme). Her ikisi de saniyede megabit (Mbps) cinsinden ölçülür.",
+        },
+        {
+          q: "Ping ve jitter nedir?",
+          a: "Ping (gecikme), bağlantınızın milisaniye cinsinden tepki süresidir; ne kadar düşükse o kadar iyidir. Jitter ise bu tepki süresinin ne kadar değiştiğini gösterir ve oyunları ve görüntülü görüşmeleri etkiler.",
+        },
+        {
+          q: "İyi bir internet hızı nedir?",
+          a: "Çoğu ev için 25–100 Mbps iyidir. Basit gezinme için 5–10 Mbps yeterliyken 4K yayın, oyun ve kalabalık haneler 100 Mbps veya üzerinden fayda görür.",
+        },
+      ],
+    },
+    {
+      id: "fixing-slow-internet",
+      heading: "Yavaş interneti düzeltme",
+      faqs: [
+        {
+          q: "Hızım neden tarifemdekinden düşük?",
+          a: "WiFi parazitleri, modeme olan mesafe, eski donanım, VPN'ler, arka planda süren indirmeler ve yoğun saatlerdeki ağ trafiği ölçülen hızınızı düşürebilir. Kablolu bağlantı genellikle en iyi sonucu verir.",
+        },
+        {
+          q: "İnternetimi nasıl hızlandırabilirim?",
+          a: "Modeminizi yeniden başlatın, ona yaklaşın veya 5 GHz WiFi bandını kullanın, kablolu bağlantıya geçin, yüksek bant genişliği tüketen uygulamaları kapatın; hızlar tarifenizin çok altında kalmaya devam ederse internet servis sağlayıcınızla iletişime geçin.",
+        },
+      ],
+    },
+  ],
+  more: {
+    title: "Hâlâ bir sorunuz mu var?",
+    text: "Testin bağlantınızı nasıl ölçtüğünü öğrenin ya da bize bir mesaj gönderin, size dönüş yapalım.",
+    howItWorks: "Nasıl çalışır?",
+    contact: "Bize ulaşın",
+  },
+  cta: {
+    title: "Bağlantınızı merak mı ediyorsunuz?",
+    button: "Ücretsiz hız testi yap",
+  },
+};
+
 const ar: FaqMessages = {
   meta: {
     title: "الأسئلة الشائعة حول اختبار سرعة الإنترنت",
@@ -443,4 +619,4 @@ const ru: FaqMessages = {
   },
 };
 
-export const faqMessages: Record<Locale, FaqMessages> = { en, fr, es, ar, ru };
+export const faqMessages: Record<Locale, FaqMessages> = { en, fr, es, de, tr, ar, ru };

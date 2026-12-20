@@ -1,5 +1,5 @@
 // Language setup shared by server and client code.
-export const LOCALES = ["en", "fr", "es", "ar", "ru"] as const;
+export const LOCALES = ["en", "fr", "es", "de", "tr", "ar", "ru"] as const;
 export type Locale = (typeof LOCALES)[number];
 export const DEFAULT_LOCALE: Locale = "en";
 
@@ -8,6 +8,8 @@ export const LOCALE_META: Record<Locale, { name: string; english: string; dir: "
   en: { name: "English", english: "English", dir: "ltr", og: "en_US", htmlLang: "en", flag: "gb" },
   fr: { name: "Français", english: "French", dir: "ltr", og: "fr_FR", htmlLang: "fr", flag: "fr" },
   es: { name: "Español", english: "Spanish", dir: "ltr", og: "es_ES", htmlLang: "es", flag: "es" },
+  de: { name: "Deutsch", english: "German", dir: "ltr", og: "de_DE", htmlLang: "de", flag: "de" },
+  tr: { name: "Türkçe", english: "Turkish", dir: "ltr", og: "tr_TR", htmlLang: "tr", flag: "tr" },
   ar: { name: "العربية", english: "Arabic", dir: "rtl", og: "ar_AR", htmlLang: "ar", flag: "sa" },
   ru: { name: "Русский", english: "Russian", dir: "ltr", og: "ru_RU", htmlLang: "ru", flag: "ru" },
 };

@@ -18,7 +18,7 @@ const MEMORY_MS = 5 * 60_000; // 5 minutes
 const CAP = 80_000;
 const MIN_COUNTRY_VISITORS = 3;
 const TOP_COUNTRIES = 15;
-const LANGS = ["en", "fr", "es", "ar", "ru"] as const;
+const LANGS = ["en", "fr", "es", "de", "tr", "ar", "ru"] as const;
 const MIN_BUCKET = 3; // hide aggregate buckets smaller than this
 const MIN_COUNTRY_TESTS = 5;
 /** Bump when the shape changes so cached docs recompute. */

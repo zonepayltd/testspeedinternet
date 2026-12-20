@@ -62,6 +62,32 @@ const es: LegalUiMessages = {
   backToTop: "Volver arriba",
 };
 
+const de: LegalUiMessages = {
+  lastUpdated: "Zuletzt aktualisiert:",
+  onThisPage: "Auf dieser Seite",
+  translationNotice:
+    "Diese Übersetzung wird nur zur besseren Verständlichkeit bereitgestellt. Bei Abweichungen zwischen dieser Fassung und dem englischen Original ist die {link} maßgeblich.",
+  englishVersion: "englische Fassung",
+  related: "Verwandte Richtlinien",
+  questions: "Fragen zu dieser Richtlinie?",
+  questionsText: "Unser Team hilft Ihnen gerne weiter. Kontaktieren Sie uns über das Kontaktformular oder per E-Mail.",
+  contactUs: "Kontakt aufnehmen",
+  backToTop: "Nach oben",
+};
+
+const tr: LegalUiMessages = {
+  lastUpdated: "Son güncelleme:",
+  onThisPage: "Bu sayfada",
+  translationNotice:
+    "Bu çeviri yalnızca kolaylık sağlamak amacıyla sunulmuştur. Bu sürüm ile İngilizce orijinal metin arasında herhangi bir farklılık olması durumunda {link} geçerlidir.",
+  englishVersion: "İngilizce sürüm",
+  related: "İlgili politikalar",
+  questions: "Bu politika hakkında sorularınız mı var?",
+  questionsText: "Ekibimiz size yardımcı olmaktan memnuniyet duyar. Bize iletişim formu veya e-posta yoluyla ulaşabilirsiniz.",
+  contactUs: "Bize ulaşın",
+  backToTop: "Başa dön",
+};
+
 const ar: LegalUiMessages = {
   lastUpdated: "آخر تحديث:",
   onThisPage: "في هذه الصفحة",
@@ -88,4 +114,4 @@ const ru: LegalUiMessages = {
   backToTop: "Наверх",
 };
 
-export const legalUiMessages: Record<Locale, LegalUiMessages> = { en, fr, es, ar, ru };
+export const legalUiMessages: Record<Locale, LegalUiMessages> = { en, fr, es, de, tr, ar, ru };
