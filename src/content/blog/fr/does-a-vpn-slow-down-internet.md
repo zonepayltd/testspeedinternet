@@ -106,6 +106,8 @@ Pour le **jeu en ligne**, la latence supplémentaire compte davantage que la per
 
 Pour le **télétravail**, les VPN d'entreprise renvoient souvent tout le trafic vers le bureau, ce qui peut sembler lent si la passerelle de l'entreprise est saturée ou éloignée. C'est une question de configuration informatique plutôt qu'un problème que vous pouvez régler chez vous, mais documenter vos résultats de test de débit avec et sans VPN fournit à votre service informatique des éléments utiles.
 
+[[offer:vpn]]
+
 ## En résumé
 
 Un VPN coûte presque toujours un peu de débit et ajoute un peu de latence, mais sur une connexion correcte, avec un serveur proche et un protocole moderne, l'impact est généralement modéré. Les gros ralentissements viennent le plus souvent de serveurs éloignés ou surchargés, de protocoles anciens ou d'un routeur qui ne suit pas le chiffrement.

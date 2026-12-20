@@ -38,6 +38,8 @@ export function renderMarkdown(markdown: string): { html: string; toc: TocItem[]
         const text = this.parser.parseInline(tokens);
         const external = /^https?:\/\//.test(href) && !href.includes("testspeedinternet.com");
         const t = title ? ` title="${title}"` : "";
+        // Partner (affiliate) links: marked sponsored, opened in a new tab.
+        if (href.startsWith("/api/aff/")) return `<a href="${href}"${t} target="_blank" rel="sponsored nofollow noopener" class="aff-link">${text}</a>`;
         return external
           ? `<a href="${href}"${t} target="_blank" rel="noopener noreferrer">${text}</a>`
           : `<a href="${href}"${t}>${text}</a>`;

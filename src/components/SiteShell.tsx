@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import Tracker from "@/components/Tracker";
 import ConsentBanner from "@/components/ConsentBanner";
 import AndroidInstallPrompt from "@/components/AndroidInstallPrompt";
+import VpnOfferModal from "@/components/affiliate/VpnOfferModal";
 import { AdsProvider } from "@/components/ads/AdsContext";
 import AdSlot from "@/components/ads/AdSlot";
 import { LocaleProvider } from "@/i18n/client";
@@ -59,6 +60,7 @@ export default function SiteShell({ children, locale }: { children: React.ReactN
       <Footer />
       <ConsentBanner />
       <AndroidInstallPrompt />
+      <VpnOfferModal />
       <InterstitialAd />
     </AdsProvider>
     </LocaleProvider>

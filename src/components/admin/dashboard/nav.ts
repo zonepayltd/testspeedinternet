@@ -1,5 +1,6 @@
 import {
   AtSign,
+  BadgeDollarSign,
   BarChart3,
   FileText,
   Gauge,
@@ -51,6 +52,7 @@ export const NAV_GROUPS: NavGroup[] = [
       { href: "/admin/blog", label: "Blog", icon: FileText, keywords: "posts articles write" },
       { href: "/admin/blog/analytics", label: "Blog analytics", icon: BarChart3, keywords: "post views clicks links article stats" },
       { href: "/admin/ads", label: "Ads", icon: Megaphone, keywords: "adsense banners scripts images" },
+      { href: "/admin/affiliate", label: "Affiliate offers", icon: BadgeDollarSign, keywords: "surfshark vpn affiliate partner offers antivirus adblock" },
     ],
   },
   {

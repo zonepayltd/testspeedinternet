@@ -391,7 +391,12 @@ export default function SpeedTest({ mode = "full" }: { mode?: Mode }) {
         finishedAt: Date.now(),
       });
       reportTest({ testId, status: "completed", ...r, durationMs: performance.now() - startedAt, server: coloRef.current });
-      window.dispatchEvent(new Event("tsi:test-complete")); // lets the Android app prompt show after the result
+      // Lets the app banner and the partner offer react to the finished test.
+      window.dispatchEvent(
+        new CustomEvent("tsi:test-complete", {
+          detail: { download: r.download, ip: ci?.ip || "", isp: brand?.name || ci?.isp || "", city: ci?.city || "", country: ci?.country || "", countryCode: ci?.countryCode || "" },
+        }),
+      );
       setAnnounce(`${t.live.finished} ${summaryLines(r, t, locale).join(". ")}`);
     } catch (e) {
       if (runRef.current !== ctrl) return; // a newer run (or unmount) took over

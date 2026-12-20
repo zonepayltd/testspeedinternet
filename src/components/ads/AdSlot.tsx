@@ -4,7 +4,9 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { useAds } from "./AdsContext";
 import AdCreative from "./AdCreative";
-import { adIsRenderable, adMatchesPath, inSchedule, type Placement, type PublicAd } from "@/lib/adsModel";
+import { adIsRenderable, adMatchesPath, inSchedule, isAppPlacement, type Placement, type PublicAd } from "@/lib/adsModel";
+import AffBanner from "@/components/affiliate/AffBanner";
+import { offerForSlot } from "@/lib/affiliate";
 import { splitLocale, pick } from "@/i18n/config";
 import { useLocale } from "@/i18n/client";
 import { commonMessages } from "@/i18n/messages/common";
@@ -142,7 +144,11 @@ export default function AdSlot({
 
   const onClick = useCallback(() => adId && sendEvent(adId, "click"), [adId]);
 
-  if (!ad) return null;
+  // No ad of its own: the partner offer (Surfshark) fills the space when enabled in the admin.
+  if (!ad) {
+    if (isAppPlacement(placement) || placement === "interstitial") return null;
+    return <AffBanner offer={offerForSlot(placement, nth)} spot="emptySlots" tracking={`slot-${placement}`} vertical={vertical} className={className} />;
+  }
 
   return (
     <aside ref={box} className={`mx-auto w-full ${className}`} aria-label={t.advertisement} data-ad-placement={placement}>

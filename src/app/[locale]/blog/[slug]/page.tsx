@@ -12,6 +12,8 @@ import { commonMessages } from "@/i18n/messages/common";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import PostCard from "@/components/PostCard";
 import AdSlot from "@/components/ads/AdSlot";
+import AffBanner from "@/components/affiliate/AffBanner";
+import type { OfferKey } from "@/lib/affiliate";
 import PostLinkTracker from "@/components/PostLinkTracker";
 
 export const dynamic = "force-dynamic";
@@ -235,7 +237,14 @@ export default async function PostPage({ params }: Props) {
               </details>
             )}
 
-            <div className="post-body" dangerouslySetInnerHTML={{ __html: html }} />
+            {/* Article body; [[offer:vpn]] lines in the Markdown become partner offer boxes. */}
+            {html.split(/<p>\[\[offer:(vpn|antivirus|adblock|antiscam)\]\]<\/p>/).map((part, i) =>
+              i % 2 === 0 ? (
+                <div key={i} className="post-body" dangerouslySetInnerHTML={{ __html: part }} />
+              ) : (
+                <AffBanner key={i} offer={part as OfferKey} spot="blog" tracking={`blog-${post.slug}`.slice(0, 32)} className="my-8" />
+              ),
+            )}
             <PostLinkTracker slug={post.slug} locale={locale} />
 
             <AdSlot placement="inContent" className="my-12" />

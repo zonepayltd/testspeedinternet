@@ -106,6 +106,8 @@ Para **jugar**, la latencia extra importa más que la pérdida de velocidad. Un 
 
 Para el **teletrabajo**, las VPN de empresa suelen enviar todo el tráfico de vuelta a la oficina, lo que puede ir lento si la pasarela corporativa está ocupada o lejos. Es una cuestión de configuración de TI más que algo que puedas arreglar en casa, pero documentar tus resultados del test de velocidad con y sin VPN le da a tu equipo de TI pruebas útiles.
 
+[[offer:vpn]]
+
 ## Conclusión
 
 Una VPN casi siempre cuesta algo de velocidad y añade algo de latencia, pero con una conexión decente, un servidor cercano y un protocolo moderno, el impacto suele ser moderado. Las grandes caídas suelen deberse a servidores lejanos o saturados, a protocolos antiguos o a un router que no da abasto con el cifrado.

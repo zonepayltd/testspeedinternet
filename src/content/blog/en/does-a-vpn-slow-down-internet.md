@@ -106,6 +106,8 @@ For **gaming**, the extra latency matters more than the speed loss. A nearby VPN
 
 For **remote work**, company VPNs often route all traffic back to the office, which can feel slow if the corporate gateway is busy or far away. That's an IT configuration question rather than something you can fix at home, but documenting your speed test results with and without the VPN gives your IT team useful evidence.
 
+[[offer:vpn]]
+
 ## Bottom line
 
 A VPN almost always costs some speed and adds some latency, but on a decent connection with a nearby server and a modern protocol, the impact is usually modest. Big slowdowns typically come from distant or overloaded servers, older protocols, or a router that can't keep up with encryption.
