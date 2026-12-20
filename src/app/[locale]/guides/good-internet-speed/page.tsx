@@ -32,6 +32,7 @@ import FaqList from "@/components/marketing/FaqList";
 import CtaBanner from "@/components/marketing/CtaBanner";
 import JsonLd, { faqJsonLd } from "@/components/marketing/JsonLd";
 import AdSlot from "@/components/ads/AdSlot";
+import GuidePartnerBanner from "@/components/affiliate/GuidePartnerBanner";
 import PostCard from "@/components/PostCard";
 import GuideHero from "@/components/guide/GuideHero";
 import IconBubble, { BUBBLE_TONES, type BubbleTone } from "@/components/guide/IconBubble";
@@ -356,6 +357,8 @@ export default async function GoodSpeedPage({ params }: Props) {
       </section>
 
       {/* ───── Is my speed good? (quick answers) ───── */}
+      <GuidePartnerBanner tracking="guide-good-speed" className="container max-w-6xl pt-16 md:pt-24" />
+
       <section id="is-my-speed-good" className="scroll-mt-32 py-16 md:py-24">
         <div className="container max-w-5xl">
           <SectionTitle eyebrow={qa.eyebrow} icon={Gauge} title={qa.title} intro={qa.intro} />

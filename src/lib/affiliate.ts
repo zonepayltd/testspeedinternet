@@ -20,8 +20,8 @@ export type AffPlacement = "afterTest" | "resultsCard" | "emptySlots" | "blog";
 export const AFF_PLACEMENTS: { value: AffPlacement; label: string; hint: string }[] = [
   { value: "afterTest", label: "After the speed test (pop-up)", hint: "A VPN offer with the visitor's own IP, provider and country, a few seconds after a test finishes. Bottom sheet on phones, centred card on desktop. Max once per visitor per period below." },
   { value: "resultsCard", label: "Under the test results", hint: "A Surfshark card under the results, next to the review and account prompts." },
-  { value: "emptySlots", label: "Empty ad spaces", hint: "Fills banner, in-content, footer and side-rail spots that have no ad of their own (your AdSense and booked ads always come first)." },
-  { value: "blog", label: "Blog articles", hint: "Offer boxes inside the VPN, antivirus, ad-block and scam-protection articles." },
+  { value: "emptySlots", label: "Empty ad spaces", hint: "Fills in-content, footer and side-rail spots (left rail: VPN, right rail: Antivirus) that have no ad of their own (your AdSense and booked ads always come first)." },
+  { value: "blog", label: "Blog articles & guides", hint: "Offer boxes inside the VPN, antivirus, ad-block and scam-protection articles, and the VPN + Antivirus banner on the Good internet speed guide." },
 ];
 
 /** Tracking links from the Surfshark affiliate approval email (aff_id 52145). */
@@ -117,8 +117,8 @@ export const affHref = (offer: OfferKey, placement: string) => `/api/aff/${offer
 
 /** Which offer a filled ad space promotes, so the site doesn't repeat one product everywhere. */
 export function offerForSlot(placement: string, nth = 0): OfferKey {
-  if (placement === "sidebarLeft" || placement === "sidebarRight" || placement === "afterResults" || placement === "top") return "vpn";
-  if (placement === "footer") return "antivirus";
+  if (placement === "sidebarLeft" || placement === "afterResults" || placement === "top") return "vpn";
+  if (placement === "sidebarRight" || placement === "footer") return "antivirus";
   const cycle: OfferKey[] = ["vpn", "antivirus", "adblock", "antiscam"];
   return cycle[nth % cycle.length];
 }

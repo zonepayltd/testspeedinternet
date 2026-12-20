@@ -146,7 +146,8 @@ export default function AdSlot({
 
   // No ad of its own: the partner offer (Surfshark) fills the space when enabled in the admin.
   if (!ad) {
-    if (isAppPlacement(placement) || placement === "interstitial") return null;
+    // No partner banner under the header: it pushed the speed test down. Real ads there still show.
+    if (isAppPlacement(placement) || placement === "interstitial" || placement === "top") return null;
     return <AffBanner offer={offerForSlot(placement, nth)} spot="emptySlots" tracking={`slot-${placement}`} vertical={vertical} className={className} />;
   }
 

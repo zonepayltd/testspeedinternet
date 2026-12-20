@@ -35,12 +35,12 @@ export default function SiteShell({ children, locale }: { children: React.ReactN
         {/* Side ads, in the empty gutters beside the content, only on large screens
             (≥1536px) so they never cover it. They grow with the free space
             (160px → 300px) and stay in view while scrolling (sticky). */}
-        <div className="pointer-events-none absolute bottom-0 start-4 top-36 z-40 hidden w-[min(300px,calc((100vw-72rem)/2-2rem))] 2xl:block">
+        <div className="pointer-events-none absolute bottom-0 start-4 top-36 z-40 hidden w-[min(340px,calc((100vw-72rem)/2-2rem))] 2xl:block">
           <div className="pointer-events-auto sticky top-24">
             <AdSlot placement="sidebarLeft" vertical label={false} />
           </div>
         </div>
-        <div className="pointer-events-none absolute bottom-0 end-4 top-36 z-40 hidden w-[min(300px,calc((100vw-72rem)/2-2rem))] 2xl:block">
+        <div className="pointer-events-none absolute bottom-0 end-4 top-36 z-40 hidden w-[min(340px,calc((100vw-72rem)/2-2rem))] 2xl:block">
           <div className="pointer-events-auto sticky top-24">
             <AdSlot placement="sidebarRight" vertical label={false} />
           </div>
